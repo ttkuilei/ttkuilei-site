@@ -1,25 +1,7 @@
 {
-  "syncedAt": "2026-12-16T17:41:07.225Z",
+  "syncedAt": "2026-12-16T23:26:41.321Z",
   "sourceMode": "bilibili-collections",
   "videos": [
-    {
-      "id": "BV1wFmSzVEA6",
-      "provider": "bilibili",
-      "title": {
-        "zh": "[WR]26.4全进度速通首通7:13:53（纯原版无mod）"
-      },
-      "url": "https://www.bilibili.com/video/BV1wFmSzVEA6",
-      "coverUrl": "https://i1.hdslb.com/bfs/archive/0149d854dbd35d320de64150750b9d48f93717fd.jpg",
-      "publishedAt": "2026-12-16",
-      "durationSeconds": 32135,
-      "stats": {
-        "views": 31,
-        "likes": 10,
-        "danmaku": 0,
-        "favorites": 2,
-        "coins": 4
-      }
-    },
     {
       "id": "BV1dKCaz6E7V",
       "provider": "bilibili",
@@ -2253,36 +2235,36 @@
       }
     },
     {
-      "id": "BV1X3R4BwEL5",
+      "id": "BV1ubRyBCECk",
       "provider": "bilibili",
       "title": {
-        "zh": "30:49"
+        "zh": "35:24"
       },
-      "url": "https://www.bilibili.com/video/BV1X3R4BwEL5",
-      "coverUrl": "https://i2.hdslb.com/bfs/archive/5e8900618dc2584593ef6659e1df8ef6f385f923.jpg",
-      "publishedAt": "2026-05-06",
-      "durationSeconds": 2245,
+      "url": "https://www.bilibili.com/video/BV1ubRyBCECk",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e5f84b2ac8195109f889f4eb8043faf8d334a7cf.jpg",
+      "publishedAt": "2026-05-05",
+      "durationSeconds": 2420,
       "stats": {
-        "views": 131,
-        "likes": 3,
-        "danmaku": 0,
-        "favorites": 0,
-        "coins": 0
+        "views": 189,
+        "likes": 8,
+        "danmaku": 1,
+        "favorites": 1,
+        "coins": 2
       }
     },
     {
-      "id": "BV1tJR4BdEBr",
+      "id": "BV1JL9kBDEiT",
       "provider": "bilibili",
       "title": {
-        "zh": "31:15"
+        "zh": "31:32"
       },
-      "url": "https://www.bilibili.com/video/BV1tJR4BdEBr",
-      "coverUrl": "https://i2.hdslb.com/bfs/archive/1537c6cc1c585094e8a12af09783cd8051e197a7.jpg",
-      "publishedAt": "2026-05-06",
-      "durationSeconds": 2213,
+      "url": "https://www.bilibili.com/video/BV1JL9kBDEiT",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f82731cbf2c2664c30f66f78b3b5846e188cfde4.jpg",
+      "publishedAt": "2026-04-28",
+      "durationSeconds": 2391,
       "stats": {
-        "views": 148,
-        "likes": 2,
+        "views": 124,
+        "likes": 3,
         "danmaku": 0,
         "favorites": 0,
         "coins": 0
@@ -2307,6 +2289,42 @@
       }
     },
     {
+      "id": "BV1tJR4BdEBr",
+      "provider": "bilibili",
+      "title": {
+        "zh": "31:15"
+      },
+      "url": "https://www.bilibili.com/video/BV1tJR4BdEBr",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/1537c6cc1c585094e8a12af09783cd8051e197a7.jpg",
+      "publishedAt": "2026-05-06",
+      "durationSeconds": 2213,
+      "stats": {
+        "views": 148,
+        "likes": 2,
+        "danmaku": 0,
+        "favorites": 0,
+        "coins": 0
+      }
+    },
+    {
+      "id": "BV1X3R4BwEL5",
+      "provider": "bilibili",
+      "title": {
+        "zh": "30:49"
+      },
+      "url": "https://www.bilibili.com/video/BV1X3R4BwEL5",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5e8900618dc2584593ef6659e1df8ef6f385f923.jpg",
+      "publishedAt": "2026-05-06",
+      "durationSeconds": 2245,
+      "stats": {
+        "views": 131,
+        "likes": 3,
+        "danmaku": 0,
+        "favorites": 0,
+        "coins": 0
+      }
+    },
+    {
       "id": "BV1sVRnBiEvu",
       "provider": "bilibili",
       "title": {
@@ -2321,24 +2339,6 @@
         "likes": 8,
         "danmaku": 0,
         "favorites": 0,
-        "coins": 2
-      }
-    },
-    {
-      "id": "BV1ubRyBCECk",
-      "provider": "bilibili",
-      "title": {
-        "zh": "35:24"
-      },
-      "url": "https://www.bilibili.com/video/BV1ubRyBCECk",
-      "coverUrl": "https://i2.hdslb.com/bfs/archive/e5f84b2ac8195109f889f4eb8043faf8d334a7cf.jpg",
-      "publishedAt": "2026-05-05",
-      "durationSeconds": 2420,
-      "stats": {
-        "views": 189,
-        "likes": 8,
-        "danmaku": 1,
-        "favorites": 1,
         "coins": 2
       }
     },
@@ -2361,38 +2361,20 @@
       }
     },
     {
-      "id": "BV1JL9kBDEiT",
+      "id": "BV1GXdcBwEzS",
       "provider": "bilibili",
       "title": {
-        "zh": "31:32"
+        "zh": "43:46"
       },
-      "url": "https://www.bilibili.com/video/BV1JL9kBDEiT",
-      "coverUrl": "https://i2.hdslb.com/bfs/archive/f82731cbf2c2664c30f66f78b3b5846e188cfde4.jpg",
-      "publishedAt": "2026-04-28",
-      "durationSeconds": 2391,
+      "url": "https://www.bilibili.com/video/BV1GXdcBwEzS",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7b9010cc76507fde30c7b3684d3a2d2661ae61e7.jpg",
+      "publishedAt": "2026-05-07",
+      "durationSeconds": 2912,
       "stats": {
-        "views": 124,
-        "likes": 3,
+        "views": 158,
+        "likes": 5,
         "danmaku": 0,
-        "favorites": 0,
-        "coins": 0
-      }
-    },
-    {
-      "id": "BV1bTRnB6EKD",
-      "provider": "bilibili",
-      "title": {
-        "zh": "33:43"
-      },
-      "url": "https://www.bilibili.com/video/BV1bTRnB6EKD",
-      "coverUrl": "https://i1.hdslb.com/bfs/archive/20e14089f7a657f2f9ef6538fe0d3912fb7d4d2f.jpg",
-      "publishedAt": "2026-05-05",
-      "durationSeconds": 2467,
-      "stats": {
-        "views": 105,
-        "likes": 4,
-        "danmaku": 0,
-        "favorites": 0,
+        "favorites": 1,
         "coins": 0
       }
     },
@@ -2415,20 +2397,20 @@
       }
     },
     {
-      "id": "BV1GXdcBwEzS",
+      "id": "BV1bTRnB6EKD",
       "provider": "bilibili",
       "title": {
-        "zh": "43:46"
+        "zh": "33:43"
       },
-      "url": "https://www.bilibili.com/video/BV1GXdcBwEzS",
-      "coverUrl": "https://i0.hdslb.com/bfs/archive/7b9010cc76507fde30c7b3684d3a2d2661ae61e7.jpg",
-      "publishedAt": "2026-05-07",
-      "durationSeconds": 2912,
+      "url": "https://www.bilibili.com/video/BV1bTRnB6EKD",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/20e14089f7a657f2f9ef6538fe0d3912fb7d4d2f.jpg",
+      "publishedAt": "2026-05-05",
+      "durationSeconds": 2467,
       "stats": {
-        "views": 158,
-        "likes": 5,
+        "views": 105,
+        "likes": 4,
         "danmaku": 0,
-        "favorites": 1,
+        "favorites": 0,
         "coins": 0
       }
     },
