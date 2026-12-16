@@ -1,0 +1,40 @@
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { formatTime } from "../src/lib/time.mjs";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const output = path.join(root, "google-sheet");
+const read = async (name) => JSON.parse(await readFile(path.join(root, "data", name), "utf8"));
+const [collections, segments, pbs, videos, board] = await Promise.all(["collections.json", "segments.json", "pbs.json", "videos.json", "leaderboard.json"].map(read));
+const cell = (value) => {
+  const text = value === null || value === undefined ? "" : String(value);
+  return /[",\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
+};
+const csv = (rows) => `${rows.map((row) => row.map(cell).join(",")).join("\r\n")}\r\n`;
+const files = {
+  "01-合集.csv": [
+    ["id", "titleZh", "titleEn", "type", "sort", "expectedCount", "segmentId", "hidden"],
+    ...collections.map((item) => [item.id, item.title, item.titleEn || item.title, item.type, item.sort, item.expectedCount, item.segmentId || "", "FALSE"])
+  ],
+  "02-视频.csv": [
+    ["collectionId", "videoId", "sort", "titleZh", "publishedAt", "durationSeconds", "hidden"],
+    ...Object.entries(videos.memberships).flatMap(([collectionId, rows]) => rows.map(([videoId, titleZh, publishedAt, duration], index) => [collectionId, videoId, index + 1, titleZh, publishedAt, duration, "FALSE"]))
+  ],
+  "03-分段.csv": [
+    ["id", "label", "labelEn", "order"],
+    ...segments.map((item) => [item.id, item.label, item.labelEn || item.label, item.order])
+  ],
+  "04-PB.csv": [
+    ["id", "category", "segmentId", "completedOn", "time", "videoId", "published"],
+    ...pbs.map((item) => [item.id, item.category, item.segmentId || "", item.completedOn, formatTime(item.timeMs), item.videoId, item.published === false ? "FALSE" : "TRUE"])
+  ],
+  "05-排行榜.csv": [
+    ["id", "segmentId", "rulesetId", "status", "reason", "runner", "date", "time", "videoUrl", "proofUrl", "published"],
+    ...board.runs.map((item) => [item.id, item.segmentId, item.rulesetId, item.status, item.reason || "", item.runner, item.date, formatTime(item.timeMs), item.videoUrl || "", item.proofUrl || "", item.published === false ? "FALSE" : "TRUE"])
+  ],
+  "06-翻译.csv": [["type", "id", "locale", "title", "description"]]
+};
+await mkdir(output, { recursive: true });
+for (const [name, rows] of Object.entries(files)) await writeFile(path.join(output, name), csv(rows), "utf8");
+console.log(`Wrote ${Object.keys(files).length} CSV files to google-sheet/. Import each file as a separate sheet in the same workbook.`);

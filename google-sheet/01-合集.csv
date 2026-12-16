@@ -1,0 +1,15 @@
+id,titleZh,titleEn,type,sort,expectedCount,segmentId,hidden
+clips-mystery,神秘切片,神秘切片,collection,1,26,,FALSE
+projects,小项目PBs,小项目PBs,collection,2,20,,FALSE
+clips-speedrun,速通切片合集,速通切片合集,collection,3,13,,FALSE
+aa-26,26.2-26.3 AA PBs,26.2-26.3 AA PBs,collection,4,6,26.2-26.3,FALSE
+any-pb,1.21+ Any% PBs,1.21+ Any% PBs,collection,5,13,,FALSE
+pig-route,自己改编的猪堡路线,自己改编的猪堡路线,collection,6,2,,FALSE
+bac-solo,26.2 HC BAC Solo(114h),26.2 HC BAC Solo(114h),collection,7,18,,FALSE
+aa-261,26.1 AA PBs,26.1 AA PBs,collection,8,5,26.1,FALSE
+bac-coop,26.2 BAC coop 99h30m,26.2 BAC coop 99h30m,collection,9,17,,FALSE
+points-race,积分赛（非PB）,积分赛（非PB）,collection,10,32,,FALSE
+bingo-pb,Bingo PBs,Bingo PBs,collection,11,4,,FALSE
+aa-12110,1.21.10 AA PBs,1.21.10 AA PBs,collection,12,6,1.21.6-1.21.10,FALSE
+bingo-noreset,Bingo简单100noreset,Bingo简单100noreset,collection,13,21,,FALSE
+bingo-project,Bingo项目,Bingo项目,series,14,5,,FALSE

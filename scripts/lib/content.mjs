@@ -1,0 +1,98 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+import { validatePB } from "../../src/lib/core.mjs";
+
+async function json(root, relative) {
+  return JSON.parse(await readFile(path.join(root, relative), "utf8"));
+}
+
+export async function loadContent(root) {
+  const [categories, profile, rawPBs, segments, collections, videoData, leaderboard, syncState] = await Promise.all([
+    json(root, "data/categories.json"),
+    json(root, "data/profile.json"),
+    json(root, "data/pbs.json"),
+    json(root, "data/segments.json"),
+    json(root, "data/collections.json"),
+    json(root, "data/videos.json"),
+    json(root, "data/leaderboard.json"),
+    json(root, "data/sync-state.json")
+  ]);
+  const [allVideoData, twitchData] = await Promise.all([
+    readFile(path.join(root, "data/all-videos.json"), "utf8").then(JSON.parse).catch(() => null),
+    json(root, "data/twitch-clips.json").catch(() => ({ syncedAt: null, clips: [] }))
+  ]);
+  const issues = [];
+  const seen = new Set();
+  const pbs = [];
+  for (const record of rawPBs) {
+    const errors = validatePB(record, categories, segments);
+    if (seen.has(record.id)) errors.push(`重复 id ${record.id}`);
+    if (errors.length) issues.push({ record: record.id || "(unknown)", errors });
+    else {
+      pbs.push(record);
+      seen.add(record.id);
+    }
+  }
+  const videos = [];
+  const byId = new Map();
+  const memberships = [];
+  const collectionIds = new Set(collections.filter((item) => item.hidden !== true).map((item) => item.id));
+  for (const collection of collections.filter((item) => item.hidden !== true).sort((a, b) => a.sort - b.sort)) {
+    const rows = videoData.memberships?.[collection.id] || [];
+    rows.forEach(([videoId, titleZh, publishedAt, durationSeconds], index) => {
+      const stats = videoData.stats?.[videoId] || {};
+      const metrics = stats.stats || stats;
+      const video = byId.get(videoId) || {
+        id: videoId,
+        provider: "bilibili",
+        title: { zh: titleZh, ...(stats.titleEn ? { en: stats.titleEn } : {}) },
+        url: `https://www.bilibili.com/video/${videoId}`,
+        coverUrl: stats.coverUrl || null,
+        publishedAt,
+        durationSeconds,
+        stats: {
+          views: metrics.views ?? null,
+          likes: metrics.likes ?? null,
+          danmaku: metrics.danmaku ?? null,
+          favorites: metrics.favorites ?? null,
+          coins: metrics.coins ?? null
+        }
+      };
+      if (!byId.has(videoId)) {
+        videos.push(video);
+        byId.set(videoId, video);
+      }
+      memberships.push({ collectionId: collection.id, videoId, order: index + 1, video });
+    });
+  }
+  for (const membership of memberships) {
+    if (!collectionIds.has(membership.collectionId)) issues.push({ record: membership.videoId, errors: ["未知合集"] });
+  }
+  const pbsWithVersion = pbs.map((record) => {
+    if (record.version) return record;
+    const title = byId.get(record.videoId)?.title.zh || "";
+    return { ...record, version: title.match(/\b(1\.21\.\d+|26\.\d+)\b/i)?.[1] || "" };
+  });
+  return {
+    categories,
+    profile,
+    pbs: pbsWithVersion,
+    segments: [...segments].sort((a, b) => a.order - b.order),
+    collections: [...collections].sort((a, b) => a.sort - b.sort),
+    videos,
+    allVideos: allVideoData?.videos?.length ? allVideoData.videos : videos,
+    allVideosSyncedAt: allVideoData?.syncedAt || videoData.syncedAt,
+    twitchClips: twitchData,
+    byVideoId: Object.fromEntries(byId),
+    memberships,
+    videosSyncedAt: videoData.syncedAt,
+    videosSourceMode: videoData.sourceMode,
+    leaderboard: {
+      ...leaderboard,
+      runs: (leaderboard.runs || []).filter((run) => run.published !== false),
+      verifiableRuns: (leaderboard.verifiableRuns || []).filter((run) => run.published !== false)
+    },
+    syncState,
+    issues
+  };
+}

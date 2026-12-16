@@ -1,0 +1,20 @@
+{
+  "name": "ttkuilei-speedrun-console",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A bilingual, static speedrun dashboard for ttkuilei.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "sync": "node scripts/sync.mjs",
+    "uploads": "node scripts/import-uploads.mjs",
+    "twitch": "node scripts/sync-twitch.mjs",
+    "sheets": "node scripts/export-sheets.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

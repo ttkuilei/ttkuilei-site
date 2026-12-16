@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ANY",
+    "slug": "any-percent",
+    "label": { "zh": "Any%", "en": "Any%" },
+    "descriptor": { "zh": "末影龙快速通关", "en": "Dragon fast route" },
+    "line": "solid"
+  },
+  {
+    "id": "AA",
+    "slug": "all-advancements",
+    "label": { "zh": "AA", "en": "AA" },
+    "descriptor": { "zh": "高版本全进度", "en": "All Advancements" },
+    "line": "solid"
+  },
+  {
+    "id": "AA_NO_THUNDER",
+    "slug": "all-advancements-no-thunder",
+    "label": { "zh": "AA · 无雷", "en": "AA · No Thunder" },
+    "descriptor": { "zh": "AA 路线分支", "en": "Alternative AA branch" },
+    "line": "dashed"
+  }
+]

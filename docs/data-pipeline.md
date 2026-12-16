@@ -1,0 +1,50 @@
+# 统一表格说明
+
+工作簿名建议为 `ttkuilei 站点数据`。每个工作表第一行是表头。`是/TRUE/1` 表示勾选，`否/FALSE/0` 表示关闭；`published` 或 `hidden` 留空时按未发布／隐藏处理。
+
+## `合集`
+
+`id,titleZh,titleEn,type,sort,expectedCount,segmentId,hidden`
+
+- `id` 是网站内部稳定的合集编号。
+- `type` 填 `collection` 或 `series`。
+- `sort` 控制合集目录顺序。
+- 只有 AA PB 合集填写 `segmentId`。
+
+## `视频`
+
+`collectionId,videoId,sort,titleZh,publishedAt,durationSeconds,hidden`
+
+一行表示一个视频在一个合集里的位置。`videoId` 是 BV 号，日期写 `YYYY-MM-DD`。新增视频可以只填前三列，同步会从 B 站取得标题、日期、时长、封面和统计。同一个 BV 可以在两个合集各占一行，统计只取一次。
+
+## `分段`
+
+`id,label,labelEn,order`
+
+它是排行榜的版本分段，也是 AA 图的数据点颜色。新版本规则成立时新增一行；不要为了合并颜色而合并实际不同的榜单分段。
+
+## `PB`
+
+`id,category,segmentId,completedOn,time,videoId,published`
+
+- `category` 填 `AA`、`AA_NO_THUNDER` 或 `ANY`。
+- AA 两类的 `segmentId` 必填；Any% 留空。
+- `time` 写 `6:37:32`、`20:28.061` 等最终时间。
+- 同一个 BV 可关联两条成绩，例如同一视频同时给出普通 AA 和无雷结果。
+- 这里没有累计分段列。同步不会从标题猜时间；只有明确登记且 `published=TRUE` 的行才进图。
+
+## `排行榜`
+
+`id,segmentId,rulesetId,status,reason,runner,date,time,videoUrl,proofUrl,published`
+
+`status` 对应原榜 Check：`verified` 为已过审，`yes` 为符合 SRC 规则但尚未过审，`no` 为不合规；`reason` 在 `no` 时保存不过审原因，例如 `Used SQ`。网站按“分段 + 规则版本”统一排名，状态不拆开名次。`videoUrl` 和 `proofUrl` 可留空；空值不显示链接。原社区表格继续保留为公开来源。
+
+## `翻译`
+
+`type,id,locale,title,description`
+
+`locale` 填 `en`。目前只需覆盖视频标题；`id` 用 BV 号。标题留空时使用机器译文，机器也不可用时显示中文原文。
+
+## 同步与失败
+
+同步器逐 BV 获取公开视频信息，有限速等待。单个视频失败时保留该视频旧快照；整张表暂不可用时保留上一份有效数据文件。每次成功同步记录统一更新时间，页面超过六小时会标明滞后。
