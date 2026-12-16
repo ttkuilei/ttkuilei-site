@@ -70,7 +70,9 @@ export async function loadContent(root) {
   }
   const pbsWithVersion = pbs.map((record) => {
     if (record.version) return record;
-    const title = byId.get(record.videoId)?.title.zh || "";
+    const title = byId.get(record.videoId)?.title.zh
+      || allVideoData?.videos?.find((video) => video.id === record.videoId)?.title?.zh
+      || "";
     return { ...record, version: title.match(/\b(1\.21\.\d+|26\.\d+)\b/i)?.[1] || "" };
   });
   return {

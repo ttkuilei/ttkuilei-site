@@ -70,9 +70,17 @@ if (characterStage && skinCanvas && globalThis.skinview3d?.SkinViewer) {
   }
 }
 
-function segmentIndex(payload, id) { return Math.max(0, payload.segments.findIndex((segment) => segment.id === id)); }
 function segmentLabel(payload, id) { return payload.segments.find((segment) => segment.id === id)?.label || id || "—"; }
 function pbTime(value, category) { return formatTime(value, { milliseconds: category === "ANY" }); }
+function versionClass(version) { return `version-${String(version || "unknown").replace(/[^a-zA-Z0-9]+/g, "-")}`; }
+function versionGroup(payload, version) {
+  const value = String(version || "");
+  if (["26.2", "26.3"].includes(value)) return { id: "26.2-26.3", label: segmentLabel(payload, "26.2-26.3"), className: versionClass(value) };
+  if (value === "26.4" || value === "26.1") return { id: value, label: value, className: versionClass(value) };
+  if (/^1\.21\.(?:6|7|8|9|10)$/.test(value)) return { id: "1.21.6-1.21.10", label: segmentLabel(payload, "1.21.6-1.21.10"), className: versionClass(value) };
+  if (/^1\.21(?:\.|$)/.test(value)) return { id: "1.21-1.21.5", label: segmentLabel(payload, "1.21-1.21.5"), className: versionClass(value) };
+  return { id: value || "unknown", label: value || "—", className: versionClass(value) };
+}
 
 function chartPath(points, xScale, yScale) {
   return points.map((point, index) => {
@@ -141,14 +149,27 @@ function initChart(rootElement) {
     }).join("");
     let lines = "", dots = "";
     for (const item of series) {
-      const color = state.category === "AA" ? `segment-${segmentIndex(payload, item.segmentId)}` : "neutral";
-      lines += `<path class="series-line ${color}" d="${chartPath(item.points, x, y)}"/>`;
-      for (const dashed of item.dashedPaths) lines += `<path class="series-line dashed ${color}" d="${chartPath(dashed, x, y)}"/>`;
+      if (item.points.length === 1) {
+        const point = item.points[0];
+        const px = x(Date.parse(point.completedOn));
+        const py = y(point.valueMs);
+        lines += `<path class="series-line ${versionClass(point.version)}" d="M${(px - 20).toFixed(1)},${py.toFixed(1)}H${px.toFixed(1)}"/>`;
+      }
+      for (let index = 1; index < item.points.length; index += 1) {
+        const edge = [item.points[index - 1], item.points[index]];
+        lines += `<path class="series-line ${versionClass(item.points[index].version)}" d="${chartPath(edge, x, y)}"/>`;
+      }
+      for (const dashed of item.dashedPaths) {
+        for (let index = 1; index < dashed.length; index += 1) {
+          const edge = [dashed[index - 1], dashed[index]];
+          lines += `<path class="series-line dashed ${versionClass(dashed[index].version)}" d="${chartPath(edge, x, y)}"/>`;
+        }
+      }
       for (const point of item.events) {
         const px = x(Date.parse(point.completedOn)), py = y(point.valueMs);
         const name = point.category === "AA_NO_THUNDER" ? "AA · 无雷" : point.category === "ANY" ? "Any%" : "AA";
         const text = `${state.category === "AA" ? `${segmentLabel(payload, item.segmentId)} · ` : ""}${name}, ${dateText(point.completedOn)}, ${pbTime(point.timeMs, point.category)}`;
-        dots += `<g class="chart-point ${color} ${point.branch === "no-thunder" ? "hollow" : ""}" tabindex="0" role="link" data-point="${series.indexOf(item)}:${item.events.indexOf(point)}" aria-label="${esc(text)}"><circle class="hit" cx="${px}" cy="${py}" r="16"/><circle class="dot" cx="${px}" cy="${py}" r="5"/></g>`;
+        dots += `<g class="chart-point ${point.branch === "no-thunder" ? "hollow" : ""}" tabindex="0" role="link" data-point="${series.indexOf(item)}:${item.events.indexOf(point)}" aria-label="${esc(text)}"><circle class="hit" cx="${px}" cy="${py}" r="16"/><circle class="dot" cx="${px}" cy="${py}" r="5"/></g>`;
       }
     }
     stage.innerHTML = `<div class="chart-x-sticky" style="width:${width}px" aria-hidden="true">${xLabels}</div><svg class="pb-svg" viewBox="0 0 ${width} ${height}" role="img"><title>${esc(state.category === "AA" ? ui.pbProgress : ui.anyProgress)}</title>${grid}${lines}${dots}</svg><div class="tooltip" data-tooltip hidden></div>`;
@@ -171,12 +192,14 @@ function initChart(rootElement) {
         if (event.key === "Enter" && point.videoId) window.open(`https://www.bilibili.com/video/${point.videoId}`, "_blank", "noopener,noreferrer");
       });
     }
-    const legendHtml = state.category === "AA"
-      ? series.map((item) => {
-          const color = `segment-${segmentIndex(payload, item.segmentId)}`;
-          return `<span><i class="line-swatch ${color}"></i>${esc(segmentLabel(payload, item.segmentId))}${item.dashedPaths.length ? ` <i class="line-swatch dashed ${color}"></i>${esc(ui.dashed.split(" · ").at(-1))}` : ""}</span>`;
-        }).join("")
-      : `<span><i class="line-swatch neutral"></i>Any%</span>`;
+    const versionGroups = new Map();
+    for (const point of series.flatMap((item) => item.events)) {
+      const group = versionGroup(payload, point.version);
+      if (!versionGroups.has(group.id)) versionGroups.set(group.id, group);
+    }
+    const versionLegend = [...versionGroups.values()].map((group) => `<span><i class="line-swatch ${group.className}"></i>${esc(group.label)}</span>`).join("");
+    const styleLegend = `<span><i class="line-swatch style-key"></i>${esc(state.category === "AA" ? ui.line : "Any%")}${state.category === "AA" && series.some((item) => item.dashedPaths.length) ? ` <i class="line-swatch dashed style-key"></i>${esc(ui.dashed.split(" · ").at(-1))}` : ""}</span>`;
+    const legendHtml = versionLegend + styleLegend;
     legend.innerHTML = legendHtml;
     rootElement.querySelector("[data-chart-table]").innerHTML = `<table><thead><tr><th>${esc(ui.date)}</th><th>${esc(ui.segment)}</th><th>AA / Any%</th><th>${esc(ui.version)}</th><th>${esc(ui.time)}</th><th>${esc(ui.video)}</th></tr></thead><tbody>${series.flatMap((item) => item.events.map((point) => `<tr><td>${esc(point.completedOn)}</td><td>${esc(segmentLabel(payload, point.segmentId))}</td><td>${esc(point.category === "AA_NO_THUNDER" ? ui.dashed : point.category === "ANY" ? "Any%" : "AA")}</td><td>${esc(point.version || "—")}</td><td class="mono">${esc(pbTime(point.timeMs, point.category))}</td><td><a href="https://www.bilibili.com/video/${esc(point.videoId)}" target="_blank" rel="noopener noreferrer">${esc(point.videoId)} ↗</a></td></tr>`)).join("")}</tbody></table>`;
   }

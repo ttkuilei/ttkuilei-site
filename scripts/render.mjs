@@ -2,14 +2,14 @@ import { currentBest, rankLeaderboard, usedSegments } from "../src/lib/core.mjs"
 import { formatCount, formatDelta, formatDuration, formatTime } from "../src/lib/time.mjs";
 
 const LANGS = { zh: "zh-CN", en: "en" };
-const PAGES = ["home", "runs", "clips", "videos", "projects", "leaderboard"];
+const PAGES = ["home", "runs", "leaderboard", "clips", "projects", "videos"];
 const TEXT = {
   zh: {
-    nav: ["首页", "成绩", "速通切片", "所有视频", "小项目", "AA榜单"],
+    nav: ["首页", "成绩", "AA榜单", "速通切片", "小项目", "所有视频"],
     tagline: "Minecraft高版本速通玩家",
     profile: "B 站主页", light: "亮色", dark: "暗色", language: "EN",
     home: "首页", runs: "成绩", collections: "合集与系列", videos: "所有视频", projects: "小项目", leaderboard: "AA榜单",
-    runsNote: "AA 与 Any% 的 PB 走势图。AA 线的颜色代表榜单分段。",
+    runsNote: "AA 与 Any% 的 PB 走势图。线的颜色代表游戏版本。",
     collectionsNote: "全部 B 站合集与系列，按原合集顺序排列。", projectsNote: "一些杂项分类，大多通过重开获得。",
     clips: "速通切片", clipsNote: "来自 Bilibili 的速通切片，按发布时间从新到旧排列。",
     videosNote: "全部 B 站投稿，按发布时间排列，互动数据会自动刷新。",
@@ -30,11 +30,11 @@ const TEXT = {
     collapse: "折叠", expand: "展开", noResults: "没有符合条件的内容。"
   },
   en: {
-    nav: ["Home", "PB Graphs", "Clips", "All Videos", "Misc Categories", "AA Leaderboard"],
+    nav: ["Home", "PB Graphs", "AA Leaderboard", "Clips", "Misc Categories", "All Videos"],
     tagline: "Minecraft Speedrunner · Modern Versions · All Advancements",
     profile: "Bilibili", light: "Light", dark: "Dark", language: "中文",
     home: "Home", runs: "PB Graphs", collections: "Collections", videos: "All Videos", projects: "Misc Categories", leaderboard: "AA Leaderboard",
-    runsNote: "PB progression for AA and Any%. Line colours in AA identify leaderboard splits.",
+    runsNote: "PB progression for AA and Any%. Line colours identify game versions.",
     collectionsNote: "Every Bilibili collection and series, in its original order.", projectsNote: "Some miscellaneous categories, mostly got by resetting.",
     clips: "Speedrun clips", clipsNote: "Speedrun clips from Bilibili, newest first.",
     videosNote: "Every Bilibili upload, newest first. Engagement data refreshes automatically.",
@@ -83,7 +83,7 @@ function layout(content, locale, page, title, body) {
   const other = locale === "zh" ? "en" : "zh";
   const nav = PAGES.map((item, index) => `<a href="${href(locale, item)}"${item === page ? ' aria-current="page"' : ""}>${a(t.nav[index])}</a>`).join("");
   const themeScript = `(function(){try{var s=localStorage.getItem("ttkuilei-theme");var d=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches;document.documentElement.dataset.theme=s==="dark"||s==="light"?s:(d?"dark":"light")}catch(e){document.documentElement.dataset.theme="light"}})();`;
-  return `<!doctype html><html lang="${LANGS[locale]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#0b1322"><title>${a(title)} · ttkuilei</title><meta name="description" content="${a(page === "home" ? t.tagline : title)}"><script>${themeScript}</script><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/styles.css"><script src="/assets/vendor/skinview3d.bundle.js"></script><script type="module" src="/assets/app.js"></script></head><body>
+  return `<!doctype html><html lang="${LANGS[locale]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#0b1322"><title>${a(title)} · ttkuilei</title><meta name="description" content="${a(page === "home" ? t.tagline : title)}"><script>${themeScript}</script><link rel="icon" href="/assets/favicon.png" type="image/png" sizes="any"><link rel="stylesheet" href="/assets/styles.css"><script src="/assets/vendor/skinview3d.bundle.js"></script><script type="module" src="/assets/app.js"></script></head><body>
   <a class="skip" href="#main">跳到主要内容</a>
   <header class="header"><div class="shell header-inner"><a class="brand" href="${href(locale)}"><span class="mc-avatar" aria-hidden="true"></span><span class="brand-copy"><strong>ttkuilei</strong><small>MCSR for fun</small></span></a><nav aria-label="主导航">${nav}</nav><div class="header-actions"><button class="icon-button" type="button" data-theme-toggle aria-label="${a(t.dark)}"><span data-theme-icon>◐</span><span data-theme-label>${a(t.dark)}</span></button><a class="lang" href="${href(other, page)}" data-language-link="${href(other, page)}">${a(t.language)}</a></div></div></header>
   <main id="main">${body}</main>
@@ -110,7 +110,7 @@ function chart(content, locale, id) {
   const t = TEXT[locale];
   const shown = new Set(usedSegments(content.pbs, "AA"));
   const used = content.segments.filter((segment) => shown.has(segment.id));
-  const segments = `<button type="button" data-segment-filter="" class="chip is-active">${a(t.allSegments)}</button>` + used.map((segment) => `<button type="button" data-segment-filter="${a(segment.id)}" class="chip"><i class="segment-dot segment-${content.segments.indexOf(segment)}"></i>${a(segment.label)}</button>`).join("");
+  const segments = `<button type="button" data-segment-filter="" class="chip is-active">${a(t.allSegments)}</button>` + used.map((segment) => `<button type="button" data-segment-filter="${a(segment.id)}" class="chip">${a(segment.label)}</button>`).join("");
   return `<section class="panel chart-panel" data-chart data-chart-id="${id}"><script type="application/json" data-chart-data>${json(chartPayload(content, locale))}</script>
     <div class="chart-controls"><div class="segmented" role="group"><button type="button" class="is-active" data-category="AA">AA</button><button type="button" data-category="ANY">Any%</button></div><div class="chips" data-segment-chips>${segments}</div></div>
     <div class="chart-summary"><div><small data-summary-title>${a(t.current)}</small><strong data-summary-time>—</strong><span data-summary-meta></span></div><div data-segment-summary hidden><small>${a(t.segmentBest)}</small><strong data-segment-time>—</strong><span data-segment-meta></span></div></div>
@@ -246,5 +246,5 @@ export function renderPage(content, locale, page) {
 }
 
 export function renderRootRedirect() {
-  return `<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>ttkuilei</title><script>try{location.replace((localStorage.getItem("ttkuilei-locale")==="en"?"/en/":"/zh/")+location.hash)}catch(e){location.replace("/zh/")}</script><body><a href="/zh/">中文</a> · <a href="/en/">English</a></body></html>`;
+  return `<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="icon" href="/assets/favicon.png" type="image/png" sizes="any"><title>ttkuilei</title><script>try{location.replace((localStorage.getItem("ttkuilei-locale")==="en"?"/en/":"/zh/")+location.hash)}catch(e){location.replace("/zh/")}</script><body><a href="/zh/">中文</a> · <a href="/en/">English</a></body></html>`;
 }

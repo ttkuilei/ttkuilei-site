@@ -22,6 +22,7 @@
   {"id":"aant-26-03","category":"AA_NO_THUNDER","segmentId":"26.2-26.3","completedOn":"2026-10-30","timeMs":24205000,"videoId":"BV12ixi6yEwp","published":true},
   {"id":"aa-26-04","category":"AA","segmentId":"26.2-26.3","completedOn":"2026-11-19","timeMs":22646000,"videoId":"BV1MVsh6wEq3","published":true},
   {"id":"aa-26-05","category":"AA","segmentId":"26.2-26.3","completedOn":"2026-12-01","timeMs":21825000,"videoId":"BV1EW1izaEd9","published":true},
+  {"id":"aa-264-01","category":"AA","segmentId":"26.4","completedOn":"2026-12-16","timeMs":26033000,"version":"26.4","videoId":"BV1wFmSzVEA6","published":true},
 
   {"id":"any-01","category":"ANY","segmentId":null,"completedOn":"2025-11-29","timeMs":2315217,"videoId":"BV1fuSwBZEXN","published":true},
   {"id":"any-02","category":"ANY","segmentId":null,"completedOn":"2025-12-02","timeMs":2185879,"videoId":"BV1c3S4BeEZs","published":true},
