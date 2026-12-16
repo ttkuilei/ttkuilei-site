@@ -162,7 +162,7 @@ img { display: block; max-width: 100%; }
 .chart-summary > div { display: grid; gap: 1px; }
 .chart-summary strong { font: 700 1.45rem/1.25 var(--mono); letter-spacing: -.045em; }
 .chart-summary span { color: var(--muted); font-size: .68rem; }
-.chart-stage { position: relative; width: 100%; min-width: 0; max-width: 100%; min-height: 300px; max-height: 540px; display: block; overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+.chart-stage { position: relative; width: 100%; min-width: 0; max-width: 100%; min-height: 300px; max-height: 540px; display: block; overflow: auto; overscroll-behavior: auto; scrollbar-width: thin; }
 .pb-svg { width: 860px; max-width: none; height: auto; overflow: visible; }
 .chart-x-sticky { position: sticky; top: 0; z-index: 4; height: 32px; color: var(--muted); background: var(--surface); border-bottom: 1px solid var(--line); font: 10px var(--mono); }
 .chart-x-sticky span { position: absolute; bottom: 8px; white-space: nowrap; }
