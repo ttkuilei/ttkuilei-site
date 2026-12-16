@@ -44,14 +44,19 @@ if (characterStage && skinCanvas && globalThis.skinview3d?.SkinViewer) {
     let targetYaw = 0, targetPitch = 0, yaw = 0, pitch = 0;
     const turn = (event) => {
       const rect = characterStage.getBoundingClientRect();
-      const x = Math.max(-1, Math.min(1, (event.clientX - rect.left - rect.width / 2) / (rect.width / 2)));
-      const y = Math.max(-1, Math.min(1, (event.clientY - rect.top - rect.height / 2) / (rect.height / 2)));
-      targetYaw = x * .62;
-      targetPitch = y * .24;
+      const centerX = rect.left + rect.width / 2;
+      const centerY = rect.top + rect.height / 2;
+      const rangeX = Math.max(window.innerWidth / 2, rect.width / 2);
+      const rangeY = Math.max(window.innerHeight / 2, rect.height / 2);
+      const x = Math.max(-1, Math.min(1, (event.clientX - centerX) / rangeX));
+      const y = Math.max(-1, Math.min(1, (event.clientY - centerY) / rangeY));
+      targetYaw = x * .9;
+      targetPitch = y * .28;
     };
     const rest = () => { targetYaw = 0; targetPitch = 0; };
-    characterStage.addEventListener("pointermove", turn);
-    characterStage.addEventListener("pointerleave", rest);
+    window.addEventListener("pointermove", turn, { passive: true });
+    document.documentElement.addEventListener("mouseleave", rest);
+    window.addEventListener("blur", rest);
     const animate = () => {
       yaw += (targetYaw - yaw) * .14;
       pitch += (targetPitch - pitch) * .14;
