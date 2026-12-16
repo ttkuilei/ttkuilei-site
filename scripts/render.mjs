@@ -223,7 +223,7 @@ function leaderboard(content, locale) {
         ].join("");
         return `<div class="board-row" data-board-row data-state="${a(row.status)}" data-search="${a(row.runner.toLowerCase())}"><span class="rank">${String(row.rank).padStart(2, "0")}</span><strong>${a(row.runner)}</strong><time>${a(date(row.date, locale))}</time><span class="mono time">${a(aaTime(row.timeMs))}</span><span class="state ${row.status}"${row.reason ? ` title="${a(row.reason)}" data-reason="${a(row.reason)}"` : ""}>${a(checkLabel(row.status))}</span><span class="evidence">${evidence}</span></div>`;
       }).join("");
-      return `<section class="board-group panel" data-board-group data-segment="${a(first.segmentId)}" data-ruleset="${a(first.rulesetId)}"><div class="board-group-head"><h2>${a(segmentLabel(first.segmentId))} <small>${a(t.state)}</small></h2><span>${rows.length} ${a(t.count)}</span></div><div class="board-table"><div class="board-row board-row--head"><span>#</span><span>${a(t.runner)}</span><span>${a(t.date)}</span><span>${a(t.time)}</span><span>${a(t.state)}</span><span>${a(t.evidence)}</span></div>${rowsHtml}</div></section>`;
+      return `<section class="board-group panel" data-board-group data-segment="${a(first.segmentId)}" data-ruleset="${a(first.rulesetId)}"><div class="board-group-head"><h2>${a(segmentLabel(first.segmentId))}</h2><span>${rows.length} ${a(t.count)}</span></div><div class="board-table"><div class="board-row board-row--head"><span>#</span><span>${a(t.runner)}</span><span>${a(t.date)}</span><span>${a(t.time)}</span><span>${a(t.state)}</span><span>${a(t.evidence)}</span></div>${rowsHtml}</div></section>`;
     }).join("");
   };
   const html = renderRows(ranked);
