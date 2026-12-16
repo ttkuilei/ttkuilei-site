@@ -9,8 +9,8 @@ const TEXT = {
     tagline: "Minecraft高版本速通玩家",
     profile: "B 站主页", light: "亮色", dark: "暗色", language: "EN",
     home: "首页", runs: "成绩", collections: "合集与系列", videos: "所有视频", projects: "小项目", leaderboard: "AA榜单",
-    runsNote: "AA 与 Any% 的 PB 走势图。AA 线的颜色代表游戏版本，Any% 使用统一配色。",
-    collectionsNote: "全部 B 站合集与系列，按原合集顺序排列。", projectsNote: "一些杂项分类，大多通过重开获得。",
+    runsNote: "AA 与 Any% 的 PB 走势图。",
+    collectionsNote: "全部 B 站合集与系列，按原合集顺序排列。", projectsNote: "一些小项目，大部分是重开顺手刷出来的。",
     clips: "速通切片", clipsNote: "来自 Bilibili 的速通切片，按发布时间从新到旧排列。",
     videosNote: "全部 B 站投稿，按发布时间排列，互动数据会自动刷新。",
     boardNote: "社区维护的 1.21+ AA RSG 榜单，非官方成绩。",
@@ -34,8 +34,8 @@ const TEXT = {
     tagline: "Minecraft Speedrunner · Modern Versions · All Advancements",
     profile: "Bilibili", light: "Light", dark: "Dark", language: "中文",
     home: "Home", runs: "PB Graphs", collections: "Collections", videos: "All Videos", projects: "Misc Categories", leaderboard: "AA Leaderboard",
-    runsNote: "PB progression for AA and Any%. AA line colours identify game versions; Any% uses one colour.",
-    collectionsNote: "Every Bilibili collection and series, in its original order.", projectsNote: "Some miscellaneous categories, mostly got by resetting.",
+    runsNote: "PB progression for AA and Any%.",
+    collectionsNote: "Every Bilibili collection and series, in its original order.", projectsNote: "Some small projects, mostly made while resetting runs.",
     clips: "Speedrun clips", clipsNote: "Speedrun clips from Bilibili, newest first.",
     videosNote: "Every Bilibili upload, newest first. Engagement data refreshes automatically.",
     boardNote: "A community-maintained 1.21+ AA RSG board. Results are not official.",
@@ -93,8 +93,14 @@ function layout(content, locale, page, title, body) {
 
 function chartPayload(content, locale) {
   const t = TEXT[locale];
+  const allById = new Map(content.allVideos.map((video) => [video.id, video]));
+  const videos = Object.fromEntries(content.pbs.flatMap((record) => {
+    const video = content.byVideoId[record.videoId] || allById.get(record.videoId);
+    return video ? [[record.videoId, { coverUrl: video.coverUrl || "" }]] : [];
+  }));
   return {
     pbs: content.pbs,
+    videos,
     segments: content.segments,
     locale,
     ui: {
@@ -200,6 +206,20 @@ function clipsPage(content, locale) {
     <div class="shell content"><div class="section-title"><h2>${locale === "zh" ? "Bilibili 切片合集" : "Bilibili Clips Compilations"}</h2><span>${rows.length} ${a(t.items)}</span></div><div class="collection-videos" data-live-stats>${rows.map((row) => videoRow(row.video, locale)).join("")}</div></div>`;
 }
 
+function projectsPage(content, locale) {
+  const t = TEXT[locale];
+  const groups = [
+    { id: "projects", title: "小项目PBs" },
+    { id: "bac-solo", title: locale === "zh" ? "26.2 BAC Solo" : "26.2 BAC Solo" },
+    { id: "bac-coop", title: locale === "zh" ? "26.3 BAC coop" : "26.3 BAC Co-op" }
+  ];
+  const columns = groups.map((group) => {
+    const rows = content.memberships.filter((item) => item.collectionId === group.id);
+    return `<section class="clips-column"><div class="section-title"><h2>${a(group.title)}</h2></div><div class="collection-videos">${rows.map((row) => videoRow(row.video, locale)).join("")}</div></section>`;
+  }).join("");
+  return `${pageHead(locale, t.projects, t.projectsNote)}<div class="shell content"><div class="clips-columns project-columns">${columns}</div></div>`;
+}
+
 function leaderboard(content, locale) {
   const t = TEXT[locale];
   const ranked = rankLeaderboard(content.leaderboard.runs);
@@ -223,7 +243,7 @@ function leaderboard(content, locale) {
         ].join("");
         return `<div class="board-row" data-board-row data-state="${a(row.status)}" data-search="${a(row.runner.toLowerCase())}"><span class="rank">${String(row.rank).padStart(2, "0")}</span><strong>${a(row.runner)}</strong><time>${a(date(row.date, locale))}</time><span class="mono time">${a(aaTime(row.timeMs))}</span><span class="state ${row.status}"${row.reason ? ` title="${a(row.reason)}" data-reason="${a(row.reason)}"` : ""}>${a(checkLabel(row.status))}</span><span class="evidence">${evidence}</span></div>`;
       }).join("");
-      return `<section class="board-group panel" data-board-group data-segment="${a(first.segmentId)}" data-ruleset="${a(first.rulesetId)}"><div class="board-group-head"><h2>${a(segmentLabel(first.segmentId))}</h2><span>${rows.length} ${a(t.count)}</span></div><div class="board-table"><div class="board-row board-row--head"><span>#</span><span>${a(t.runner)}</span><span>${a(t.date)}</span><span>${a(t.time)}</span><span>${a(t.state)}</span><span>${a(t.evidence)}</span></div>${rowsHtml}</div></section>`;
+      return `<section class="board-group panel" data-board-group data-segment="${a(first.segmentId)}" data-ruleset="${a(first.rulesetId)}"><div class="board-group-head"><h2>${a(segmentLabel(first.segmentId))}</h2><span data-group-count data-count-unit="${a(t.count)}">${rows.length} ${a(t.count)}</span></div><div class="board-table"><div class="board-row board-row--head"><span>#</span><span>${a(t.runner)}</span><span>${a(t.date)}</span><span>${a(t.time)}</span><span>${a(t.state)}</span><span>${a(t.evidence)}</span></div>${rowsHtml}</div></section>`;
     }).join("");
   };
   const html = renderRows(ranked);
@@ -240,7 +260,7 @@ export function renderPage(content, locale, page) {
   else if (page === "clips") body = clipsPage(content, locale);
   else if (page === "collections") body = collections(content, locale);
   else if (page === "videos") body = allVideosPage(content, locale);
-  else if (page === "projects") body = collections(content, locale, "projects");
+  else if (page === "projects") body = projectsPage(content, locale);
   else body = leaderboard(content, locale);
   return layout(content, locale, page, t[page], body);
 }

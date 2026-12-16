@@ -1,7 +1,25 @@
 {
-  "syncedAt": "2026-12-16T16:36:30.309Z",
+  "syncedAt": "2026-12-16T17:41:07.225Z",
   "sourceMode": "bilibili-collections",
   "videos": [
+    {
+      "id": "BV1wFmSzVEA6",
+      "provider": "bilibili",
+      "title": {
+        "zh": "[WR]26.4全进度速通首通7:13:53（纯原版无mod）"
+      },
+      "url": "https://www.bilibili.com/video/BV1wFmSzVEA6",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0149d854dbd35d320de64150750b9d48f93717fd.jpg",
+      "publishedAt": "2026-12-16",
+      "durationSeconds": 32135,
+      "stats": {
+        "views": 31,
+        "likes": 10,
+        "danmaku": 0,
+        "favorites": 2,
+        "coins": 4
+      }
+    },
     {
       "id": "BV1dKCaz6E7V",
       "provider": "bilibili",

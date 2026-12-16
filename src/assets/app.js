@@ -132,6 +132,7 @@ function initChart(rootElement) {
     const series = pbSeries(payload.pbs, state.category, state.segment);
     const points = series.flatMap((item) => item.events);
     if (!points.length) {
+      stage.onpointerdown = null;
       stage.innerHTML = `<p class="empty">${esc(ui.empty)}</p>`;
       legend.innerHTML = "";
       rootElement.querySelector("[data-chart-table]").innerHTML = "";
@@ -180,24 +181,61 @@ function initChart(rootElement) {
     }
     stage.innerHTML = `<div class="chart-x-sticky" style="width:${width}px" aria-hidden="true">${xLabels}</div><svg class="pb-svg" viewBox="0 0 ${width} ${height}" role="img"><title>${esc(state.category === "AA" ? ui.pbProgress : ui.anyProgress)}</title>${grid}${lines}${dots}</svg><div class="tooltip" data-tooltip hidden></div>`;
     const tooltip = stage.querySelector("[data-tooltip]");
+    let pinnedKey = null;
+    const clearPinned = () => {
+      pinnedKey = null;
+      tooltip.classList.remove("pinned");
+      for (const pinned of stage.querySelectorAll(".chart-point.is-pinned")) pinned.classList.remove("is-pinned");
+    };
     for (const pointElement of stage.querySelectorAll(".chart-point")) {
       const [si, pi] = pointElement.dataset.point.split(":").map(Number);
       const item = series[si], point = item.events[pi];
-      const show = () => {
-        tooltip.innerHTML = `<small>${esc(state.category === "AA" ? segmentLabel(payload, item.segmentId) : "Any%")} · ${esc(point.category === "AA_NO_THUNDER" ? ui.dashed : state.category === "ANY" ? "Any%" : "AA")}</small><strong>${esc(pbTime(point.timeMs, point.category))}</strong><dl><div><dt>${esc(ui.date)}</dt><dd>${esc(dateText(point.completedOn))}</dd></div><div><dt>${esc(ui.version)}</dt><dd>${esc(point.version || "—")}</dd></div><div><dt>${esc(ui.change)}</dt><dd>${esc(formatDelta(point.improvementMs))}</dd></div></dl><span>${esc(ui.open)} ↗</span>`;
+      const pointKey = pointElement.dataset.point;
+      const show = (pinned = false) => {
+        const coverUrl = payload.videos?.[point.videoId]?.coverUrl;
+        tooltip.innerHTML = `${coverUrl ? `<img class="tooltip-cover" src="${esc(coverUrl)}" alt="" referrerpolicy="no-referrer">` : ""}<small>${esc(state.category === "AA" ? segmentLabel(payload, item.segmentId) : "Any%")} · ${esc(point.category === "AA_NO_THUNDER" ? ui.dashed : state.category === "ANY" ? "Any%" : "AA")}</small><strong>${esc(pbTime(point.timeMs, point.category))}</strong><dl><div><dt>${esc(ui.date)}</dt><dd>${esc(dateText(point.completedOn))}</dd></div><div><dt>${esc(ui.version)}</dt><dd>${esc(point.version || "—")}</dd></div><div><dt>${esc(ui.change)}</dt><dd>${esc(formatDelta(point.improvementMs))}</dd></div></dl>${point.videoId ? `<a class="tooltip-link" href="https://www.bilibili.com/video/${esc(point.videoId)}" target="_blank" rel="noopener noreferrer">${esc(ui.open)} ↗</a>` : ""}`;
         tooltip.hidden = false;
+        tooltip.classList.toggle("pinned", pinned);
         const rect = pointElement.querySelector(".dot").getBoundingClientRect(), bounds = stage.getBoundingClientRect();
-        tooltip.style.left = `${Math.max(112, Math.min(stage.scrollWidth - 112, rect.left - bounds.left + stage.scrollLeft + 5))}px`;
-        tooltip.style.top = `${rect.top - bounds.top + stage.scrollTop - 10}px`;
+        const below = rect.top - bounds.top < 285;
+        tooltip.classList.toggle("below", below);
+        const halfWidth = tooltip.offsetWidth / 2;
+        const rawLeft = rect.left + rect.width / 2 - bounds.left + stage.scrollLeft;
+        const visibleLeft = stage.scrollLeft + halfWidth + 12;
+        const visibleRight = stage.scrollLeft + stage.clientWidth - halfWidth - 12;
+        tooltip.style.left = `${visibleRight >= visibleLeft ? Math.max(visibleLeft, Math.min(visibleRight, rawLeft)) : rawLeft}px`;
+        tooltip.style.top = below
+          ? `${rect.bottom - bounds.top + stage.scrollTop + 12}px`
+          : `${rect.top - bounds.top + stage.scrollTop - 10}px`;
       };
-      pointElement.addEventListener("pointerenter", show);
-      pointElement.addEventListener("pointerleave", () => { tooltip.hidden = true; });
-      pointElement.addEventListener("focus", show);
-      pointElement.addEventListener("blur", () => { tooltip.hidden = true; });
+      pointElement.addEventListener("pointerenter", () => { if (!pinnedKey) show(); });
+      pointElement.addEventListener("pointerleave", () => { if (!pinnedKey) tooltip.hidden = true; });
+      pointElement.addEventListener("focus", () => { if (!pinnedKey) show(); });
+      pointElement.addEventListener("blur", () => { if (!pinnedKey) tooltip.hidden = true; });
+      pointElement.addEventListener("click", () => {
+        if (pinnedKey === pointKey) {
+          clearPinned();
+          tooltip.hidden = true;
+          return;
+        }
+        clearPinned();
+        pinnedKey = pointKey;
+        pointElement.classList.add("is-pinned");
+        show(true);
+      });
       pointElement.addEventListener("keydown", (event) => {
         if (event.key === "Enter" && point.videoId) window.open(`https://www.bilibili.com/video/${point.videoId}`, "_blank", "noopener,noreferrer");
+        if (event.key === "Escape" && pinnedKey) {
+          clearPinned();
+          tooltip.hidden = true;
+        }
       });
     }
+    stage.onpointerdown = (event) => {
+      if (!pinnedKey || event.target.closest(".chart-point") || tooltip.contains(event.target)) return;
+      clearPinned();
+      tooltip.hidden = true;
+    };
     const versionGroups = new Map();
     for (const point of series.flatMap((item) => item.events)) {
       const group = versionGroup(payload, point.version);
@@ -295,6 +333,8 @@ if (boardRoot) {
         row.hidden = !match;
         if (match) count += 1;
       }
+      const countLabel = group.querySelector("[data-group-count]");
+      if (countLabel) countLabel.textContent = `${count} ${countLabel.dataset.countUnit}`;
       group.hidden = count === 0;
       any ||= count > 0;
     }
