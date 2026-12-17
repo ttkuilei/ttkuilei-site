@@ -48,13 +48,20 @@ function buildSegments(rows) {
   return rows.filter((row) => row.id && row.label).map((row) => ({ id: row.id, label: row.label || row.labelEn || row.id, order: Number(row.order) || 0 }));
 }
 
-function buildCollections(rows) {
+function buildCollections(rows, videoRows = []) {
+  const hiddenByCollection = new Map();
+  const hiddenVideoIds = new Set(videoRows.filter((row) => booleanValue(row.hidden) && row.videoId).map((row) => row.videoId));
+  for (const row of videoRows) {
+    if (row.videoId && row.collectionId && hiddenVideoIds.has(row.videoId)) {
+      hiddenByCollection.set(row.collectionId, (hiddenByCollection.get(row.collectionId) || 0) + 1);
+    }
+  }
   return rows.filter((row) => row.id && row.titleZh && !booleanValue(row.hidden)).map((row, index) => ({
     id: row.id,
     title: row.titleZh,
     titleEn: row.titleEn || row.titleZh,
     type: row.type || "collection",
-    expectedCount: Number(row.expectedCount) || 0,
+    expectedCount: Math.max(0, (Number(row.expectedCount) || 0) - (hiddenByCollection.get(row.id) || 0)),
     sort: Number(row.sort) || index + 1,
     ...(row.segmentId ? { segmentId: row.segmentId } : {})
   }));
@@ -99,7 +106,11 @@ function buildLeaderboard(rows, segments) {
 async function buildVideos(sheet, existing, translationRows) {
   const overrides = Object.fromEntries(translationRows.filter((row) => row.id && row.locale === "en" && row.title).map((row) => [row.id, row.title]));
   const cache = await readJson("data/translation-cache.json", {});
-  const ids = [...new Set(sheet["视频"].filter((row) => row.videoId && !booleanValue(row.hidden)).map((row) => row.videoId))];
+  const videoRows = sheet["视频"].filter((row) => row.videoId);
+  const hiddenVideoIds = [...new Set(videoRows.filter((row) => booleanValue(row.hidden)).map((row) => row.videoId))];
+  const hiddenVideoSet = new Set(hiddenVideoIds);
+  const visibleRows = videoRows.filter((row) => !hiddenVideoSet.has(row.videoId));
+  const ids = [...new Set(visibleRows.map((row) => row.videoId))];
   const { details, warnings: fetchWarnings } = await fetchVideoDetails(ids, { env, existing: existing.stats || {} });
   warnings.push(...fetchWarnings);
 
@@ -132,16 +143,18 @@ async function buildVideos(sheet, existing, translationRows) {
   await writeJson("data/translation-cache.json", cache);
 
   const memberships = {};
-  for (const row of sheet["视频"].filter((item) => !booleanValue(item.hidden) && item.collectionId && item.videoId).sort((a, b) => (Number(a.sort) || 0) - (Number(b.sort) || 0))) {
+  const hiddenMemberships = {};
+  for (const row of videoRows.filter((item) => item.collectionId).sort((a, b) => (Number(a.sort) || 0) - (Number(b.sort) || 0))) {
     const detail = details[row.videoId] || {};
-    (memberships[row.collectionId] ||= []).push([
+    const target = hiddenVideoSet.has(row.videoId) ? hiddenMemberships : memberships;
+    (target[row.collectionId] ||= []).push([
       row.videoId,
       row.titleZh || detail.titleZh || row.videoId,
       row.publishedAt || detail.publishedAt || "",
       Number(row.durationSeconds) || detail.durationSeconds || 0
     ]);
   }
-  return { syncedAt: now, sourceMode: "sheet", memberships, stats: details };
+  return { syncedAt: now, sourceMode: "sheet", memberships, hiddenVideoIds, hiddenMemberships, stats: details };
 }
 
 async function run() {
@@ -153,7 +166,7 @@ async function run() {
   const client = createSheetsClient(parseServiceAccount(env.GOOGLE_SERVICE_ACCOUNT_JSON));
   const sheet = await readWorkbook(client, spreadsheetId);
   const segments = buildSegments(sheet["分段"]);
-  const collections = buildCollections(sheet["合集"]);
+  const collections = buildCollections(sheet["合集"], sheet["视频"]);
   const pbs = buildPBs(sheet["PB"], segments);
   const oldVideos = await readJson("data/videos.json", { memberships: {}, stats: {} });
   const videos = await buildVideos(sheet, oldVideos, sheet["翻译"]);

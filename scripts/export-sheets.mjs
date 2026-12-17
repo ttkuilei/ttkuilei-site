@@ -15,11 +15,12 @@ const csv = (rows) => `${rows.map((row) => row.map(cell).join(",")).join("\r\n")
 const files = {
   "01-合集.csv": [
     ["id", "titleZh", "titleEn", "type", "sort", "expectedCount", "segmentId", "hidden"],
-    ...collections.map((item) => [item.id, item.title, item.titleEn || item.title, item.type, item.sort, item.expectedCount, item.segmentId || "", "FALSE"])
+    ...collections.map((item) => [item.id, item.title, item.titleEn || item.title, item.type, item.sort, item.expectedCount, item.segmentId || "", item.hidden === true ? "TRUE" : "FALSE"])
   ],
   "02-视频.csv": [
     ["collectionId", "videoId", "sort", "titleZh", "publishedAt", "durationSeconds", "hidden"],
-    ...Object.entries(videos.memberships).flatMap(([collectionId, rows]) => rows.map(([videoId, titleZh, publishedAt, duration], index) => [collectionId, videoId, index + 1, titleZh, publishedAt, duration, "FALSE"]))
+    ...Object.entries(videos.memberships).flatMap(([collectionId, rows]) => rows.map(([videoId, titleZh, publishedAt, duration], index) => [collectionId, videoId, index + 1, titleZh, publishedAt, duration, "FALSE"])),
+    ...Object.entries(videos.hiddenMemberships || {}).flatMap(([collectionId, rows]) => rows.map(([videoId, titleZh, publishedAt, duration], index) => [collectionId, videoId, index + 1, titleZh, publishedAt, duration, "TRUE"]))
   ],
   "03-分段.csv": [
     ["id", "label", "labelEn", "order"],

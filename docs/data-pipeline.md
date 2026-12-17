@@ -1,6 +1,6 @@
 # 统一表格说明
 
-工作簿名建议为 `ttkuilei 站点数据`。每个工作表第一行是表头。`是/TRUE/1` 表示勾选，`否/FALSE/0` 表示关闭；`published` 或 `hidden` 留空时按未发布／隐藏处理。
+工作簿名建议为 `ttkuilei 站点数据`。每个工作表第一行是表头。`是/TRUE/1` 表示勾选，`否/FALSE/0` 表示关闭；`published` 留空时按未发布处理，`hidden` 留空时按正常显示处理。
 
 ## `合集`
 
@@ -16,6 +16,8 @@
 `collectionId,videoId,sort,titleZh,publishedAt,durationSeconds,hidden`
 
 一行表示一个视频在一个合集里的位置。`videoId` 是 BV 号，日期写 `YYYY-MM-DD`。新增视频可以只填前三列，同步会从 B 站取得标题、日期、时长、封面和统计。同一个 BV 可以在两个合集各占一行，统计只取一次。
+
+`hidden` 填 `TRUE`（也可填 `是` 或 `1`）时，该 BV 会从网站的合集页面和“所有视频”中隐藏；填 `FALSE`（或留空）则显示。它只控制网站，不会删除或修改 B 站视频；改回 `FALSE` 后，下一次同步会恢复显示。
 
 ## `分段`
 

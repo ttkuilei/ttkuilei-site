@@ -7,6 +7,7 @@ const uid = "3546652853930972";
 const collections = JSON.parse(await readFile(path.join(root, "data/collections.json"), "utf8"));
 const current = JSON.parse(await readFile(path.join(root, "data/videos.json"), "utf8"));
 const memberships = { ...current.memberships };
+const hiddenVideoIds = new Set(current.hiddenVideoIds || []);
 const headers = { "user-agent": "Mozilla/5.0", referer: `https://space.bilibili.com/${uid}/lists`, accept: "application/json" };
 
 for (const collection of collections.filter((item) => item.seasonId)) {
@@ -22,16 +23,17 @@ for (const collection of collections.filter((item) => item.seasonId)) {
     if (rows.length < 30) break;
     await new Promise((resolve) => setTimeout(resolve, 180));
   }
-  memberships[collection.id] = archives.map((video) => [
+  const visible = archives.filter((video) => !hiddenVideoIds.has(video.bvid));
+  memberships[collection.id] = visible.map((video) => [
     video.bvid,
     video.title || video.bvid,
     new Date((video.pubdate || video.ctime) * 1000).toISOString().slice(0, 10),
     Number(video.duration) || 0
   ]);
-  collection.expectedCount = archives.length;
-  console.log(`${collection.title}: ${archives.length}`);
+  collection.expectedCount = visible.length;
+  console.log(`${collection.title}: ${visible.length}`);
 }
 
 await writeFile(path.join(root, "data/collections.json"), `${JSON.stringify(collections, null, 2)}\n`);
-await writeFile(path.join(root, "data/videos.json"), `${JSON.stringify({ ...current, syncedAt: new Date().toISOString(), sourceMode: "bilibili-complete", memberships }, null, 2)}\n`);
+await writeFile(path.join(root, "data/videos.json"), `${JSON.stringify({ ...current, syncedAt: new Date().toISOString(), sourceMode: "bilibili-complete", hiddenVideoIds: [...hiddenVideoIds], memberships }, null, 2)}\n`);
 console.log(`Imported ${Object.values(memberships).flat().length} memberships.`);

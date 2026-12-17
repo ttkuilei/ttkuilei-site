@@ -195,17 +195,15 @@ function allVideosPage(content, locale) {
   const collectionTitles = new Map();
   for (const membership of content.memberships) {
     const collection = content.collections.find((item) => item.id === membership.collectionId);
-    if (!collection) continue;
-    if (!collectionTitles.has(membership.videoId)) collectionTitles.set(membership.videoId, []);
-    const titles = collectionTitles.get(membership.videoId);
-    if (!titles.includes(collection.title)) titles.push(collection.title);
+    if (!collection || collection.type !== "collection" || collectionTitles.has(membership.videoId)) continue;
+    collectionTitles.set(membership.videoId, collection.title);
   }
   const labels = locale === "zh"
     ? { sort: "排序", time: "按时间", views: "按播放", likes: "按点赞", order: "顺序", desc: "倒序", asc: "正序" }
     : { sort: "Sort by", time: "Time", views: "Views", likes: "Likes", order: "Order", desc: "Descending", asc: "Ascending" };
   return `${pageHead(locale, t.videos, t.videosNote, `<span class="live-stamp"><i class="status"></i><span data-live-updated>${locale === "zh" ? "正在获取实时数据" : "Fetching live data"}</span></span>`)}
     <div class="shell content"><div class="video-controls"><label class="search all-videos-search">${icon("search")}<input type="search" data-global-video-search placeholder="${a(t.search)}" autocomplete="off"></label><div class="video-sorts"><label>${a(labels.sort)}<select data-video-sort><option value="time">${a(labels.time)}</option><option value="views">${a(labels.views)}</option><option value="likes">${a(labels.likes)}</option></select></label><label>${a(labels.order)}<select data-video-order><option value="desc">${a(labels.desc)}</option><option value="asc">${a(labels.asc)}</option></select></label></div></div>
-    <div class="collection-videos" data-global-video-list data-live-stats data-lazy-stats>${items.map((video) => videoRow(video, locale, collectionTitles.has(video.id) ? { title: collectionTitles.get(video.id).join(" / ") } : null)).join("")}<p class="empty" data-global-video-empty hidden>${a(t.noResults)}</p></div></div>`;
+    <div class="collection-videos" data-global-video-list data-live-stats data-lazy-stats data-hidden-video-ids="${a(json(content.hiddenVideoIds || []))}">${items.map((video) => videoRow(video, locale, collectionTitles.has(video.id) ? { title: collectionTitles.get(video.id) } : null)).join("")}<p class="empty" data-global-video-empty hidden>${a(t.noResults)}</p></div></div>`;
 }
 
 function clipsPage(content, locale) {

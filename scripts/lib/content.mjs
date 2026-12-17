@@ -36,10 +36,13 @@ export async function loadContent(root) {
   const videos = [];
   const byId = new Map();
   const memberships = [];
+  const hiddenVideoIds = [...new Set((videoData.hiddenVideoIds || []).filter(Boolean))];
+  const hiddenVideoSet = new Set(hiddenVideoIds);
   const collectionIds = new Set(collections.filter((item) => item.hidden !== true).map((item) => item.id));
   for (const collection of collections.filter((item) => item.hidden !== true).sort((a, b) => a.sort - b.sort)) {
     const rows = videoData.memberships?.[collection.id] || [];
     rows.forEach(([videoId, titleZh, publishedAt, durationSeconds], index) => {
+      if (hiddenVideoSet.has(videoId)) return;
       const stats = videoData.stats?.[videoId] || {};
       const metrics = stats.stats || stats;
       const video = byId.get(videoId) || {
@@ -75,6 +78,7 @@ export async function loadContent(root) {
       || "";
     return { ...record, version: title.match(/\b(1\.21\.\d+|26\.\d+)\b/i)?.[1] || "" };
   });
+  const availableVideos = allVideoData?.videos?.length ? allVideoData.videos : videos;
   return {
     categories,
     profile,
@@ -82,7 +86,8 @@ export async function loadContent(root) {
     segments: [...segments].sort((a, b) => a.order - b.order),
     collections: [...collections].sort((a, b) => a.sort - b.sort),
     videos,
-    allVideos: allVideoData?.videos?.length ? allVideoData.videos : videos,
+    allVideos: availableVideos.filter((video) => !hiddenVideoSet.has(video.id)),
+    hiddenVideoIds,
     allVideosSyncedAt: allVideoData?.syncedAt || videoData.syncedAt,
     twitchClips: twitchData,
     byVideoId: Object.fromEntries(byId),
