@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-17T17:48:05.891Z",
+  "syncedAt": "2026-12-17T18:27:45.352Z",
   "sourceMode": "bilibili-collections",
   "videos": [
     {
@@ -481,7 +481,7 @@
       "publishedAt": "2026-12-08",
       "durationSeconds": 215,
       "stats": {
-        "views": 3037,
+        "views": 3038,
         "likes": 118,
         "danmaku": 0,
         "favorites": 9,
@@ -517,7 +517,7 @@
       "publishedAt": "2026-12-08",
       "durationSeconds": 223,
       "stats": {
-        "views": 1284,
+        "views": 1285,
         "likes": 47,
         "danmaku": 3,
         "favorites": 3,
@@ -553,7 +553,7 @@
       "publishedAt": "2026-12-04",
       "durationSeconds": 279,
       "stats": {
-        "views": 3120,
+        "views": 3121,
         "likes": 119,
         "danmaku": 7,
         "favorites": 10,
@@ -571,7 +571,7 @@
       "publishedAt": "2026-11-27",
       "durationSeconds": 147,
       "stats": {
-        "views": 692,
+        "views": 693,
         "likes": 27,
         "danmaku": 1,
         "favorites": 1,
@@ -1003,7 +1003,7 @@
       "publishedAt": "2026-07-15",
       "durationSeconds": 271,
       "stats": {
-        "views": 65888,
+        "views": 65890,
         "likes": 2104,
         "danmaku": 206,
         "favorites": 703,
@@ -1185,7 +1185,7 @@
       "stats": {
         "views": 578,
         "likes": 40,
-        "danmaku": 9,
+        "danmaku": 10,
         "favorites": 17,
         "coins": 16
       }
@@ -1219,7 +1219,7 @@
       "publishedAt": "2026-10-23",
       "durationSeconds": 1695,
       "stats": {
-        "views": 333,
+        "views": 334,
         "likes": 25,
         "danmaku": 2,
         "favorites": 1,
