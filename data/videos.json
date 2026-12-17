@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-17T16:27:04.625Z",
+  "syncedAt": "2026-12-17T16:35:00.100Z",
   "sourceMode": "bilibili-hydrated",
   "memberships": {
     "clips-mystery": [
@@ -1340,7 +1340,7 @@
       "durationSeconds": 215,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/940f12f9a1bb5ab40da52a4f30551ee726cf1848.jpg",
       "stats": {
-        "views": 3029,
+        "views": 3031,
         "likes": 118,
         "danmaku": 0,
         "favorites": 9,
@@ -2698,7 +2698,7 @@
       "durationSeconds": 271,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e96fa28a6e429ab0ecd4e3c5bcc98ce62ae7e30.jpg",
       "stats": {
-        "views": 65885,
+        "views": 65886,
         "likes": 2104,
         "danmaku": 206,
         "favorites": 703,
@@ -2726,8 +2726,8 @@
       "durationSeconds": 278,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/0b6eb65416833954d854a59b2dff3c5e71c311ed.jpg",
       "stats": {
-        "views": 8260,
-        "likes": 432,
+        "views": 8261,
+        "likes": 433,
         "danmaku": 52,
         "favorites": 116,
         "coins": 39
@@ -2740,7 +2740,7 @@
       "durationSeconds": 269,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/87b864d66994676693fb66be5770c6582d4af81d.jpg",
       "stats": {
-        "views": 1142,
+        "views": 1143,
         "likes": 88,
         "danmaku": 14,
         "favorites": 17,
