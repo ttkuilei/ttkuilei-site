@@ -33,6 +33,15 @@
     "segmentId": "26.2-26.3"
   },
   {
+    "id": "aa-264",
+    "title": "26.4 AA PBs",
+    "type": "collection",
+    "expectedCount": 1,
+    "sort": 4,
+    "seasonId": "9822574",
+    "segmentId": "26.4"
+  },
+  {
     "id": "any-pb",
     "title": "1.21+ Any% PBs",
     "type": "collection",

@@ -5,14 +5,14 @@ const LANGS = { zh: "zh-CN", en: "en" };
 const PAGES = ["home", "runs", "leaderboard", "clips", "projects", "videos"];
 const TEXT = {
   zh: {
-    nav: ["首页", "成绩", "AA榜单", "速通切片", "小项目", "所有视频"],
+    nav: ["首页", "成绩", "AA榜单", "速通切片", "其他项目", "所有视频"],
     tagline: "Minecraft高版本速通玩家",
     profile: "B 站主页", light: "亮色", dark: "暗色", language: "EN",
-    home: "首页", runs: "成绩", collections: "合集与系列", videos: "所有视频", projects: "小项目", leaderboard: "AA榜单",
+    home: "首页", runs: "成绩", collections: "合集与系列", videos: "所有视频", projects: "其他项目", leaderboard: "AA榜单",
     runsNote: "AA 与 Any% 的 PB 走势图。",
     collectionsNote: "全部 B 站合集与系列，按原合集顺序排列。", projectsNote: "一些小项目，大部分是重开顺手刷出来的。",
     clips: "速通切片", clipsNote: "来自 Bilibili 的速通切片，按发布时间从新到旧排列。",
-    videosNote: "全部 B 站投稿，按发布时间排列，互动数据会自动刷新。",
+    videosNote: "全部 B 站投稿，可按时间、播放或点赞排序；互动数据会自动刷新。",
     boardNote: "社区维护的 1.21+ AA RSG 榜单，非官方成绩。",
     allSegments: "全部分段", allStates: "全部合规性", allVersions: "全部版本",
     includeBad: "包含不合规成绩",
@@ -30,14 +30,14 @@ const TEXT = {
     collapse: "折叠", expand: "展开", noResults: "没有符合条件的内容。"
   },
   en: {
-    nav: ["Home", "PB Graphs", "AA Leaderboard", "Clips", "Misc Categories", "All Videos"],
+    nav: ["Home", "PB Graphs", "AA Leaderboard", "Clips", "Other Categories", "All Videos"],
     tagline: "Minecraft Speedrunner · Modern Versions · All Advancements",
     profile: "Bilibili", light: "Light", dark: "Dark", language: "中文",
-    home: "Home", runs: "PB Graphs", collections: "Collections", videos: "All Videos", projects: "Misc Categories", leaderboard: "AA Leaderboard",
+    home: "Home", runs: "PB Graphs", collections: "Collections", videos: "All Videos", projects: "Other Categories", leaderboard: "AA Leaderboard",
     runsNote: "PB progression for AA and Any%.",
-    collectionsNote: "Every Bilibili collection and series, in its original order.", projectsNote: "Some small projects, mostly made while resetting runs.",
+    collectionsNote: "Every Bilibili collection and series, in its original order.", projectsNote: "Some miscellaneous categories, mostly made while resetting runs.",
     clips: "Speedrun clips", clipsNote: "Speedrun clips from Bilibili, newest first.",
-    videosNote: "Every Bilibili upload, newest first. Engagement data refreshes automatically.",
+    videosNote: "Every Bilibili upload, sortable by time, views or likes. Engagement data refreshes automatically.",
     boardNote: "A community-maintained 1.21+ AA RSG board. Results are not official.",
     allSegments: "All splits", allStates: "All checks", allVersions: "All versions",
     includeBad: "Include Unverifiable Runs",
@@ -138,7 +138,7 @@ function videoRow(video, locale, collection = null) {
     const match = text.match(/^([\d.,]+)\s*([^\d.,]+)$/);
     return `<span><b><span data-stat-value="${label}">${a(match ? match[1] : text)}</span>${match ? `<small data-stat-unit="${label}">${a(match[2])}</small>` : ""}</b> ${a(t[label])}</span>`;
   }).join("");
-  return `<article class="video-row" data-search-item data-video-id="${a(video.id)}" data-search="${a(`${video.title.zh} ${video.id} ${collection?.title || ""} ${video.title.en || ""}`.toLowerCase())}">
+  return `<article class="video-row" data-search-item data-video-id="${a(video.id)}" data-published="${a(video.publishedAt)}" data-views="${video.stats.views ?? -1}" data-likes="${video.stats.likes ?? -1}" data-search="${a(`${video.title.zh} ${video.id} ${collection?.title || ""} ${video.title.en || ""}`.toLowerCase())}">
     <a href="${a(video.url)}" target="_blank" rel="noopener noreferrer" tabindex="-1">${cover(video)}</a>
     <div class="video-main"><a class="video-title" href="${a(video.url)}" target="_blank" rel="noopener noreferrer">${a(video.title[locale] || video.title.zh)}</a><div class="video-sub"><span>${a(videoDate(video, locale))}</span><span>${a(formatDuration(video.durationSeconds))}</span>${collection ? `<span>${a(collection.title)}</span>` : ""}<span>${a(video.id)}</span></div></div>
     <div class="video-stats">${stats.length ? metrics : `<span class="muted" data-no-stats>${a(t.open)} ${icon("external")}</span>`}</div>
@@ -160,7 +160,7 @@ function home(content, locale) {
   const any = currentBest(content.pbs, { categories: ["ANY"] });
   const aa = currentBest(content.pbs, { categories: ["AA"] });
   const recent = [...content.allVideos].sort((x, y) => y.publishedAt.localeCompare(x.publishedAt)).slice(0, 5);
-  return `<section class="home-intro"><div class="shell intro-row"><div class="intro-copy"><h1>ttkuilei</h1><p>${a(t.tagline)}</p><div class="intro-links"><a class="button" href="${a(content.profile.bilibiliSearch)}" target="_blank" rel="noopener noreferrer">${a(t.profile)} ${icon("external")}</a><a class="button" href="${a(content.profile.twitch)}" target="_blank" rel="noopener noreferrer">Twitch ${icon("external")}</a><a class="button" href="${a(content.profile.speedrun)}" target="_blank" rel="noopener noreferrer">SRC ${icon("external")}</a></div></div>${character()}</div>
+  return `<section class="home-intro"><div class="shell intro-row"><div class="intro-copy"><h1>ttkuilei</h1><p>${a(t.tagline)}</p><div class="intro-links"><a class="button" href="${a(content.profile.bilibiliSearch)}" target="_blank" rel="noopener noreferrer">${a(t.profile)} ${icon("external")}</a><a class="button" href="${a(content.profile.twitch)}" target="_blank" rel="noopener noreferrer">Twitch ${icon("external")}</a><a class="button" href="${a(content.profile.youtube)}" target="_blank" rel="noopener noreferrer">YouTube ${icon("external")}</a><a class="button" href="${a(content.profile.speedrun)}" target="_blank" rel="noopener noreferrer">SRC ${icon("external")}</a></div></div>${character()}</div>
     <div class="shell summary-grid"><article><small>AA</small><strong>${a(aa ? `${aaTime(aa.timeMs)}${aa.version ? ` - ${aa.version}` : ""}` : "—")}</strong><span>${aa ? a(date(aa.completedOn, locale)) : ""}</span></article><article><small>Any%</small><strong>${a(any ? `${formatTime(any.timeMs)}${any.version ? ` - ${any.version}` : ""}` : "—")}</strong><span>${any ? a(date(any.completedOn, locale)) : ""}</span></article></div>
   </section>
   <div class="shell home-main"><section><div class="section-title"><h2>${a(t.runs)}</h2><a href="${href(locale, "runs")}">${a(t.dataTable)} ${icon("arrow")}</a></div>${chart(content, locale, "home-chart")}</section>
@@ -192,9 +192,20 @@ function collections(content, locale, mode = "all") {
 function allVideosPage(content, locale) {
   const t = TEXT[locale];
   const items = [...content.allVideos].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  const collectionTitles = new Map();
+  for (const membership of content.memberships) {
+    const collection = content.collections.find((item) => item.id === membership.collectionId);
+    if (!collection) continue;
+    if (!collectionTitles.has(membership.videoId)) collectionTitles.set(membership.videoId, []);
+    const titles = collectionTitles.get(membership.videoId);
+    if (!titles.includes(collection.title)) titles.push(collection.title);
+  }
+  const labels = locale === "zh"
+    ? { sort: "排序", time: "按时间", views: "按播放", likes: "按点赞", order: "顺序", desc: "倒序", asc: "正序" }
+    : { sort: "Sort by", time: "Time", views: "Views", likes: "Likes", order: "Order", desc: "Descending", asc: "Ascending" };
   return `${pageHead(locale, t.videos, t.videosNote, `<span class="live-stamp"><i class="status"></i><span data-live-updated>${locale === "zh" ? "正在获取实时数据" : "Fetching live data"}</span></span>`)}
-    <div class="shell content"><label class="search all-videos-search">${icon("search")}<input type="search" data-global-video-search placeholder="${a(t.search)}" autocomplete="off"></label>
-    <div class="collection-videos" data-global-video-list data-live-stats data-lazy-stats>${items.map((video) => videoRow(video, locale)).join("")}<p class="empty" data-global-video-empty hidden>${a(t.noResults)}</p></div></div>`;
+    <div class="shell content"><div class="video-controls"><label class="search all-videos-search">${icon("search")}<input type="search" data-global-video-search placeholder="${a(t.search)}" autocomplete="off"></label><div class="video-sorts"><label>${a(labels.sort)}<select data-video-sort><option value="time">${a(labels.time)}</option><option value="views">${a(labels.views)}</option><option value="likes">${a(labels.likes)}</option></select></label><label>${a(labels.order)}<select data-video-order><option value="desc">${a(labels.desc)}</option><option value="asc">${a(labels.asc)}</option></select></label></div></div>
+    <div class="collection-videos" data-global-video-list data-live-stats data-lazy-stats>${items.map((video) => videoRow(video, locale, collectionTitles.has(video.id) ? { title: collectionTitles.get(video.id).join(" / ") } : null)).join("")}<p class="empty" data-global-video-empty hidden>${a(t.noResults)}</p></div></div>`;
 }
 
 function clipsPage(content, locale) {
@@ -208,16 +219,19 @@ function clipsPage(content, locale) {
 
 function projectsPage(content, locale) {
   const t = TEXT[locale];
-  const groups = [
-    { id: "projects", title: "小项目PBs" },
-    { id: "bac-solo", title: locale === "zh" ? "26.2 BAC Solo" : "26.2 BAC Solo" },
-    { id: "bac-coop", title: locale === "zh" ? "26.3 BAC coop" : "26.3 BAC Co-op" }
-  ];
-  const columns = groups.map((group) => {
-    const rows = content.memberships.filter((item) => item.collectionId === group.id);
-    return `<section class="clips-column"><div class="section-title"><h2>${a(group.title)}</h2></div><div class="collection-videos">${rows.map((row) => videoRow(row.video, locale)).join("")}</div></section>`;
+  const projectRows = content.memberships.filter((item) => item.collectionId === "projects");
+  const bacIds = ["bac-solo", "bac-coop"];
+  const bacCards = bacIds.map((id) => {
+    const collection = content.collections.find((item) => item.id === id);
+    const rows = content.memberships.filter((item) => item.collectionId === id);
+    const latest = [...rows].sort((left, right) => right.video.publishedAt.localeCompare(left.video.publishedAt))[0];
+    const coverUrl = latest?.video.coverUrl || "";
+    const href = `https://space.bilibili.com/3546652853930972/lists/${collection?.seasonId || ""}?type=season`;
+    return `<a class="bac-card" href="${a(href)}" target="_blank" rel="noopener noreferrer"><div class="bac-cover"><img src="${a(coverUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer"><span>${icon("play")}</span></div><div class="bac-copy"><h3>${a(collection?.title || id)}</h3><p>${rows.length} ${a(locale === "zh" ? "个视频" : "videos")}</p></div></a>`;
   }).join("");
-  return `${pageHead(locale, t.projects, t.projectsNote)}<div class="shell content"><div class="clips-columns project-columns">${columns}</div></div>`;
+  const smallLabel = locale === "zh" ? "小项目" : "Miscellaneous";
+  const bacNote = locale === "zh" ? "BlazeandCave's数据包单人/合作速通纪录。" : "BlazeandCave's datapack solo and co-op speedrun records.";
+  return `<div class="shell content project-content"><div class="project-tabs" role="tablist"><button type="button" role="tab" id="project-tab-small" aria-controls="project-panel-small" aria-selected="true" data-project-tab="small">${a(smallLabel)}</button><button type="button" role="tab" id="project-tab-bac" aria-controls="project-panel-bac" aria-selected="false" data-project-tab="bac">BAC</button></div><section id="project-panel-small" role="tabpanel" aria-labelledby="project-tab-small" data-project-panel="small"><p class="project-tab-note">${a(t.projectsNote)}</p><div class="collection-videos">${projectRows.map((row) => videoRow(row.video, locale)).join("")}</div></section><section id="project-panel-bac" role="tabpanel" aria-labelledby="project-tab-bac" data-project-panel="bac" hidden><p class="project-tab-note">${a(bacNote)}</p><div class="bac-grid">${bacCards}</div></section></div>`;
 }
 
 function leaderboard(content, locale) {

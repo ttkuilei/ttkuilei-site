@@ -297,17 +297,55 @@ if (collectionSearch) {
 const globalVideoSearch = document.querySelector("[data-global-video-search]");
 if (globalVideoSearch) {
   const list = document.querySelector("[data-global-video-list]");
-  const items = [...list.querySelectorAll("[data-search-item]")];
   const empty = document.querySelector("[data-global-video-empty]");
-  globalVideoSearch.addEventListener("input", () => {
+  const sortField = document.querySelector("[data-video-sort]");
+  const sortOrder = document.querySelector("[data-video-order]");
+  const items = () => [...list.querySelectorAll("[data-search-item]")];
+  const applySearch = () => {
     const query = globalVideoSearch.value.trim().toLowerCase();
     let visible = 0;
-    for (const item of items) {
+    for (const item of items()) {
       item.hidden = Boolean(query) && !item.dataset.search.includes(query);
       if (!item.hidden) visible += 1;
     }
     empty.hidden = visible > 0;
+  };
+  const sortVideos = () => {
+    const field = sortField.value;
+    const direction = sortOrder.value === "asc" ? 1 : -1;
+    const sorted = items().sort((left, right) => {
+      if (field === "time") {
+        return direction * (Date.parse(left.dataset.published) - Date.parse(right.dataset.published)) || left.dataset.videoId.localeCompare(right.dataset.videoId);
+      }
+      const leftValue = Number(left.dataset[field]);
+      const rightValue = Number(right.dataset[field]);
+      if (leftValue < 0 && rightValue >= 0) return 1;
+      if (rightValue < 0 && leftValue >= 0) return -1;
+      return direction * (leftValue - rightValue) || left.dataset.videoId.localeCompare(right.dataset.videoId);
+    });
+    for (const item of sorted) list.insertBefore(item, empty);
+  };
+  globalVideoSearch.addEventListener("input", () => {
+    applySearch();
   });
+  sortField.addEventListener("change", sortVideos);
+  sortOrder.addEventListener("change", sortVideos);
+  sortVideos();
+  applySearch();
+}
+
+const projectTabs = [...document.querySelectorAll("[data-project-tab]")];
+if (projectTabs.length) {
+  const activateProjectTab = (name) => {
+    for (const tab of projectTabs) {
+      const active = tab.dataset.projectTab === name;
+      tab.setAttribute("aria-selected", String(active));
+      tab.tabIndex = active ? 0 : -1;
+    }
+    for (const panel of document.querySelectorAll("[data-project-panel]")) panel.hidden = panel.dataset.projectPanel !== name;
+  };
+  for (const tab of projectTabs) tab.addEventListener("click", () => activateProjectTab(tab.dataset.projectTab));
+  activateProjectTab(new URLSearchParams(location.search).get("tab") === "bac" ? "bac" : "small");
 }
 
 const boardRoot = document.querySelector("[data-board-groups]");
@@ -388,6 +426,7 @@ if (liveStatsRoot) {
           const stat = payload.data?.stat || {};
           for (const [key, value] of [["views", stat.view], ["likes", stat.like], ["danmaku", stat.danmaku]]) {
             if (!Number.isFinite(value)) continue;
+            if (key === "views" || key === "likes") row.dataset[key] = String(value);
             const target = row.querySelector(`[data-stat-value="${key}"]`);
             if (target) {
               const text = formatCount(value, locale);
@@ -485,6 +524,9 @@ if (globalVideoList) {
     article.className = "video-row";
     article.dataset.searchItem = "";
     article.dataset.videoId = id;
+    article.dataset.published = publishedAt;
+    article.dataset.views = Number.isFinite(Number(item.play)) ? String(Number(item.play)) : "-1";
+    article.dataset.likes = Number.isFinite(Number(item.like)) ? String(Number(item.like)) : "-1";
     article.dataset.search = `${title} ${id}`.toLowerCase();
     const coverUrl = item.pic ? `https:${String(item.pic).replace(/^https?:/, "")}` : "";
     const initial = (key, value) => {
