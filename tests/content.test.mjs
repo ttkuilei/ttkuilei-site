@@ -10,15 +10,15 @@ test("hidden videos stay out of collections and all videos, and series names are
   const root = await mkdtemp(path.join(os.tmpdir(), "ttkuilei-content-"));
   try {
     await mkdir(path.join(root, "data"), { recursive: true });
-    const video = (id, title) => ({
+    const video = (id, title, publishedAt = "2026-12-17", views = 1) => ({
       id,
       provider: "bilibili",
       title: { zh: title },
       url: `https://www.bilibili.com/video/${id}`,
       coverUrl: null,
-      publishedAt: "2026-12-17",
+      publishedAt,
       durationSeconds: 60,
-      stats: { views: 1, likes: 1, danmaku: 1 }
+      stats: { views, likes: 1, danmaku: 1 }
     });
     const files = {
       "categories.json": [],
@@ -43,7 +43,15 @@ test("hidden videos stay out of collections and all videos, and series names are
       },
       "all-videos.json": {
         syncedAt: "2026-12-17T00:00:00.000Z",
-        videos: [video("BVvisible", "可见视频"), video("BVhidden", "隐藏视频")]
+        videos: [
+          video("BVvisible", "可见视频", "2026-12-17", 11),
+          video("BVhidden", "隐藏视频", "2026-12-17", 99),
+          video("BVorder2", "同一天第二", "2026-12-17", 12),
+          video("BVorder3", "同一天第三", "2026-12-17", 13),
+          video("BVorder4", "同一天第四", "2026-12-17", 14),
+          video("BVorder5", "同一天第五", "2026-12-17", 15),
+          video("BVorder6", "同一天第六", "2026-12-17", 16)
+        ]
       },
       "leaderboard.json": { runs: [], verifiableRuns: [] },
       "sync-state.json": { updatedAt: "2026-12-17T00:00:00.000Z" }
@@ -52,12 +60,27 @@ test("hidden videos stay out of collections and all videos, and series names are
 
     const content = await loadContent(root);
     assert.deepEqual(content.memberships.filter((item) => item.collectionId === "actual").map((item) => item.videoId), ["BVvisible"]);
-    assert.deepEqual(content.allVideos.map((item) => item.id), ["BVvisible"]);
+    assert.deepEqual(content.allVideos.map((item) => item.id), ["BVvisible", "BVorder2", "BVorder3", "BVorder4", "BVorder5", "BVorder6"]);
     const html = renderPage(content, "zh", "videos");
     assert.match(html, />真实合集</);
     assert.doesNotMatch(html, /不应显示的系列/);
     assert.doesNotMatch(html, /真实合集 \/ /);
     assert.doesNotMatch(html, /数据-video-id="BVhidden"|data-video-id="BVhidden"/);
+    assert.match(html, /data-original-order="0"/);
+    const home = renderPage(content, "en", "home");
+    assert.match(home, /Recently uploaded/);
+    assert.doesNotMatch(home, /Recently published/);
+    assert.doesNotMatch(home, /class="video-list-compact" data-live-stats/);
+    assert.doesNotMatch(html, /data-live-stats/);
+    const ids = (page) => [...page.matchAll(/data-video-id="(BV[0-9A-Za-z]+)"/g)].map((match) => match[1]);
+    const homeIds = ids(home);
+    assert.deepEqual(homeIds, ["BVvisible", "BVorder2", "BVorder3", "BVorder4", "BVorder5"]);
+    assert.deepEqual(ids(html).slice(0, 5), homeIds);
+    const visible = (page) => {
+      const match = page.match(/data-video-id="BVvisible"[^>]*data-views="(\d+)" data-likes="(\d+)"/);
+      return match ? [match[1], match[2]] : null;
+    };
+    assert.deepEqual(visible(home), visible(html));
   } finally {
     await rm(root, { recursive: true, force: true });
   }

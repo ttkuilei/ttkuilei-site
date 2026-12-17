@@ -4,7 +4,7 @@
 
 首页角色使用本地保存的 SkinViewer 与 SkinView3D（MIT）渲染原始 64×64 皮肤，包含帽子、外套等第二层纹理。速通切片页先展示后台缓存，再通过 B 站公开 JSONP 更新当前可见视频的播放、点赞和弹幕；接口不可用时不会隐藏缓存数值。
 
-“所有视频”页面读取 `data/all-videos.json`，按发布时间展示全部投稿。`node scripts/import-uploads.mjs` 会通过 B 站投稿分页重新生成该文件；B 站风控可能要求在本机设置 `BILIBILI_COOKIE`。GitHub Actions 每小时尝试更新一次，失败时保留上一份快照。
+首页“最近上传”和“所有视频”页面共用 `data/all-videos.json` 的同一份排序与统计快照。`node scripts/import-uploads.mjs` 会通过 B 站投稿分页重新生成该文件；B 站风控可能要求在本机设置 `BILIBILI_COOKIE`。GitHub Actions 每小时尝试更新一次，失败时保留上一份快照。
 
 速通切片页分为 Bilibili 与 Twitch 两栏。Twitch 栏由 `node scripts/sync-twitch.mjs` 通过官方 Helix API 更新；在仓库 Secrets 设置 `TWITCH_CLIENT_ID` 与 `TWITCH_CLIENT_SECRET` 后生效。未配置或接口失败时保留上一份切片，并始终提供 Twitch 切片主页入口。
 

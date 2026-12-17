@@ -1,6 +1,5 @@
 import { currentBest, pbSeries } from "./core.mjs";
 import { formatCount, formatDelta, formatDuration, formatTime } from "./time.mjs";
-import { md5 } from "./md5.mjs";
 
 const locale = document.documentElement.lang.startsWith("zh") ? "zh" : "en";
 try { localStorage.setItem("ttkuilei-locale", locale); } catch {}
@@ -315,7 +314,8 @@ if (globalVideoSearch) {
     const direction = sortOrder.value === "asc" ? 1 : -1;
     const sorted = items().sort((left, right) => {
       if (field === "time") {
-        return direction * (Date.parse(left.dataset.published) - Date.parse(right.dataset.published)) || left.dataset.videoId.localeCompare(right.dataset.videoId);
+        return direction * (Date.parse(left.dataset.published) - Date.parse(right.dataset.published))
+          || Number(left.dataset.originalOrder) - Number(right.dataset.originalOrder);
       }
       const leftValue = Number(left.dataset[field]);
       const rightValue = Number(right.dataset[field]);
@@ -386,12 +386,10 @@ if (boardRoot) {
   filterBoard();
 }
 
-let observeLiveRow = () => {};
 const liveStatsRoot = document.querySelector("[data-live-stats]");
 if (liveStatsRoot) {
   const rows = [...liveStatsRoot.querySelectorAll("[data-video-id]")];
   const stamp = document.querySelector("[data-live-updated]");
-  const lazy = liveStatsRoot.hasAttribute("data-lazy-stats");
   let lastSuccess = 0;
   let jsonpCounter = 0;
   const liveVideo = (bvid) => new Promise((resolve) => {
@@ -456,127 +454,6 @@ if (liveStatsRoot) {
       stamp.textContent = locale === "zh" ? "实时更新暂不可用，显示缓存数据" : "Live update unavailable; showing cached data";
     }
   }
-  if (!lazy) {
-    refreshLiveStats(rows);
-    setInterval(() => { if (!document.hidden) refreshLiveStats(rows); }, 300_000);
-  } else {
-    const seen = new Set();
-    const observer = new IntersectionObserver((entries) => {
-      const batch = entries
-        .filter((entry) => entry.isIntersecting && !seen.has(entry.target))
-        .map((entry) => entry.target);
-      for (const row of batch) {
-        seen.add(row);
-        observer.unobserve(row);
-      }
-      if (batch.length) refreshLiveStats(batch);
-    }, { rootMargin: "120px" });
-    observeLiveRow = (row) => observer.observe(row);
-    rows.forEach((row) => observer.observe(row));
-    setInterval(() => {
-      if (!document.hidden && seen.size) refreshLiveStats([...seen]);
-    }, 300_000);
-  }
-}
-
-const globalVideoList = document.querySelector("[data-global-video-list]");
-if (globalVideoList) {
-  let hiddenVideoIds = new Set();
-  try {
-    hiddenVideoIds = new Set(JSON.parse(globalVideoList.dataset.hiddenVideoIds || "[]"));
-  } catch {}
-  const mixinTable = [46,47,18,2,53,8,23,32,15,50,10,31,58,3,45,35,27,43,5,49,33,9,42,19,29,28,14,39,12,38,41,13,37,48,7,16,24,55,40,61,26,17,0,1,60,51,30,4,22,25,54,21,56,59,6,63,57,62,11,36,20,34,44,52];
-  let uploadJsonpCounter = 0;
-  const uploadJsonp = (url) => new Promise((resolve) => {
-    const callback = `__ttkuileiUpload${Date.now()}_${uploadJsonpCounter++}`;
-    const script = document.createElement("script");
-    const finish = (value) => {
-      delete globalThis[callback];
-      script.remove();
-      resolve(value);
-    };
-    const timer = setTimeout(() => finish(null), 7000);
-    globalThis[callback] = (payload) => {
-      clearTimeout(timer);
-      finish(payload);
-    };
-    script.onerror = () => {
-      clearTimeout(timer);
-      finish(null);
-    };
-    script.src = `${url}${url.includes("?") ? "&" : "?"}jsonp=jsonp&callback=${callback}`;
-    document.head.appendChild(script);
-  });
-  const signedQuery = (params, mixinKey) => {
-    const all = { ...params, wts: Math.floor(Date.now() / 1000) };
-    const query = Object.keys(all).sort().map((key) => {
-      const value = String(all[key]).replace(/[!'()*]/g, "");
-      return `${encodeURIComponent(key)}=${encodeURIComponent(value)}`;
-    }).join("&");
-    return `${query}&w_rid=${md5(query + mixinKey)}`;
-  };
-  const secondsFromDuration = (value) => {
-    const parts = String(value || "").split(":").map(Number);
-    return parts.every(Number.isFinite) ? parts.reduce((total, part) => total * 60 + part, 0) : 0;
-  };
-  const createUploadRow = (item) => {
-    const id = item.bvid;
-    const title = String(item.title || id).replace(/<[^>]+>/g, "");
-    const publishedAt = new Date(Number(item.created) * 1000).toISOString().slice(0, 10);
-    const durationSeconds = secondsFromDuration(item.length);
-    const article = document.createElement("article");
-    article.className = "video-row";
-    article.dataset.searchItem = "";
-    article.dataset.videoId = id;
-    article.dataset.published = publishedAt;
-    article.dataset.views = Number.isFinite(Number(item.play)) ? String(Number(item.play)) : "-1";
-    article.dataset.likes = Number.isFinite(Number(item.like)) ? String(Number(item.like)) : "-1";
-    article.dataset.search = `${title} ${id}`.toLowerCase();
-    const coverUrl = item.pic ? `https:${String(item.pic).replace(/^https?:/, "")}` : "";
-    const initial = (key, value) => {
-      if (!Number.isFinite(value)) return `<b><span data-stat-value="${key}">—</span><small data-stat-unit="${key}" hidden></small></b>`;
-      const text = formatCount(value, locale) || "—";
-      const match = text.match(/^([\d.,]+)\s*([^\d.,]+)$/);
-      return `<b><span data-stat-value="${key}">${esc(match ? match[1] : text)}</span><small data-stat-unit="${key}"${match ? "" : " hidden"}>${esc(match ? match[2] : "")}</small></b>`;
-    };
-    article.innerHTML = `<a href="https://www.bilibili.com/video/${esc(id)}" target="_blank" rel="noopener noreferrer" tabindex="-1"><span class="thumb">${coverUrl ? `<img src="${esc(coverUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</span></a><div class="video-main"><a class="video-title" href="https://www.bilibili.com/video/${esc(id)}" target="_blank" rel="noopener noreferrer">${esc(title)}</a><div class="video-sub"><span>${esc(dateText(publishedAt))}</span><span>${esc(formatDuration(durationSeconds))}</span><span>${esc(id)}</span></div></div><div class="video-stats"><span>${initial("views", Number(item.play))} ${locale === "zh" ? "播放" : "Views"}</span><span>${initial("likes", null)} ${locale === "zh" ? "点赞" : "Likes"}</span><span>${initial("danmaku", Number(item.video_review))} ${locale === "zh" ? "弹幕" : "Danmaku"}</span></div>`;
-    return article;
-  };
-  async function discoverLatestUploads() {
-    let keys;
-    try {
-      keys = await fetch("/wbi-keys.json", { cache: "no-store" }).then((response) => response.json());
-    } catch {
-      document.documentElement.dataset.uploadsSync = `code-${payload?.code ?? "none"}`;
-      return;
-    }
-    const imageKey = keys.imageKey;
-    const subKey = keys.subKey;
-    if (!imageKey || !subKey) {
-      document.documentElement.dataset.uploadsSync = "unavailable";
-      return;
-    }
-    const rawKey = imageKey + subKey;
-    const mixinKey = mixinTable.map((index) => rawKey[index]).join("").slice(0, 32);
-    const query = signedQuery({
-      mid: "3546652853930972", pn: 1, ps: 50, order: "pubdate", platform: "web", web_location: 1550101,
-      dm_img_list: "[]", dm_img_str: "V2ViR0wgMS4wIChPcGVuR0wgRVMgMi4wIENocm9taXVtKQ", dm_img_inter: '{"ds":[],"wh":[0,0,0],"of":[0,0,0]}'
-    }, mixinKey);
-    const payload = await uploadJsonp(`https://api.bilibili.com/x/space/wbi/arc/search?${query}`);
-    if (payload?.code !== 0) {
-      document.documentElement.dataset.uploadsSync = "unavailable";
-      return;
-    }
-    document.documentElement.dataset.uploadsSync = "ok";
-    const existing = new Set([...globalVideoList.querySelectorAll("[data-video-id]")].map((row) => row.dataset.videoId));
-    const fresh = (payload.data?.list?.vlist || []).filter((item) => item.bvid && !existing.has(item.bvid) && !hiddenVideoIds.has(item.bvid));
-    if (!fresh.length) return;
-    const anchor = globalVideoList.querySelector("[data-search-item]");
-    const created = fresh.map((item) => createUploadRow(item));
-    for (const row of created.reverse()) {
-      globalVideoList.insertBefore(row, anchor);
-      observeLiveRow(row);
-    }
-  }
-  discoverLatestUploads();
+  refreshLiveStats(rows);
+  setInterval(() => { if (!document.hidden) refreshLiveStats(rows); }, 300_000);
 }

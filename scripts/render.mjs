@@ -22,7 +22,7 @@ const TEXT = {
     change: "较上次", video: "视频", segment: "分段", collection: "合集",
     views: "播放", likes: "点赞", danmaku: "弹幕", publish: "发布", open: "打开视频",
     pbProgress: "AA PB", anyProgress: "Any% PB", line: "普通 AA", dashed: "AA · 无雷",
-    empty: "暂无已发布的记录。", dataTable: "数据表", newest: "最近发布", allCollections: "全部合集", allVideos: "所有视频",
+    empty: "暂无已发布的记录。", dataTable: "数据表", newest: "最近上传", allCollections: "全部合集", allVideos: "所有视频",
     totalCollections: "个合集与系列", loaded: "已载入", items: "条",
     rank: "名次", runner: "选手", state: "合规性（Verifiable）", evidence: "证据", run: "链接", proof: "证明",
     verified: "已过审", yes: "合规", no: "不合规", rules: "规则",
@@ -46,7 +46,7 @@ const TEXT = {
     change: "Change", video: "Video", segment: "Split", collection: "Collection",
     views: "Views", likes: "Likes", danmaku: "Danmaku", publish: "Published", open: "Open video",
     pbProgress: "AA PBs", anyProgress: "Any% PBs", line: "AA", dashed: "AA · Thunderless",
-    empty: "No published records yet.", dataTable: "Data table", newest: "Recently published", allCollections: "All collections", allVideos: "All Videos",
+    empty: "No published records yet.", dataTable: "Data table", newest: "Recently uploaded", allCollections: "All collections", allVideos: "All Videos",
     totalCollections: "collections and series", loaded: "Loaded", items: "items",
     rank: "Rank", runner: "Runner", state: "Verifiable", evidence: "Evidence", run: "Link", proof: "Proof",
     verified: "Verified", yes: "Verifiable", no: "Unverifiable", rules: "Rules",
@@ -130,7 +130,7 @@ function cover(video) {
     ? `<span class="thumb"><img src="${a(video.coverUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer"></span>`
     : `<span class="thumb thumb--empty" aria-hidden="true"><small>BILIBILI</small><b>${a(video.id)}</b></span>`;
 }
-function videoRow(video, locale, collection = null) {
+function videoRow(video, locale, collection = null, originalOrder = null) {
   const t = TEXT[locale];
   const stats = [["views", video.stats.views], ["likes", video.stats.likes], ["danmaku", video.stats.danmaku]].filter(([, value]) => Number.isFinite(value));
   const metrics = stats.map(([label, value]) => {
@@ -138,7 +138,7 @@ function videoRow(video, locale, collection = null) {
     const match = text.match(/^([\d.,]+)\s*([^\d.,]+)$/);
     return `<span><b><span data-stat-value="${label}">${a(match ? match[1] : text)}</span>${match ? `<small data-stat-unit="${label}">${a(match[2])}</small>` : ""}</b> ${a(t[label])}</span>`;
   }).join("");
-  return `<article class="video-row" data-search-item data-video-id="${a(video.id)}" data-published="${a(video.publishedAt)}" data-views="${video.stats.views ?? -1}" data-likes="${video.stats.likes ?? -1}" data-search="${a(`${video.title.zh} ${video.id} ${collection?.title || ""} ${video.title.en || ""}`.toLowerCase())}">
+  return `<article class="video-row" data-search-item data-video-id="${a(video.id)}" data-published="${a(video.publishedAt)}"${originalOrder === null ? "" : ` data-original-order="${originalOrder}"`} data-views="${video.stats.views ?? -1}" data-likes="${video.stats.likes ?? -1}" data-search="${a(`${video.title.zh} ${video.id} ${collection?.title || ""} ${video.title.en || ""}`.toLowerCase())}">
     <a href="${a(video.url)}" target="_blank" rel="noopener noreferrer" tabindex="-1">${cover(video)}</a>
     <div class="video-main"><a class="video-title" href="${a(video.url)}" target="_blank" rel="noopener noreferrer">${a(video.title[locale] || video.title.zh)}</a><div class="video-sub"><span>${a(videoDate(video, locale))}</span><span>${a(formatDuration(video.durationSeconds))}</span>${collection ? `<span>${a(collection.title)}</span>` : ""}<span>${a(video.id)}</span></div></div>
     <div class="video-stats">${stats.length ? metrics : `<span class="muted" data-no-stats>${a(t.open)} ${icon("external")}</span>`}</div>
@@ -159,7 +159,7 @@ function home(content, locale) {
   const t = TEXT[locale];
   const any = currentBest(content.pbs, { categories: ["ANY"] });
   const aa = currentBest(content.pbs, { categories: ["AA"] });
-  const recent = [...content.allVideos].sort((x, y) => y.publishedAt.localeCompare(x.publishedAt)).slice(0, 5);
+  const recent = content.allVideos.slice(0, 5);
   return `<section class="home-intro"><div class="shell intro-row"><div class="intro-copy"><h1>ttkuilei</h1><p>${a(t.tagline)}</p><div class="intro-links"><a class="button" href="${a(content.profile.bilibiliSearch)}" target="_blank" rel="noopener noreferrer">${a(t.profile)} ${icon("external")}</a><a class="button" href="${a(content.profile.twitch)}" target="_blank" rel="noopener noreferrer">Twitch ${icon("external")}</a><a class="button" href="${a(content.profile.youtube)}" target="_blank" rel="noopener noreferrer">YouTube ${icon("external")}</a><a class="button" href="${a(content.profile.speedrun)}" target="_blank" rel="noopener noreferrer">SRC ${icon("external")}</a></div></div>${character()}</div>
     <div class="shell summary-grid"><article><small>AA</small><strong>${a(aa ? `${aaTime(aa.timeMs)}${aa.version ? ` - ${aa.version}` : ""}` : "—")}</strong><span>${aa ? a(date(aa.completedOn, locale)) : ""}</span></article><article><small>Any%</small><strong>${a(any ? `${formatTime(any.timeMs)}${any.version ? ` - ${any.version}` : ""}` : "—")}</strong><span>${any ? a(date(any.completedOn, locale)) : ""}</span></article></div>
   </section>
@@ -191,7 +191,7 @@ function collections(content, locale, mode = "all") {
 
 function allVideosPage(content, locale) {
   const t = TEXT[locale];
-  const items = [...content.allVideos].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  const items = content.allVideos;
   const collectionTitles = new Map();
   for (const membership of content.memberships) {
     const collection = content.collections.find((item) => item.id === membership.collectionId);
@@ -201,9 +201,9 @@ function allVideosPage(content, locale) {
   const labels = locale === "zh"
     ? { sort: "排序", time: "按时间", views: "按播放", likes: "按点赞", order: "顺序", desc: "倒序", asc: "正序" }
     : { sort: "Sort by", time: "Time", views: "Views", likes: "Likes", order: "Order", desc: "Descending", asc: "Ascending" };
-  return `${pageHead(locale, t.videos, t.videosNote, `<span class="live-stamp"><i class="status"></i><span data-live-updated>${locale === "zh" ? "正在获取实时数据" : "Fetching live data"}</span></span>`)}
+  return `${pageHead(locale, t.videos, t.videosNote)}
     <div class="shell content"><div class="video-controls"><label class="search all-videos-search">${icon("search")}<input type="search" data-global-video-search placeholder="${a(t.search)}" autocomplete="off"></label><div class="video-sorts"><label>${a(labels.sort)}<select data-video-sort><option value="time">${a(labels.time)}</option><option value="views">${a(labels.views)}</option><option value="likes">${a(labels.likes)}</option></select></label><label>${a(labels.order)}<select data-video-order><option value="desc">${a(labels.desc)}</option><option value="asc">${a(labels.asc)}</option></select></label></div></div>
-    <div class="collection-videos" data-global-video-list data-live-stats data-lazy-stats data-hidden-video-ids="${a(json(content.hiddenVideoIds || []))}">${items.map((video) => videoRow(video, locale, collectionTitles.has(video.id) ? { title: collectionTitles.get(video.id) } : null)).join("")}<p class="empty" data-global-video-empty hidden>${a(t.noResults)}</p></div></div>`;
+    <div class="collection-videos" data-global-video-list>${items.map((video, index) => videoRow(video, locale, collectionTitles.has(video.id) ? { title: collectionTitles.get(video.id) } : null, index)).join("")}<p class="empty" data-global-video-empty hidden>${a(t.noResults)}</p></div></div>`;
 }
 
 function clipsPage(content, locale) {

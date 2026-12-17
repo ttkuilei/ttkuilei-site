@@ -79,6 +79,9 @@ export async function loadContent(root) {
     return { ...record, version: title.match(/\b(1\.21\.\d+|26\.\d+)\b/i)?.[1] || "" };
   });
   const availableVideos = allVideoData?.videos?.length ? allVideoData.videos : videos;
+  const allVideos = availableVideos
+    .filter((video) => !hiddenVideoSet.has(video.id))
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
   return {
     categories,
     profile,
@@ -86,7 +89,7 @@ export async function loadContent(root) {
     segments: [...segments].sort((a, b) => a.order - b.order),
     collections: [...collections].sort((a, b) => a.sort - b.sort),
     videos,
-    allVideos: availableVideos.filter((video) => !hiddenVideoSet.has(video.id)),
+    allVideos,
     hiddenVideoIds,
     allVideosSyncedAt: allVideoData?.syncedAt || videoData.syncedAt,
     twitchClips: twitchData,
