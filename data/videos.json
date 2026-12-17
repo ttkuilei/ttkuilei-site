@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-17T07:20:33.134Z",
+  "syncedAt": "2026-12-17T12:48:03.169Z",
   "sourceMode": "bilibili-hydrated",
   "memberships": {
     "clips-mystery": [
@@ -502,6 +502,247 @@
         236
       ]
     ],
+    "aa-261": [
+      [
+        "BV1s8bD6dEni",
+        "[PB]26.1全进度速通6:37:32（无雷6:31:00）",
+        "2026-08-16",
+        36957
+      ],
+      [
+        "BV1sdgP6mErY",
+        "26.1全进度速通 第四次完成7:22:33",
+        "2026-08-14",
+        34668
+      ],
+      [
+        "BV1VnN76HE67",
+        "26.1全进度速通 第三次完成8:05:17",
+        "2026-07-10",
+        34646
+      ],
+      [
+        "BV1otMW6SEYM",
+        "26.1全进度速通 第二次完成9:07:26",
+        "2026-07-06",
+        40294
+      ],
+      [
+        "BV1tWXjBxEXx",
+        "26.1全进度 首通9:48 vanilla（纯原版无mod）",
+        "2026-03-28",
+        52426
+      ]
+    ],
+    "bingo-pb": [
+      [
+        "BV1vaPYz5EbK",
+        "1.21.10 bingo 25D全棋盘 7m40s",
+        "2026-03-07",
+        593
+      ],
+      [
+        "BV1ZGPmzWEhp",
+        "1.21.10 bingo 9S8A8B 1h12m",
+        "2026-03-05",
+        5382
+      ],
+      [
+        "BV1dKAAzdEQy",
+        "1.21.10 bingo 25S 1h18m (sub1-able card)",
+        "2026-03-21",
+        5513
+      ],
+      [
+        "BV1vCAHz5Edr",
+        "1.21.10 bingo 25S 1h47m",
+        "2026-03-20",
+        7524
+      ]
+    ],
+    "aa-12110": [
+      [
+        "BV1x5wezZEkZ",
+        "[PB]1.21.10全进度速通 第五次完成8:11:36",
+        "2026-03-18",
+        38962
+      ],
+      [
+        "BV1LXPezSEhn",
+        "1.21.10全进度速通 第四次完成9:10:56",
+        "2026-03-04",
+        45373
+      ],
+      [
+        "BV14ic7z1E4n",
+        "1.21.10全进度速通 第三次完成9:29:47",
+        "2026-02-13",
+        44751
+      ],
+      [
+        "BV1rRcgzJEYq",
+        "1.21.10全进度速通 第二次完成11:08:57 (无雷10:55:54)",
+        "2026-02-09",
+        55358
+      ],
+      [
+        "BV1JNFrzcELW",
+        "我的世界1.21.10全进度速通 首通12:14:55",
+        "2026-02-06",
+        60579
+      ],
+      [
+        "BV1swwAziEAG",
+        "[无雷PB]1.21.10全进度速通 无雷8:17:43",
+        "2026-03-11",
+        43027
+      ]
+    ],
+    "bingo-noreset": [
+      [
+        "BV14JCRBgEei",
+        "【娱乐】1.21.10Bingo简单难度无初始物品NoReset PB 1:37",
+        "2025-11-16",
+        162
+      ]
+    ],
+    "bingo-project": [
+      [
+        "BV1dKAAzdEQy",
+        "1.21.10 bingo 25S 1h18m (sub1-able card)",
+        "2026-03-21",
+        5513
+      ],
+      [
+        "BV1vCAHz5Edr",
+        "1.21.10 bingo 25S 1h47m",
+        "2026-03-21",
+        7524
+      ],
+      [
+        "BV1vaPYz5EbK",
+        "1.21.10 bingo 25D全棋盘 7m40s",
+        "2026-03-07",
+        593
+      ],
+      [
+        "BV1ZGPmzWEhp",
+        "1.21.10 bingo 9S8A8B 1h12m",
+        "2026-03-06",
+        5382
+      ],
+      [
+        "BV1YyPNzaEQk",
+        "1.21.10 bingo 25D全棋盘 无初始物品 10m32s（852Sleepless）",
+        "2026-03-04",
+        817
+      ]
+    ],
+    "bac-coop": [
+      [
+        "BV1gxgj6dENy",
+        "[sub100完结] 26.2 BAC coop 99h30m（Yearless/retimed）Day22（1243/1243）",
+        "2026-08-12",
+        18857
+      ]
+    ],
+    "bac-solo": [
+      [
+        "BV1QbYK6pEYG",
+        "[1.21+世界前五] 26.2极限模式BAC全1243进度114:36:03 单人首次尝试（无骷髅马107h）Day18-19",
+        "2026-09-10",
+        12967
+      ]
+    ]
+  },
+  "hiddenVideoIds": [
+    "BV15L8B6rENq",
+    "BV1ET8S62EHj",
+    "BV14xhM6jErv",
+    "BV1hahj65Ebq",
+    "BV1iK8o68Epa",
+    "BV1gNtP6eE3y",
+    "BV1JhtK6WEQG",
+    "BV1Jz4m6KExJ",
+    "BV1tytp6UE1E",
+    "BV1HEte6KEMx",
+    "BV1GFtL6iESb",
+    "BV1ZetS6gEuK",
+    "BV1QAtf6pEK4",
+    "BV1MFtC6gEgV",
+    "BV1qxb76nEiG",
+    "BV1sybs6nE7j",
+    "BV1tCbK6uEZe",
+    "BV1CpN86qEqj",
+    "BV13PNz6rEck",
+    "BV1WAK56FE5X",
+    "BV1q6NR6wEUp",
+    "BV1wDKN6KE6L",
+    "BV1Yd3n61ERx",
+    "BV1ex3468Evj",
+    "BV1LgGP6KEb4",
+    "BV1b5G361Edm",
+    "BV1m33d6aEG6",
+    "BV18huc6VEM9",
+    "BV1XfuM6TELK",
+    "BV1XMuV62EFp",
+    "BV1cRuU6AEQB",
+    "BV1U5uo6aEzq",
+    "BV1rnur6GEtP",
+    "BV17Z96B5ENz",
+    "BV1Mj9rBwERw",
+    "BV19x96BKE4f",
+    "BV1Ef9kBHEWL",
+    "BV1ubRyBCECk",
+    "BV1JL9kBDEiT",
+    "BV1yURtBRE6m",
+    "BV1tJR4BdEBr",
+    "BV1X3R4BwEL5",
+    "BV1sVRnBiEvu",
+    "BV13pRyBmEXH",
+    "BV1GXdcBwEzS",
+    "BV1gB9yBCEDQ",
+    "BV1bTRnB6EKD",
+    "BV1jUdABkENS",
+    "BV1VXdcBwEtN",
+    "BV1khRSB2Etn",
+    "BV1co5L6nEtf",
+    "BV1Ho5L6nEuC",
+    "BV1hv5s64EuE",
+    "BV1Xh9kB6Eea",
+    "BV1W39yBwE8z",
+    "BV1Nw9QBHEK9",
+    "BV17U9sBNECa",
+    "BV1ZEdFBvEpS",
+    "BV1n8dMBcEB4",
+    "BV1pGRDBUENb",
+    "BV1C8RSB7EGe",
+    "BV1WFRdBAE6r",
+    "BV1Au5s65Eja",
+    "BV1TF5s6HERm",
+    "BV1qA5x6MEAt",
+    "BV1LCCRB9EGE",
+    "BV1GSCRBSEd4",
+    "BV1SiCdB7E6F",
+    "BV1PAC9BAE89",
+    "BV14ZCXBiEQV",
+    "BV1KzC9BBEQx",
+    "BV1PcCQBdEMg",
+    "BV1UaCQBeEqx",
+    "BV11BCQB8ETJ",
+    "BV14ECXBPEtW",
+    "BV1eaC2BFEcp",
+    "BV1j4C2BYEvQ",
+    "BV1nVCyBeEgX",
+    "BV15ECKB2EPA",
+    "BV1ESCKBxEhw",
+    "BV1FPCPBJEWr",
+    "BV1byCABwE6s",
+    "BV1F4CtBDEus",
+    "BV1QxCbBgEjS",
+    "BV1cHCxBjEwy"
+  ],
+  "hiddenMemberships": {
     "bac-solo": [
       [
         "BV15L8B6rENq",
@@ -604,44 +845,6 @@
         "26.2 HC BAC Solo Day17（1230/1243）111:14:00",
         "2026-09-07",
         34618
-      ],
-      [
-        "BV1QbYK6pEYG",
-        "[1.21+世界前五] 26.2极限模式BAC全1243进度114:36:03 单人首次尝试（无骷髅马107h）Day18-19",
-        "2026-09-10",
-        12967
-      ]
-    ],
-    "aa-261": [
-      [
-        "BV1s8bD6dEni",
-        "[PB]26.1全进度速通6:37:32（无雷6:31:00）",
-        "2026-08-16",
-        36957
-      ],
-      [
-        "BV1sdgP6mErY",
-        "26.1全进度速通 第四次完成7:22:33",
-        "2026-08-14",
-        34668
-      ],
-      [
-        "BV1VnN76HE67",
-        "26.1全进度速通 第三次完成8:05:17",
-        "2026-07-10",
-        34646
-      ],
-      [
-        "BV1otMW6SEYM",
-        "26.1全进度速通 第二次完成9:07:26",
-        "2026-07-06",
-        40294
-      ],
-      [
-        "BV1tWXjBxEXx",
-        "26.1全进度 首通9:48 vanilla（纯原版无mod）",
-        "2026-03-28",
-        52426
       ]
     ],
     "bac-coop": [
@@ -740,12 +943,6 @@
         "26.2 BAC coop Day21（1218/1243）97:56:34",
         "2026-08-11",
         26057
-      ],
-      [
-        "BV1gxgj6dENy",
-        "[sub100完结] 26.2 BAC coop 99h30m（Yearless/retimed）Day22（1243/1243）",
-        "2026-08-12",
-        18857
       ]
     ],
     "points-race": [
@@ -942,77 +1139,7 @@
         1686
       ]
     ],
-    "bingo-pb": [
-      [
-        "BV1vaPYz5EbK",
-        "1.21.10 bingo 25D全棋盘 7m40s",
-        "2026-03-07",
-        593
-      ],
-      [
-        "BV1ZGPmzWEhp",
-        "1.21.10 bingo 9S8A8B 1h12m",
-        "2026-03-05",
-        5382
-      ],
-      [
-        "BV1dKAAzdEQy",
-        "1.21.10 bingo 25S 1h18m (sub1-able card)",
-        "2026-03-21",
-        5513
-      ],
-      [
-        "BV1vCAHz5Edr",
-        "1.21.10 bingo 25S 1h47m",
-        "2026-03-20",
-        7524
-      ]
-    ],
-    "aa-12110": [
-      [
-        "BV1x5wezZEkZ",
-        "[PB]1.21.10全进度速通 第五次完成8:11:36",
-        "2026-03-18",
-        38962
-      ],
-      [
-        "BV1LXPezSEhn",
-        "1.21.10全进度速通 第四次完成9:10:56",
-        "2026-03-04",
-        45373
-      ],
-      [
-        "BV14ic7z1E4n",
-        "1.21.10全进度速通 第三次完成9:29:47",
-        "2026-02-13",
-        44751
-      ],
-      [
-        "BV1rRcgzJEYq",
-        "1.21.10全进度速通 第二次完成11:08:57 (无雷10:55:54)",
-        "2026-02-09",
-        55358
-      ],
-      [
-        "BV1JNFrzcELW",
-        "我的世界1.21.10全进度速通 首通12:14:55",
-        "2026-02-06",
-        60579
-      ],
-      [
-        "BV1swwAziEAG",
-        "[无雷PB]1.21.10全进度速通 无雷8:17:43",
-        "2026-03-11",
-        43027
-      ]
-    ],
     "bingo-noreset": [
-      [
-        "BV14JCRBgEei",
-        "【娱乐】1.21.10Bingo简单难度无初始物品NoReset PB 1:37",
-        "2025-11-16",
-        162
-      ],
       [
         "BV1LCCRB9EGE",
         "1.21.10Bingo简单难度无初始物品 100noreset 96-100（含总结）",
@@ -1133,38 +1260,6 @@
         "2025-11-13",
         2066
       ]
-    ],
-    "bingo-project": [
-      [
-        "BV1dKAAzdEQy",
-        "1.21.10 bingo 25S 1h18m (sub1-able card)",
-        "2026-03-21",
-        5513
-      ],
-      [
-        "BV1vCAHz5Edr",
-        "1.21.10 bingo 25S 1h47m",
-        "2026-03-21",
-        7524
-      ],
-      [
-        "BV1vaPYz5EbK",
-        "1.21.10 bingo 25D全棋盘 7m40s",
-        "2026-03-07",
-        593
-      ],
-      [
-        "BV1ZGPmzWEhp",
-        "1.21.10 bingo 9S8A8B 1h12m",
-        "2026-03-06",
-        5382
-      ],
-      [
-        "BV1YyPNzaEQk",
-        "1.21.10 bingo 25D全棋盘 无初始物品 10m32s（852Sleepless）",
-        "2026-03-04",
-        817
-      ]
     ]
   },
   "stats": {
@@ -1175,7 +1270,7 @@
       "durationSeconds": 44,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/3d6482e9bfeb518685e5dc0eb3511369caa42224.jpg",
       "stats": {
-        "views": 426,
+        "views": 427,
         "likes": 54,
         "danmaku": 1,
         "favorites": 3,
@@ -1245,8 +1340,8 @@
       "durationSeconds": 215,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/940f12f9a1bb5ab40da52a4f30551ee726cf1848.jpg",
       "stats": {
-        "views": 2921,
-        "likes": 114,
+        "views": 2999,
+        "likes": 116,
         "danmaku": 0,
         "favorites": 9,
         "coins": 4
@@ -1259,7 +1354,7 @@
       "durationSeconds": 106,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/03b67e6e84eccc228b40e653b4665ad9a224e783.jpg",
       "stats": {
-        "views": 431,
+        "views": 437,
         "likes": 25,
         "danmaku": 0,
         "favorites": 3,
@@ -1273,8 +1368,8 @@
       "durationSeconds": 223,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e58e15e6a35f34dbf125162a4bca83fbbca70bc.jpg",
       "stats": {
-        "views": 1254,
-        "likes": 46,
+        "views": 1275,
+        "likes": 47,
         "danmaku": 3,
         "favorites": 2,
         "coins": 0
@@ -1287,7 +1382,7 @@
       "durationSeconds": 808,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/365086f7ad89578b26aebc98ff44918d3cd2a822.jpg",
       "stats": {
-        "views": 284,
+        "views": 285,
         "likes": 19,
         "danmaku": 1,
         "favorites": 1,
@@ -1301,8 +1396,8 @@
       "durationSeconds": 279,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9202c4e3a7404068a5f74589a7287b3bb6b6c346.jpg",
       "stats": {
-        "views": 3076,
-        "likes": 117,
+        "views": 3105,
+        "likes": 118,
         "danmaku": 7,
         "favorites": 10,
         "coins": 4
@@ -1315,7 +1410,7 @@
       "durationSeconds": 51,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/bdc1259d3aa5c2bf796fb29c031267763b779f83.jpg",
       "stats": {
-        "views": 5405,
+        "views": 5406,
         "likes": 225,
         "danmaku": 9,
         "favorites": 26,
@@ -1329,7 +1424,7 @@
       "durationSeconds": 325,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/abf0b41291de66a80eaf799d1620e52ac13b025b.jpg",
       "stats": {
-        "views": 3769,
+        "views": 3770,
         "likes": 151,
         "danmaku": 36,
         "favorites": 21,
@@ -1357,7 +1452,7 @@
       "durationSeconds": 352,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/aa9382ea41f19dad78e49f0268d0555abb97ba23.jpg",
       "stats": {
-        "views": 20790,
+        "views": 20791,
         "likes": 1077,
         "danmaku": 168,
         "favorites": 356,
@@ -1441,8 +1536,8 @@
       "durationSeconds": 27602,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/7d759e3c675f363468873a16ae60f165f46c760c.jpg",
       "stats": {
-        "views": 659,
-        "likes": 35,
+        "views": 660,
+        "likes": 36,
         "danmaku": 0,
         "favorites": 6,
         "coins": 2
@@ -1455,7 +1550,7 @@
       "durationSeconds": 1650,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/7b07e77f5e95b8dc99adff43dcc808835a95cf34.jpg",
       "stats": {
-        "views": 364,
+        "views": 365,
         "likes": 27,
         "danmaku": 0,
         "favorites": 4,
@@ -1623,7 +1718,7 @@
       "durationSeconds": 36957,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/302127e48aec7d74cc2bd8d88b3503a8429d516c.jpg",
       "stats": {
-        "views": 789,
+        "views": 790,
         "likes": 41,
         "danmaku": 2,
         "favorites": 8,
@@ -2225,7 +2320,7 @@
       "durationSeconds": 90,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/b9d5a8b61b302ca0d4185e30c33a504e3e49b028.jpg",
       "stats": {
-        "views": 136852,
+        "views": 136853,
         "likes": 2297,
         "danmaku": 17,
         "favorites": 417,
@@ -2337,7 +2432,7 @@
       "durationSeconds": 147,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/7b3e89cbedf75b14839323285ef5c1b80b24b985.jpg",
       "stats": {
-        "views": 688,
+        "views": 692,
         "likes": 27,
         "danmaku": 1,
         "favorites": 1,
@@ -2393,7 +2488,7 @@
       "durationSeconds": 293,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/8b4a14156853a364500fb6e5e134b04371b86379.jpg",
       "stats": {
-        "views": 625,
+        "views": 626,
         "likes": 34,
         "danmaku": 0,
         "favorites": 6,
@@ -2575,7 +2670,7 @@
       "durationSeconds": 334,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/bdec6434e9e85dc551a7901267756b272558edb7.jpg",
       "stats": {
-        "views": 71166,
+        "views": 71167,
         "likes": 2637,
         "danmaku": 189,
         "favorites": 810,
@@ -2603,10 +2698,10 @@
       "durationSeconds": 271,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e96fa28a6e429ab0ecd4e3c5bcc98ce62ae7e30.jpg",
       "stats": {
-        "views": 65846,
+        "views": 65875,
         "likes": 2104,
         "danmaku": 206,
-        "favorites": 702,
+        "favorites": 703,
         "coins": 70
       }
     },
@@ -2617,7 +2712,7 @@
       "durationSeconds": 281,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9bdb2144e012ebbbe85b2b52b2d9f36523ef3475.jpg",
       "stats": {
-        "views": 7052,
+        "views": 7061,
         "likes": 267,
         "danmaku": 67,
         "favorites": 60,
@@ -2631,7 +2726,7 @@
       "durationSeconds": 278,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/0b6eb65416833954d854a59b2dff3c5e71c311ed.jpg",
       "stats": {
-        "views": 8245,
+        "views": 8255,
         "likes": 432,
         "danmaku": 51,
         "favorites": 116,
@@ -2645,7 +2740,7 @@
       "durationSeconds": 269,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/87b864d66994676693fb66be5770c6582d4af81d.jpg",
       "stats": {
-        "views": 1138,
+        "views": 1139,
         "likes": 88,
         "danmaku": 14,
         "favorites": 17,
@@ -2659,7 +2754,7 @@
       "durationSeconds": 29017,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/c9d63c8cb3a28954ade9339cc895326fe9d6e973.jpg",
       "stats": {
-        "views": 431,
+        "views": 433,
         "likes": 30,
         "danmaku": 0,
         "favorites": 0,
@@ -2953,7 +3048,7 @@
       "durationSeconds": 12967,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/bb1ed6dd47ace7d266c5a7961f962e9f6aea8248.jpg",
       "stats": {
-        "views": 527,
+        "views": 528,
         "likes": 21,
         "danmaku": 0,
         "favorites": 8,
@@ -3751,11 +3846,11 @@
       "durationSeconds": 32135,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/0149d854dbd35d320de64150750b9d48f93717fd.jpg",
       "stats": {
-        "views": 398,
-        "likes": 30,
-        "danmaku": 6,
-        "favorites": 9,
-        "coins": 8
+        "views": 496,
+        "likes": 33,
+        "danmaku": 7,
+        "favorites": 11,
+        "coins": 12
       }
     }
   }

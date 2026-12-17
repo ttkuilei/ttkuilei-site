@@ -62,7 +62,7 @@
     "title": "26.2 HC BAC Solo(114h)",
     "titleEn": "26.2 HC BAC Solo(114h)",
     "type": "collection",
-    "expectedCount": 18,
+    "expectedCount": 1,
     "sort": 7
   },
   {
@@ -79,7 +79,7 @@
     "title": "26.2 BAC coop 99h30m",
     "titleEn": "26.2 BAC coop 99h30m",
     "type": "collection",
-    "expectedCount": 17,
+    "expectedCount": 1,
     "sort": 9
   },
   {
@@ -87,7 +87,7 @@
     "title": "积分赛（非PB）",
     "titleEn": "积分赛（非PB）",
     "type": "collection",
-    "expectedCount": 32,
+    "expectedCount": 0,
     "sort": 10
   },
   {
@@ -112,7 +112,7 @@
     "title": "Bingo简单100noreset",
     "titleEn": "Bingo简单100noreset",
     "type": "collection",
-    "expectedCount": 21,
+    "expectedCount": 1,
     "sort": 13
   },
   {
