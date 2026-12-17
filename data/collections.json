@@ -2,122 +2,123 @@
   {
     "id": "clips-mystery",
     "title": "神秘切片",
+    "titleEn": "神秘切片",
     "type": "collection",
     "expectedCount": 26,
-    "sort": 1,
-    "seasonId": "7677686"
+    "sort": 1
   },
   {
     "id": "projects",
     "title": "小项目PBs",
+    "titleEn": "小项目PBs",
     "type": "collection",
     "expectedCount": 20,
-    "sort": 2,
-    "seasonId": "7677945"
+    "sort": 2
   },
   {
     "id": "clips-speedrun",
     "title": "速通切片合集",
+    "titleEn": "速通切片合集",
     "type": "collection",
     "expectedCount": 13,
-    "sort": 3,
-    "seasonId": "7677627"
+    "sort": 3
   },
   {
     "id": "aa-26",
     "title": "26.2-26.3 AA PBs",
+    "titleEn": "26.2-26.3 AA PBs",
     "type": "collection",
     "expectedCount": 6,
     "sort": 4,
-    "seasonId": "8459699",
     "segmentId": "26.2-26.3"
   },
   {
     "id": "aa-264",
     "title": "26.4 AA PBs",
+    "titleEn": "26.4 AA PBs",
     "type": "collection",
     "expectedCount": 1,
     "sort": 4,
-    "seasonId": "9822574",
     "segmentId": "26.4"
   },
   {
     "id": "any-pb",
     "title": "1.21+ Any% PBs",
+    "titleEn": "1.21+ Any% PBs",
     "type": "collection",
     "expectedCount": 13,
-    "sort": 5,
-    "seasonId": "7677769"
+    "sort": 5
   },
   {
     "id": "pig-route",
     "title": "自己改编的猪堡路线",
+    "titleEn": "自己改编的猪堡路线",
     "type": "collection",
     "expectedCount": 2,
-    "sort": 6,
-    "seasonId": "9126993"
+    "sort": 6
   },
   {
     "id": "bac-solo",
     "title": "26.2 HC BAC Solo(114h)",
+    "titleEn": "26.2 HC BAC Solo(114h)",
     "type": "collection",
     "expectedCount": 18,
-    "sort": 7,
-    "seasonId": "8897216"
+    "sort": 7
   },
   {
     "id": "aa-261",
     "title": "26.1 AA PBs",
+    "titleEn": "26.1 AA PBs",
     "type": "collection",
     "expectedCount": 5,
     "sort": 8,
-    "seasonId": "8513743",
     "segmentId": "26.1"
   },
   {
     "id": "bac-coop",
     "title": "26.2 BAC coop 99h30m",
+    "titleEn": "26.2 BAC coop 99h30m",
     "type": "collection",
     "expectedCount": 17,
-    "sort": 9,
-    "seasonId": "8574596"
+    "sort": 9
   },
   {
     "id": "points-race",
     "title": "积分赛（非PB）",
+    "titleEn": "积分赛（非PB）",
     "type": "collection",
     "expectedCount": 32,
-    "sort": 10,
-    "seasonId": "8000603"
+    "sort": 10
   },
   {
     "id": "bingo-pb",
     "title": "Bingo PBs",
+    "titleEn": "Bingo PBs",
     "type": "collection",
     "expectedCount": 4,
-    "sort": 11,
-    "seasonId": "7678029"
+    "sort": 11
   },
   {
     "id": "aa-12110",
     "title": "1.21.10 AA PBs",
+    "titleEn": "1.21.10 AA PBs",
     "type": "collection",
     "expectedCount": 6,
     "sort": 12,
-    "seasonId": "7677829",
     "segmentId": "1.21.6-1.21.10"
   },
   {
     "id": "bingo-noreset",
     "title": "Bingo简单100noreset",
+    "titleEn": "Bingo简单100noreset",
     "type": "collection",
     "expectedCount": 21,
-    "sort": 13,
-    "seasonId": "7677890"
+    "sort": 13
   },
   {
     "id": "bingo-project",
     "title": "Bingo项目",
+    "titleEn": "Bingo项目",
     "type": "series",
     "expectedCount": 5,
     "sort": 14
