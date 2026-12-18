@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-17T23:48:13.062Z",
+  "syncedAt": "2026-12-18T00:48:20.732Z",
   "sourceMode": "bilibili-collections",
   "videos": [
     {
@@ -481,8 +481,8 @@
       "publishedAt": "2026-12-08",
       "durationSeconds": 215,
       "stats": {
-        "views": 3041,
-        "likes": 119,
+        "views": 3046,
+        "likes": 120,
         "danmaku": 0,
         "favorites": 9,
         "coins": 4
@@ -517,8 +517,8 @@
       "publishedAt": "2026-12-08",
       "durationSeconds": 223,
       "stats": {
-        "views": 1292,
-        "likes": 47,
+        "views": 1295,
+        "likes": 48,
         "danmaku": 3,
         "favorites": 3,
         "coins": 0
