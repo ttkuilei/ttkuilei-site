@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T10:27:40.429Z",
+  "syncedAt": "2026-12-18T12:48:52.607Z",
   "sourceMode": "bilibili-public",
   "videos": [
     {
@@ -14,11 +14,11 @@
         "zh": "我用AI把我的速通做成了一个网站，又用AI做了这个视频"
       },
       "stats": {
-        "views": 105,
-        "likes": 16,
+        "views": 131,
+        "likes": 18,
         "danmaku": 0,
         "favorites": 0,
-        "coins": 2
+        "coins": 4
       }
     },
     {
@@ -33,8 +33,8 @@
         "zh": "[WR]26.4全进度速通首通7:13:53（纯原版无mod）"
       },
       "stats": {
-        "views": 642,
-        "likes": 47,
+        "views": 658,
+        "likes": 48,
         "danmaku": 10,
         "favorites": 20,
         "coins": 16
@@ -71,7 +71,7 @@
         "zh": "随机种子12s繁殖出棕色熊猫"
       },
       "stats": {
-        "views": 443,
+        "views": 444,
         "likes": 25,
         "danmaku": 0,
         "favorites": 3,
@@ -90,7 +90,7 @@
         "zh": "随机种子43.899s填满物品栏，中国第一世界第三"
       },
       "stats": {
-        "views": 3103,
+        "views": 3130,
         "likes": 124,
         "danmaku": 0,
         "favorites": 9,
@@ -109,7 +109,7 @@
         "zh": "随机种子1m24s驯服最稀有的条纹狼"
       },
       "stats": {
-        "views": 1327,
+        "views": 1337,
         "likes": 48,
         "danmaku": 3,
         "favorites": 3,
@@ -128,7 +128,7 @@
         "zh": "这些我的世界速通切片能让你不再坠机"
       },
       "stats": {
-        "views": 1148,
+        "views": 1153,
         "likes": 89,
         "danmaku": 14,
         "favorites": 17,
@@ -147,8 +147,8 @@
         "zh": "随机种子2m22s获得最新进度“坏了”"
       },
       "stats": {
-        "views": 3154,
-        "likes": 122,
+        "views": 3165,
+        "likes": 123,
         "danmaku": 7,
         "favorites": 10,
         "coins": 4
@@ -166,7 +166,7 @@
         "zh": "随机种子51.749s填满物品栏，前中国纪录"
       },
       "stats": {
-        "views": 1149,
+        "views": 1153,
         "likes": 41,
         "danmaku": 0,
         "favorites": 4,
@@ -204,7 +204,7 @@
         "zh": "[\"AA\"] 我的世界26.3随机种子50.2s获得全部3种苹果"
       },
       "stats": {
-        "views": 695,
+        "views": 697,
         "likes": 27,
         "danmaku": 1,
         "favorites": 1,
@@ -280,7 +280,7 @@
         "zh": "这些我的世界切片看了不烧心"
       },
       "stats": {
-        "views": 8273,
+        "views": 8278,
         "likes": 433,
         "danmaku": 52,
         "favorites": 116,
@@ -508,7 +508,7 @@
         "zh": "[1.21+世界前五] 26.2极限模式BAC全1243进度114:36:03 单人首次尝试（无骷髅马107h）Day18-19"
       },
       "stats": {
-        "views": 528,
+        "views": 529,
         "likes": 21,
         "danmaku": 0,
         "favorites": 8,
@@ -527,8 +527,8 @@
         "zh": "这些速通切片能让你拍案叫绝"
       },
       "stats": {
-        "views": 7075,
-        "likes": 268,
+        "views": 7077,
+        "likes": 269,
         "danmaku": 67,
         "favorites": 60,
         "coins": 26
@@ -622,8 +622,8 @@
         "zh": "这些速通切片能让你脑干出走"
       },
       "stats": {
-        "views": 65919,
-        "likes": 2105,
+        "views": 65929,
+        "likes": 2106,
         "danmaku": 206,
         "favorites": 703,
         "coins": 70
@@ -812,7 +812,7 @@
         "zh": "这些速通切片能治好低血压"
       },
       "stats": {
-        "views": 16047,
+        "views": 16049,
         "likes": 531,
         "danmaku": 125,
         "favorites": 123,
@@ -850,7 +850,7 @@
         "zh": "我的世界随机种子2:50获得向导盔甲纹饰"
       },
       "stats": {
-        "views": 285,
+        "views": 286,
         "likes": 19,
         "danmaku": 1,
         "favorites": 1,
@@ -869,7 +869,7 @@
         "zh": "这些速通切片能让你怀疑人生"
       },
       "stats": {
-        "views": 71177,
+        "views": 71179,
         "likes": 2637,
         "danmaku": 189,
         "favorites": 810,
@@ -888,7 +888,7 @@
         "zh": "这些速通切片能让你哭笑不得"
       },
       "stats": {
-        "views": 7144,
+        "views": 7145,
         "likes": 274,
         "danmaku": 92,
         "favorites": 56,
@@ -964,7 +964,7 @@
         "zh": "这些速通切片能让你吃饭更香"
       },
       "stats": {
-        "views": 8333,
+        "views": 8334,
         "likes": 368,
         "danmaku": 89,
         "favorites": 95,
@@ -1154,7 +1154,7 @@
         "zh": "这些全进度速通切片能让你灵魂出窍"
       },
       "stats": {
-        "views": 20792,
+        "views": 20793,
         "likes": 1077,
         "danmaku": 168,
         "favorites": 356,
