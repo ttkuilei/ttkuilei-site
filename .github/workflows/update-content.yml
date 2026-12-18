@@ -38,6 +38,9 @@ jobs:
       - name: Sync every Bilibili upload
         continue-on-error: true
         run: node scripts/import-uploads.mjs
+      - name: Sync uncollected uploads to Google Sheet
+        continue-on-error: true
+        run: node scripts/sync-sheet-uploads.mjs
       - name: Sync Twitch clips
         continue-on-error: true
         run: node scripts/sync-twitch.mjs

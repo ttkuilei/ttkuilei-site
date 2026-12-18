@@ -6,12 +6,23 @@ import { formatTime } from "../src/lib/time.mjs";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const output = path.join(root, "google-sheet");
 const read = async (name) => JSON.parse(await readFile(path.join(root, "data", name), "utf8"));
-const [collections, segments, pbs, videos, board] = await Promise.all(["collections.json", "segments.json", "pbs.json", "videos.json", "leaderboard.json"].map(read));
+const [collections, segments, pbs, videos, board, allVideosData] = await Promise.all(["collections.json", "segments.json", "pbs.json", "videos.json", "leaderboard.json", "all-videos.json"].map(read));
 const cell = (value) => {
   const text = value === null || value === undefined ? "" : String(value);
   return /[",\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
 };
 const csv = (rows) => `${rows.map((row) => row.map(cell).join(",")).join("\r\n")}\r\n`;
+const videoRows = [
+  ...Object.entries(videos.memberships).flatMap(([collectionId, rows]) => rows.map(([videoId, titleZh, publishedAt, duration], index) => [collectionId, videoId, index + 1, titleZh, publishedAt, duration, "FALSE"])),
+  ...Object.entries(videos.hiddenMemberships || {}).flatMap(([collectionId, rows]) => rows.map(([videoId, titleZh, publishedAt, duration], index) => [collectionId, videoId, index + 1, titleZh, publishedAt, duration, "TRUE"]))
+];
+const knownVideoIds = new Set(videoRows.map((row) => row[1]));
+const hiddenVideoIds = new Set(videos.hiddenVideoIds || []);
+for (const video of allVideosData.videos || []) {
+  if (knownVideoIds.has(video.id)) continue;
+  knownVideoIds.add(video.id);
+  videoRows.push(["", video.id, "", video.title?.zh || "", video.publishedAt || "", video.durationSeconds ?? "", hiddenVideoIds.has(video.id) ? "TRUE" : "FALSE"]);
+}
 const files = {
   "01-合集.csv": [
     ["id", "titleZh", "titleEn", "type", "sort", "expectedCount", "segmentId", "hidden"],
@@ -19,8 +30,7 @@ const files = {
   ],
   "02-视频.csv": [
     ["collectionId", "videoId", "sort", "titleZh", "publishedAt", "durationSeconds", "hidden"],
-    ...Object.entries(videos.memberships).flatMap(([collectionId, rows]) => rows.map(([videoId, titleZh, publishedAt, duration], index) => [collectionId, videoId, index + 1, titleZh, publishedAt, duration, "FALSE"])),
-    ...Object.entries(videos.hiddenMemberships || {}).flatMap(([collectionId, rows]) => rows.map(([videoId, titleZh, publishedAt, duration], index) => [collectionId, videoId, index + 1, titleZh, publishedAt, duration, "TRUE"]))
+    ...videoRows
   ],
   "03-分段.csv": [
     ["id", "label", "labelEn", "order"],

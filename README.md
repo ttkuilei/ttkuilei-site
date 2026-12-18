@@ -44,7 +44,7 @@ node scripts/check.mjs
 3. 新建一个 Google 表格 `ttkuilei 站点数据`，依次导入为工作表：`合集`、`视频`、`分段`、`PB`、`排行榜`、`翻译`。
 4. 把表格编号保存为 GitHub Variable `SITE_DATA_SHEET_ID`，并让只读服务账号可以查看这个表格。
 
-以后只需在 `视频` 增加“合集编号 + BV 号”，在 `PB` 或 `排行榜` 追加对应行。定时任务会按 BV 号补齐标题、封面、发布日期、时长和统计。人工更改的标题、日期和时长优先于自动值。
+`视频` 页同时保存合集成员和未入合集投稿：`collectionId` 为空的行仍会显示在“所有视频”，每小时同步会自动追加缺失的 B 站投稿。以后只需把未入合集行的 `collectionId`、`sort` 补上，即可加入合集；在 `PB` 或 `排行榜` 追加对应行即可新增成绩。定时任务会按 BV 号补齐标题、封面、发布日期、时长和统计。人工更改的标题、日期和时长优先于自动值。
 
 `视频` 页最右侧的 `hidden` 用于软隐藏：填 `TRUE` 后，该 BV 会在下次同步后从网站合集和“所有视频”中隐藏；改回 `FALSE` 或留空后恢复。它不会影响 B 站原视频。
 
@@ -52,6 +52,6 @@ node scripts/check.mjs
 
 ## 自动同步
 
-配置 `GOOGLE_SERVICE_ACCOUNT_JSON` 与 `SITE_DATA_SHEET_ID` 后，`node scripts/sync.mjs` 读取统一表格并写回最后一份有效快照。`OPENAI_API_KEY` 或 `TRANSLATION_API_KEY` 可选，用于翻译新增标题；`翻译` 工作表的人工英文标题始终优先，失败时保留中文。
+配置 `GOOGLE_SERVICE_ACCOUNT_JSON` 与 `SITE_DATA_SHEET_ID` 后，`node scripts/sync.mjs` 读取统一表格并写回最后一份有效快照；`node scripts/sync-sheet-uploads.mjs` 会把未入合集投稿追加到 `视频` 页，因此服务账号需要该表格的编辑者权限。`OPENAI_API_KEY` 或 `TRANSLATION_API_KEY` 可选，用于翻译新增标题；`翻译` 工作表的人工英文标题始终优先，失败时保留中文。
 
 `.github/workflows/update-content.yml` 每小时运行同步、测试和构建。网站没有访客统计、登录、评论、站内投稿或真实 YouTube 入口。

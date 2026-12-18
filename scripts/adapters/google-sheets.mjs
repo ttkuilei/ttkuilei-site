@@ -9,7 +9,7 @@ async function accessToken(credentials, fetchImpl) {
   const header = base64Url(JSON.stringify({ alg: "RS256", typ: "JWT" }));
   const claim = base64Url(JSON.stringify({
     iss: credentials.client_email,
-    scope: "https://www.googleapis.com/auth/spreadsheets.readonly",
+    scope: "https://www.googleapis.com/auth/spreadsheets",
     aud: credentials.token_uri || "https://oauth2.googleapis.com/token",
     iat: now,
     exp: now + 3600
@@ -66,6 +66,22 @@ export function createSheetsClient(credentials, fetchImpl = fetch) {
       }
       const data = await response.json();
       return data.values || [];
+    },
+    async append(spreadsheetId, range, rows) {
+      if (!Array.isArray(rows) || rows.length === 0) return { updatedRows: 0 };
+      const token = await getToken();
+      const endpoint = `https://sheets.googleapis.com/v4/spreadsheets/${encodeURIComponent(spreadsheetId)}/values/${encodeURIComponent(range)}:append?valueInputOption=USER_ENTERED&insertDataOption=INSERT_ROWS`;
+      const response = await fetchImpl(endpoint, {
+        method: "POST",
+        headers: { authorization: `Bearer ${token}`, accept: "application/json", "content-type": "application/json" },
+        body: JSON.stringify({ majorDimension: "ROWS", values: rows })
+      });
+      if (!response.ok) {
+        const detail = await response.text().catch(() => "");
+        throw new Error(`追加 Google 表格 ${range} 失败（${response.status}）${detail ? `: ${detail.slice(0, 160)}` : ""}`);
+      }
+      const data = await response.json();
+      return data.updates || { updatedRows: rows.length };
     }
   };
 }

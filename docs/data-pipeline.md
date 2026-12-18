@@ -15,7 +15,9 @@
 
 `collectionId,videoId,sort,titleZh,publishedAt,durationSeconds,hidden`
 
-一行表示一个视频在一个合集里的位置。`videoId` 是 BV 号，日期写 `YYYY-MM-DD`。新增视频可以只填前三列，同步会从 B 站取得标题、日期、时长、封面和统计。同一个 BV 可以在两个合集各占一行，统计只取一次。
+`videoId` 是 BV 号，日期写 `YYYY-MM-DD`。有 `collectionId` 的行表示该视频属于对应合集；`collectionId` 留空的行表示尚未加入任何合集的投稿，它们仍会出现在首页和“所有视频”中。每小时的投稿同步会把表格中不存在的投稿自动追加到这里，并将 `collectionId` 留空。
+
+以后把未入合集视频加入合集时，直接在这一行补上 `collectionId` 和 `sort`（或另起一行），不要修改 `videoId`。标题、日期、时长可以留空，同步会从 B 站补齐并缓存。
 
 `hidden` 填 `TRUE`（也可填 `是` 或 `1`）时，该 BV 会从网站的合集页面和“所有视频”中隐藏；填 `FALSE`（或留空）则显示。它只控制网站，不会删除或修改 B 站视频；改回 `FALSE` 后，下一次同步会恢复显示。
 
