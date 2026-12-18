@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T10:29:48.428Z",
+  "syncedAt": "2026-12-18T11:48:13.909Z",
   "sourceMode": "bilibili-hydrated",
   "memberships": {
     "clips-mystery": [
@@ -740,7 +740,9 @@
     "BV1byCABwE6s",
     "BV1F4CtBDEus",
     "BV1QxCbBgEjS",
-    "BV1cHCxBjEwy"
+    "BV1cHCxBjEwy",
+    "BV19RSrB8Euj",
+    "BV1wMSiBtEwd"
   ],
   "hiddenMemberships": {
     "bac-solo": [
@@ -1340,7 +1342,7 @@
       "durationSeconds": 215,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/940f12f9a1bb5ab40da52a4f30551ee726cf1848.jpg",
       "stats": {
-        "views": 3103,
+        "views": 3120,
         "likes": 124,
         "danmaku": 0,
         "favorites": 9,
@@ -1354,7 +1356,7 @@
       "durationSeconds": 106,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/03b67e6e84eccc228b40e653b4665ad9a224e783.jpg",
       "stats": {
-        "views": 443,
+        "views": 444,
         "likes": 25,
         "danmaku": 0,
         "favorites": 3,
@@ -1368,7 +1370,7 @@
       "durationSeconds": 223,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e58e15e6a35f34dbf125162a4bca83fbbca70bc.jpg",
       "stats": {
-        "views": 1328,
+        "views": 1331,
         "likes": 48,
         "danmaku": 3,
         "favorites": 3,
@@ -1382,7 +1384,7 @@
       "durationSeconds": 808,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/365086f7ad89578b26aebc98ff44918d3cd2a822.jpg",
       "stats": {
-        "views": 285,
+        "views": 286,
         "likes": 19,
         "danmaku": 1,
         "favorites": 1,
@@ -1396,8 +1398,8 @@
       "durationSeconds": 279,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9202c4e3a7404068a5f74589a7287b3bb6b6c346.jpg",
       "stats": {
-        "views": 3154,
-        "likes": 122,
+        "views": 3160,
+        "likes": 123,
         "danmaku": 7,
         "favorites": 10,
         "coins": 4
@@ -1452,7 +1454,7 @@
       "durationSeconds": 352,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/aa9382ea41f19dad78e49f0268d0555abb97ba23.jpg",
       "stats": {
-        "views": 20792,
+        "views": 20793,
         "likes": 1077,
         "danmaku": 168,
         "favorites": 356,
@@ -2432,7 +2434,7 @@
       "durationSeconds": 147,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/7b3e89cbedf75b14839323285ef5c1b80b24b985.jpg",
       "stats": {
-        "views": 695,
+        "views": 697,
         "likes": 27,
         "danmaku": 1,
         "favorites": 1,
@@ -2642,7 +2644,7 @@
       "durationSeconds": 304,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/584edef7c34642272fac1ea906d690ffa21e988b.jpg",
       "stats": {
-        "views": 8333,
+        "views": 8334,
         "likes": 368,
         "danmaku": 89,
         "favorites": 95,
@@ -2656,7 +2658,7 @@
       "durationSeconds": 348,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/390f339bbabb69a349a6e19fbd4b5a2b8ee0884f.jpg",
       "stats": {
-        "views": 7144,
+        "views": 7145,
         "likes": 274,
         "danmaku": 92,
         "favorites": 56,
@@ -2670,7 +2672,7 @@
       "durationSeconds": 334,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/bdec6434e9e85dc551a7901267756b272558edb7.jpg",
       "stats": {
-        "views": 71177,
+        "views": 71179,
         "likes": 2637,
         "danmaku": 189,
         "favorites": 810,
@@ -2684,7 +2686,7 @@
       "durationSeconds": 269,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/ba059cc15213dc25c0fc25a0de36a5474b67e6c9.jpg",
       "stats": {
-        "views": 16047,
+        "views": 16049,
         "likes": 531,
         "danmaku": 125,
         "favorites": 123,
@@ -2698,7 +2700,7 @@
       "durationSeconds": 271,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e96fa28a6e429ab0ecd4e3c5bcc98ce62ae7e30.jpg",
       "stats": {
-        "views": 65919,
+        "views": 65927,
         "likes": 2105,
         "danmaku": 206,
         "favorites": 703,
@@ -2712,8 +2714,8 @@
       "durationSeconds": 281,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9bdb2144e012ebbbe85b2b52b2d9f36523ef3475.jpg",
       "stats": {
-        "views": 7075,
-        "likes": 268,
+        "views": 7076,
+        "likes": 269,
         "danmaku": 67,
         "favorites": 60,
         "coins": 26
@@ -2726,7 +2728,7 @@
       "durationSeconds": 278,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/0b6eb65416833954d854a59b2dff3c5e71c311ed.jpg",
       "stats": {
-        "views": 8273,
+        "views": 8277,
         "likes": 433,
         "danmaku": 52,
         "favorites": 116,
@@ -2740,7 +2742,7 @@
       "durationSeconds": 269,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/87b864d66994676693fb66be5770c6582d4af81d.jpg",
       "stats": {
-        "views": 1148,
+        "views": 1151,
         "likes": 89,
         "danmaku": 14,
         "favorites": 17,
@@ -3846,11 +3848,263 @@
       "durationSeconds": 32135,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/0149d854dbd35d320de64150750b9d48f93717fd.jpg",
       "stats": {
-        "views": 642,
+        "views": 643,
         "likes": 47,
         "danmaku": 10,
         "favorites": 20,
         "coins": 16
+      }
+    },
+    "BV1SzUaz1EeE": {
+      "id": "BV1SzUaz1EeE",
+      "titleZh": "我用AI把我的速通做成了一个网站，又用AI做了这个视频",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": 60,
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6df0fa46a8223fc7ac69c2b7ae90274ffd53c32a.jpg",
+      "stats": {
+        "views": 122,
+        "likes": 18,
+        "danmaku": 0,
+        "favorites": 0,
+        "coins": 4
+      }
+    },
+    "BV1rgk1zHEBE": {
+      "id": "BV1rgk1zHEBE",
+      "titleZh": "随机种子51.749s填满物品栏，前中国纪录",
+      "publishedAt": "2026-12-03",
+      "durationSeconds": 131,
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b0d88342c9216f97484e50fab1f5da072f9bfe90.jpg",
+      "stats": {
+        "views": 1153,
+        "likes": 41,
+        "danmaku": 0,
+        "favorites": 4,
+        "coins": 2
+      }
+    },
+    "BV124YF68E9v": {
+      "id": "BV124YF68E9v",
+      "titleZh": "[持续更新/记录/下饭] 无攻略游玩大型CTM地图最终悖论 Final Paradox（含DLC）全流程记录",
+      "publishedAt": "2026-09-30",
+      "durationSeconds": 179603,
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/51b3c3071e919b1780d81bbb2b4a878912d7e2c9.jpg",
+      "stats": {
+        "views": 1180,
+        "likes": 23,
+        "danmaku": 0,
+        "favorites": 9,
+        "coins": 10
+      }
+    },
+    "BV14ue86EEfn": {
+      "id": "BV14ue86EEfn",
+      "titleZh": "BoardRaid PB 12:49",
+      "publishedAt": "2026-09-19",
+      "durationSeconds": 804,
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6c4a6e79bde5a67491f0e5b32b13797876a8922b.jpg",
+      "stats": {
+        "views": 236,
+        "likes": 17,
+        "danmaku": 0,
+        "favorites": 1,
+        "coins": 0
+      }
+    },
+    "BV1Mne46VEoD": {
+      "id": "BV1Mne46VEoD",
+      "titleZh": "26.3原版极限模式不重开首通 26:32",
+      "publishedAt": "2026-09-19",
+      "durationSeconds": 1885,
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/383b509df34e4187b393518b812f536631e6b279.jpg",
+      "stats": {
+        "views": 1164,
+        "likes": 36,
+        "danmaku": 0,
+        "favorites": 13,
+        "coins": 3
+      }
+    },
+    "BV1QMe16PEvD": {
+      "id": "BV1QMe16PEvD",
+      "titleZh": "BoardRaid试玩（1.16.1 bingo）",
+      "publishedAt": "2026-09-18",
+      "durationSeconds": 2148,
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/22f4822f10e8d67e61576daf84f2fd676e7a63fb.jpg",
+      "stats": {
+        "views": 748,
+        "likes": 21,
+        "danmaku": 1,
+        "favorites": 8,
+        "coins": 0
+      }
+    },
+    "BV1XweF66EEA": {
+      "id": "BV1XweF66EEA",
+      "titleZh": "26.3纯原版RSG 23:57 （交易8珍珠打小黑 单传sub17要塞）",
+      "publishedAt": "2026-09-16",
+      "durationSeconds": 2070,
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/885007615279444600d64546c27bb25259977441.jpg",
+      "stats": {
+        "views": 447,
+        "likes": 20,
+        "danmaku": 1,
+        "favorites": 5,
+        "coins": 6
+      }
+    },
+    "BV1SFut6JEzi": {
+      "id": "BV1SFut6JEzi",
+      "titleZh": "26.2全维度超平坦速通 首次尝试27:59",
+      "publishedAt": "2026-08-07",
+      "durationSeconds": 1980,
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9fd9b41754337862de47b4e535925ed274a919be.jpg",
+      "stats": {
+        "views": 434,
+        "likes": 21,
+        "danmaku": 1,
+        "favorites": 2,
+        "coins": 4
+      }
+    },
+    "BV1GLNm6KESB": {
+      "id": "BV1GLNm6KESB",
+      "titleZh": "4人blackout 16:07",
+      "publishedAt": "2026-07-13",
+      "durationSeconds": 1165,
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b70b87270db01ffe080c2e2b324ec17606484e1a.jpg",
+      "stats": {
+        "views": 380,
+        "likes": 21,
+        "danmaku": 0,
+        "favorites": 2,
+        "coins": 6
+      }
+    },
+    "BV1xyNH6nEhT": {
+      "id": "BV1xyNH6nEhT",
+      "titleZh": "4人blackout sub20",
+      "publishedAt": "2026-07-10",
+      "durationSeconds": 1308,
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6d6a619100899cfb7c18ccd57f1bc9c1fd572e0c.jpg",
+      "stats": {
+        "views": 534,
+        "likes": 22,
+        "danmaku": 1,
+        "favorites": 7,
+        "coins": 7
+      }
+    },
+    "BV19bjN61EsB": {
+      "id": "BV19bjN61EsB",
+      "titleZh": "【MCx音游】律动矿脉Rhythm Mining最难曲8333分",
+      "publishedAt": "2026-06-15",
+      "durationSeconds": 139,
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d56151ece50255d9e17edc69dca3f8661f1b4154.jpg",
+      "stats": {
+        "views": 3520,
+        "likes": 96,
+        "danmaku": 7,
+        "favorites": 20,
+        "coins": 14
+      }
+    },
+    "BV1W4Ej6eEHR": {
+      "id": "BV1W4Ej6eEHR",
+      "titleZh": "在draftout中获取1400分 上钻石",
+      "publishedAt": "2026-06-09",
+      "durationSeconds": 2109,
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4a39034f9b8707ab230ed5359d70ba15e919ec01.jpg",
+      "stats": {
+        "views": 454,
+        "likes": 34,
+        "danmaku": 4,
+        "favorites": 2,
+        "coins": 4
+      }
+    },
+    "BV14dVP6tEDF": {
+      "id": "BV14dVP6tEDF",
+      "titleZh": "在draftout中获取1300分 临时世界排名78",
+      "publishedAt": "2026-05-26",
+      "durationSeconds": 2427,
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/411b7748332ce8bb75a537a75be129891093e443.jpg",
+      "stats": {
+        "views": 386,
+        "likes": 17,
+        "danmaku": 0,
+        "favorites": 2,
+        "coins": 4
+      }
+    },
+    "BV1N4Go6NEHB": {
+      "id": "BV1N4Go6NEHB",
+      "titleZh": "在draftout中获取1200分",
+      "publishedAt": "2026-05-25",
+      "durationSeconds": 29,
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1795dc6d32221b620492cf3ee39d4d5169c273cd.jpg",
+      "stats": {
+        "views": 317,
+        "likes": 25,
+        "danmaku": 0,
+        "favorites": 1,
+        "coins": 2
+      }
+    },
+    "BV1TncCzQEZQ": {
+      "id": "BV1TncCzQEZQ",
+      "titleZh": "1.21.10 RSG 全部11种树苗 18m48s 首次完成",
+      "publishedAt": "2026-03-12",
+      "durationSeconds": 1277,
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b2dd493997803e859f9afcf63b8fa4a9220ec3c1.jpg",
+      "stats": {
+        "views": 341,
+        "likes": 18,
+        "danmaku": 0,
+        "favorites": 1,
+        "coins": 2
+      }
+    },
+    "BV1FNf5BpEhP": {
+      "id": "BV1FNf5BpEhP",
+      "titleZh": "1.21.10 RSG 全部4种沙子 首次完成 7m07s",
+      "publishedAt": "2026-02-20",
+      "durationSeconds": 719,
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/34ab3a54c9a5b7c3bedbac305bdd00dc8cd573d1.jpg",
+      "stats": {
+        "views": 417,
+        "likes": 13,
+        "danmaku": 0,
+        "favorites": 0,
+        "coins": 2
+      }
+    },
+    "BV1nEU1BmEjx": {
+      "id": "BV1nEU1BmEjx",
+      "titleZh": "1.16.1 Ranked 私房 第二次通关 22:04",
+      "publishedAt": "2025-11-24",
+      "durationSeconds": 1333,
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/82ec260dae8c0900ea53ea11d4c2120d2a167ecc.jpg",
+      "stats": {
+        "views": 346,
+        "likes": 2,
+        "danmaku": 1,
+        "favorites": 0,
+        "coins": 0
+      }
+    },
+    "BV1wSUuBDEzS": {
+      "id": "BV1wSUuBDEzS",
+      "titleZh": "1.16.1 Ranked 私房 首次通关 26:23",
+      "publishedAt": "2025-11-23",
+      "durationSeconds": 1591,
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/084702a27f7ed17d2fe4598b78394eac25418189.jpg",
+      "stats": {
+        "views": 364,
+        "likes": 7,
+        "danmaku": 3,
+        "favorites": 0,
+        "coins": 0
       }
     }
   }
