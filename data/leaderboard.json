@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T17:58:55.036Z",
+  "syncedAt": "2026-12-19T18:09:15.084Z",
   "sourceMode": "sheet",
   "runs": [
     {
@@ -289,12 +289,12 @@
       "published": true
     },
     {
-      "id": "combined-1.21.6-1.21.10-3",
+      "id": "community-1.21.6-1.21.10-e57ef17636",
       "segmentId": "1.21.6-1.21.10",
       "rulesetId": "1.21.6-1.21.10",
       "status": "yes",
       "reason": "",
-      "runner": "sissmlie",
+      "runner": "sissmile",
       "date": "2026-12-05",
       "timeMs": 23486000,
       "videoUrl": "",
@@ -623,19 +623,6 @@
       "date": "2026-12-01",
       "timeMs": 21825000,
       "videoUrl": "https://www.bilibili.com/video/BV1EW1izaEd9",
-      "proofUrl": "",
-      "published": true
-    },
-    {
-      "id": "community-26.2-26.3-098c8d6925",
-      "segmentId": "26.2-26.3",
-      "rulesetId": "26.2-26.3",
-      "status": "yes",
-      "reason": "",
-      "runner": "ttkuilei",
-      "date": "2026-10-27",
-      "timeMs": 27202000,
-      "videoUrl": "https://www.bilibili.com/video/BV1ddxV6aE6N",
       "proofUrl": "",
       "published": true
     },
@@ -1071,12 +1058,12 @@
       "published": true
     },
     {
-      "id": "combined-1.21.6-1.21.10-3",
+      "id": "community-1.21.6-1.21.10-e57ef17636",
       "segmentId": "1.21.6-1.21.10",
       "rulesetId": "1.21.6-1.21.10",
       "status": "yes",
       "reason": "",
-      "runner": "sissmlie",
+      "runner": "sissmile",
       "date": "2026-12-05",
       "timeMs": 23486000,
       "videoUrl": "",
