@@ -3,7 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { isDeepStrictEqual } from "node:util";
 import siteConfig from "../site.config.mjs";
-import { validDate } from "../src/lib/core.mjs";
+import { bestRunsPerRunner, validDate } from "../src/lib/core.mjs";
 import { parseTime } from "../src/lib/time.mjs";
 import { fetchVideoDetails } from "./adapters/bilibili.mjs";
 import { createSheetsClient, parseServiceAccount } from "./adapters/google-sheets.mjs";
@@ -170,8 +170,10 @@ async function run() {
   const pbs = buildPBs(sheet["PB"], segments);
   const oldVideos = await readJson("data/videos.json", { memberships: {}, stats: {} });
   const videos = await buildVideos(sheet, oldVideos, sheet["翻译"]);
-  const combinedRuns = buildLeaderboard(sheet["排行榜"], segments);
-  const leaderboard = { syncedAt: now, sourceMode: "sheet", runs: combinedRuns, verifiableRuns: combinedRuns.filter((run) => run.status !== "no") };
+  const allRuns = buildLeaderboard(sheet["排行榜"], segments);
+  const combinedRuns = bestRunsPerRunner(allRuns);
+  const verifiableRuns = bestRunsPerRunner(allRuns.filter((run) => run.status !== "no"));
+  const leaderboard = { syncedAt: now, sourceMode: "sheet", runs: combinedRuns, verifiableRuns };
   await Promise.all([
     writeJson("data/segments.json", segments),
     writeJson("data/collections.json", collections),

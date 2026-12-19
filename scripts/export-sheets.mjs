@@ -23,6 +23,13 @@ for (const video of allVideosData.videos || []) {
   knownVideoIds.add(video.id);
   videoRows.push(["", video.id, "", video.title?.zh || "", video.publishedAt || "", video.durationSeconds ?? "", hiddenVideoIds.has(video.id) ? "TRUE" : "FALSE"]);
 }
+const sheetLeaderboardRows = [];
+const seenLeaderboardIds = new Set();
+for (const run of [...(board.runs || []), ...(board.verifiableRuns || [])]) {
+  if (seenLeaderboardIds.has(run.id)) continue;
+  seenLeaderboardIds.add(run.id);
+  sheetLeaderboardRows.push(run);
+}
 const files = {
   "01-合集.csv": [
     ["id", "titleZh", "titleEn", "type", "sort", "expectedCount", "segmentId", "hidden"],
@@ -42,7 +49,7 @@ const files = {
   ],
   "05-排行榜.csv": [
     ["id", "segmentId", "rulesetId", "status", "reason", "runner", "date", "time", "videoUrl", "proofUrl", "published"],
-    ...board.runs.map((item) => [item.id, item.segmentId, item.rulesetId, item.status, item.reason || "", item.runner, item.date, formatTime(item.timeMs), item.videoUrl || "", item.proofUrl || "", item.published === false ? "FALSE" : "TRUE"])
+    ...sheetLeaderboardRows.map((item) => [item.id, item.segmentId, item.rulesetId, item.status, item.reason || "", item.runner, item.date, formatTime(item.timeMs), item.videoUrl || "", item.proofUrl || "", item.published === false ? "FALSE" : "TRUE"])
   ],
   "06-翻译.csv": [["type", "id", "locale", "title", "description"]]
 };

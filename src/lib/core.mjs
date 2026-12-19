@@ -91,6 +91,22 @@ export function rankLeaderboard(rows) {
   return ranked;
 }
 
+export function bestRunsPerRunner(rows) {
+  const statusOrder = { verified: 0, yes: 1, no: 2 };
+  const groups = new Map();
+  for (const row of rows.filter((item) => item.published !== false)) {
+    const runner = String(row.runner || "").trim().toLowerCase().replace(/_+$/, "");
+    const key = `${row.segmentId}\u0000${row.rulesetId}\u0000${runner}`;
+    const current = groups.get(key);
+    if (!current
+      || row.timeMs < current.timeMs
+      || (row.timeMs === current.timeMs && (statusOrder[row.status] ?? 9) < (statusOrder[current.status] ?? 9))) {
+      groups.set(key, row);
+    }
+  }
+  return [...groups.values()];
+}
+
 export function validDate(value) {
   if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
   const parsed = Date.parse(`${value}T00:00:00Z`);

@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { chooseLocalized, currentBest, isStale, pbSeries, rankLeaderboard, usedSegments, validDate, validatePB } from "../src/lib/core.mjs";
+import { bestRunsPerRunner, chooseLocalized, currentBest, isStale, pbSeries, rankLeaderboard, usedSegments, validDate, validatePB } from "../src/lib/core.mjs";
 
 const records = [
   { id: "1", category: "AA", segmentId: "old", completedOn: "2025-01-01", timeMs: 500, videoId: "BV1", published: true },
@@ -58,6 +58,19 @@ test("leaderboard ranks all Check states together within split and ruleset", () 
   ];
   const ranked = rankLeaderboard(rows);
   assert.deepEqual(ranked.map((row) => [row.id, row.rank]), [["d", 1], ["a", 2], ["b", 2], ["c", 4]]);
+});
+
+test("each leaderboard view keeps only the runner's fastest PB", () => {
+  const rows = [
+    { id: "tt-no", segmentId: "s", rulesetId: "s", status: "no", runner: "ttkuilei", timeMs: 21825000, published: true },
+    { id: "tt-compliant", segmentId: "s", rulesetId: "s", status: "yes", runner: "ttkuilei", timeMs: 27202000, published: true },
+    { id: "mcq", segmentId: "s", rulesetId: "s", status: "verified", runner: "MCQWQovo", timeMs: 21411000, published: true },
+    { id: "other", segmentId: "other", rulesetId: "other", status: "yes", runner: "ttkuilei", timeMs: 1000, published: true }
+  ];
+  assert.deepEqual(bestRunsPerRunner(rows).map((row) => row.id), ["tt-no", "mcq", "other"]);
+  assert.deepEqual(bestRunsPerRunner(rows.filter((row) => row.status !== "no")).map((row) => row.id), ["tt-compliant", "mcq", "other"]);
+  const combined = rankLeaderboard(bestRunsPerRunner(rows));
+  assert.deepEqual(combined.map((row) => [row.runner, row.timeMs, row.rank]), [["MCQWQovo", 21411000, 1], ["ttkuilei", 21825000, 2], ["ttkuilei", 1000, 1]]);
 });
 
 test("PB validation requires a real AA split but not an Any split", () => {

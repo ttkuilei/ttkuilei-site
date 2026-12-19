@@ -45,6 +45,8 @@
 
 同步任务每小时会先读取社区原榜的 `Verifiable` 和 `+Unverifiable` 两页并合并，再导入这张 `排行榜`：保留已匹配行的 `id`、`videoUrl`、`proofUrl` 和 `published`，新增行使用稳定的 `community-...` 编号；原榜中已删除的自动导入行会从统一表格移除，人工新增的非自动行保留。随后网站再从 `排行榜` 读取最新结果。
 
+生成网站数据时，每个分段、规则版本和选手在每个视图中只保留最快 PB：勾选包含不合规成绩时，从全部成绩中取最快 PB；取消勾选时，只从 `verified` 和 `yes` 成绩中取最快 PB，再重新计算名次。
+
 ## `翻译`
 
 `type,id,locale,title,description`
