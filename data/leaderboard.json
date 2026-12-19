@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T17:50:20.340Z",
+  "syncedAt": "2026-12-19T17:54:31.280Z",
   "sourceMode": "sheet",
   "runs": [
     {
@@ -21,7 +21,7 @@
       "rulesetId": "1.21-1.21.5",
       "status": "yes",
       "reason": "",
-      "runner": "WesternOrange",
+      "runner": "WesternOrange_",
       "date": "2026-12-06",
       "timeMs": 23901000,
       "videoUrl": "",
@@ -38,6 +38,19 @@
       "date": "2024-08-21",
       "timeMs": 24698000,
       "videoUrl": "https://www.speedrun.com/mc/runs/yvxq2q4z",
+      "proofUrl": "",
+      "published": true
+    },
+    {
+      "id": "community-1.21-1.21.5-bb03ebd796",
+      "segmentId": "1.21-1.21.5",
+      "rulesetId": "1.21-1.21.5",
+      "status": "yes",
+      "reason": "",
+      "runner": "sissmile",
+      "date": "2026-12-17",
+      "timeMs": 25803000,
+      "videoUrl": "https://www.bilibili.com/video/BV1QamZzpEZQ",
       "proofUrl": "",
       "published": true
     },
@@ -614,6 +627,19 @@
       "published": true
     },
     {
+      "id": "community-26.2-26.3-098c8d6925",
+      "segmentId": "26.2-26.3",
+      "rulesetId": "26.2-26.3",
+      "status": "yes",
+      "reason": "",
+      "runner": "ttkuilei",
+      "date": "2026-10-27",
+      "timeMs": 27202000,
+      "videoUrl": "https://www.bilibili.com/video/BV1ddxV6aE6N",
+      "proofUrl": "",
+      "published": true
+    },
+    {
       "id": "combined-26.2-26.3-5",
       "segmentId": "26.2-26.3",
       "rulesetId": "26.2-26.3",
@@ -777,7 +803,7 @@
       "rulesetId": "1.21-1.21.5",
       "status": "yes",
       "reason": "",
-      "runner": "WesternOrange",
+      "runner": "WesternOrange_",
       "date": "2026-12-06",
       "timeMs": 23901000,
       "videoUrl": "",
@@ -794,6 +820,19 @@
       "date": "2024-08-21",
       "timeMs": 24698000,
       "videoUrl": "https://www.speedrun.com/mc/runs/yvxq2q4z",
+      "proofUrl": "",
+      "published": true
+    },
+    {
+      "id": "community-1.21-1.21.5-bb03ebd796",
+      "segmentId": "1.21-1.21.5",
+      "rulesetId": "1.21-1.21.5",
+      "status": "yes",
+      "reason": "",
+      "runner": "sissmile",
+      "date": "2026-12-17",
+      "timeMs": 25803000,
+      "videoUrl": "https://www.bilibili.com/video/BV1QamZzpEZQ",
       "proofUrl": "",
       "published": true
     },
@@ -1340,6 +1379,19 @@
       "date": "2026-10-18",
       "timeMs": 21411000,
       "videoUrl": "https://www.speedrun.com/mc/runs/y84l7l5z",
+      "proofUrl": "",
+      "published": true
+    },
+    {
+      "id": "community-26.2-26.3-098c8d6925",
+      "segmentId": "26.2-26.3",
+      "rulesetId": "26.2-26.3",
+      "status": "yes",
+      "reason": "",
+      "runner": "ttkuilei",
+      "date": "2026-10-27",
+      "timeMs": 27202000,
+      "videoUrl": "https://www.bilibili.com/video/BV1ddxV6aE6N",
       "proofUrl": "",
       "published": true
     },
