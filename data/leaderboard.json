@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T17:38:55.999Z",
+  "syncedAt": "2026-12-19T17:50:20.340Z",
   "sourceMode": "sheet",
   "runs": [
     {
@@ -648,7 +648,7 @@
       "runner": "Feinberg",
       "date": "2026-12-06",
       "timeMs": 31274000,
-      "videoUrl": "",
+      "videoUrl": "https://www.youtube.com/watch?v=FPnDLcHnv6A",
       "proofUrl": "",
       "published": true
     },
@@ -1378,7 +1378,7 @@
       "runner": "Feinberg",
       "date": "2026-12-06",
       "timeMs": 31274000,
-      "videoUrl": "",
+      "videoUrl": "https://www.youtube.com/watch?v=FPnDLcHnv6A",
       "proofUrl": "",
       "published": true
     },
