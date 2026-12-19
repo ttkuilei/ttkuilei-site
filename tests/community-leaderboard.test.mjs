@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { mergeCommunityLeaderboard, parseCommunityDate, parseCommunityLeaderboard, parseCsv } from "../scripts/lib/community-leaderboard.mjs";
+import { combineCommunityLeaderboard, mergeCommunityLeaderboard, parseCommunityDate, parseCommunityLeaderboard, parseCsv, parseVerifiableLeaderboard } from "../scripts/lib/community-leaderboard.mjs";
 
 const csv = [
   '"26.4"',
@@ -42,4 +42,29 @@ test("merge preserves manual fields and stable managed IDs", () => {
 
 test("CSV parser handles quoted commas and escaped quotes", () => {
   assert.deepEqual(parseCsv('a,"b,c","d""e"\r\n1,2,3'), [["a", "b,c", 'd"e'], ["1", "2", "3"]]);
+});
+
+test("verifiable and +unverifiable boards merge without duplicating runs", () => {
+  const segments = [{ id: "1.21-1.21.5" }, { id: "26.4" }];
+  const verifiableCsv = [
+    '"26.4"',
+    '"","","Runner","","Link","","","Runner","","Link"',
+    '"1","21 Jan 2025","Feinberg","5:13:10","https://youtu.be/old","1","16 Dec 2026","ttkuilei","7:13:53","https://youtu.be/yt"',
+    '"2","17 Dec 2026","sissmile","7:10:03","https://www.bilibili.com/video/new"'
+  ].join("\n");
+  const fullCsv = [
+    '"26.4"',
+    '"","","Runner","","Verifiable?","Link","","","Runner","","Verifiable?","Link"',
+    '"1","21 Jan 2025","Feinberg","5:13:10","Verified","https://youtu.be/old","1","16 Dec 2026","ttkuilei","7:13:53","Yes","https://youtu.be/yt"',
+    '"2","6 Dec 2026","WesternOrange","6:38:21","Yes","","2","30 Nov 2026","CountlessEel36","11:18:14","No (Used SQ)",""'
+  ].join("\n");
+  const merged = combineCommunityLeaderboard(
+    parseVerifiableLeaderboard(verifiableCsv, segments),
+    parseCommunityLeaderboard(fullCsv, segments)
+  );
+  assert.equal(merged.length, 5);
+  assert.equal(merged.find((run) => run.runner === "Feinberg").status, "verified");
+  assert.equal(merged.find((run) => run.runner === "sissmile").status, "yes");
+  assert.equal(merged.find((run) => run.runner === "CountlessEel36").status, "no");
+  assert.equal(merged.find((run) => run.runner === "CountlessEel36").reason, "Used SQ");
 });

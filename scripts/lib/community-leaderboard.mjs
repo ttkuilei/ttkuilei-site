@@ -45,7 +45,8 @@ function parseCheck(value) {
 }
 
 function runKey(run) {
-  return `${run.segmentId}|${run.runner}|${run.date}|${run.timeMs}`;
+  const runner = String(run.runner || "").trim().toLowerCase().replace(/_+$/, "");
+  return `${run.segmentId}|${runner}|${run.date}|${run.timeMs}`;
 }
 
 function stableId(run) {
@@ -90,6 +91,66 @@ export function parseCommunityLeaderboard(csvText, segments) {
   });
   if (output.size === 0) throw new Error("社区原榜没有解析到有效成绩");
   return [...output.values()];
+}
+
+export function parseVerifiableLeaderboard(csvText, segments) {
+  const rows = parseCsv(csvText);
+  if (rows.length < 3) throw new Error("社区 Verifiable 榜没有可解析的数据");
+  const runnerColumns = (rows[1] || [])
+    .map((value, index) => String(value || "").trim().toLowerCase() === "runner" ? index : -1)
+    .filter((index) => index >= 0);
+  if (runnerColumns.length === 0) throw new Error("社区 Verifiable 榜表头中没有找到 Runner 列");
+  if (runnerColumns.length !== segments.length) {
+    throw new Error(`社区 Verifiable 榜有 ${runnerColumns.length} 个分段，统一表格有 ${segments.length} 个分段`);
+  }
+  const output = new Map();
+  segments.forEach((segment, groupIndex) => {
+    const start = runnerColumns[groupIndex] - 2;
+    if (start < 0) throw new Error(`社区 Verifiable 榜 ${segment.id} 分段列位置无效`);
+    for (let rowIndex = 2; rowIndex < rows.length; rowIndex += 1) {
+      const row = rows[rowIndex] || [];
+      const date = parseCommunityDate(row[start + 1]);
+      const runner = String(row[start + 2] || "").trim();
+      const timeMs = parseTime(String(row[start + 3] || "").trim());
+      if (!date || !runner || timeMs === null) continue;
+      const run = {
+        segmentId: segment.id,
+        rulesetId: segment.id,
+        status: "yes",
+        reason: "",
+        runner,
+        date,
+        timeMs,
+        videoUrl: String(row[start + 4] || "").trim()
+      };
+      const key = runKey(run);
+      if (!output.has(key)) output.set(key, run);
+    }
+  });
+  if (output.size === 0) throw new Error("社区 Verifiable 榜没有解析到有效成绩");
+  return [...output.values()];
+}
+
+export function combineCommunityLeaderboard(verifiableRuns, fullRuns) {
+  const fullByKey = new Map(fullRuns.map((run) => [runKey(run), run]));
+  const seen = new Set();
+  const output = [];
+  for (const run of verifiableRuns) {
+    const key = runKey(run);
+    const full = fullByKey.get(key);
+    if (full) seen.add(key);
+    output.push({
+      ...run,
+      status: full?.status === "verified" ? "verified" : "yes",
+      reason: "",
+      videoUrl: run.videoUrl || full?.videoUrl || ""
+    });
+  }
+  for (const run of fullRuns) {
+    const key = runKey(run);
+    if (!seen.has(key) && !output.some((item) => runKey(item) === key)) output.push(run);
+  }
+  return output;
 }
 
 export function mergeCommunityLeaderboard(existingRows, communityRuns) {

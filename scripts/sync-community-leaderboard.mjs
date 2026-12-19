@@ -2,13 +2,15 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createSheetsClient, parseServiceAccount } from "./adapters/google-sheets.mjs";
-import { mergeCommunityLeaderboard, parseCommunityLeaderboard } from "./lib/community-leaderboard.mjs";
+import { combineCommunityLeaderboard, mergeCommunityLeaderboard, parseCommunityLeaderboard, parseVerifiableLeaderboard } from "./lib/community-leaderboard.mjs";
 import { rowsToObjects } from "./lib/table.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const env = process.env;
 const dryRun = process.argv.includes("--dry-run");
-const COMMUNITY_URL = "https://docs.google.com/spreadsheets/d/1v7tpe9jJp1cENpwtwJp4Hrn6c1RVniQI4vyyllQwU-A/gviz/tq?tqx=out:csv&gid=1078851065";
+const COMMUNITY_BASE = "https://docs.google.com/spreadsheets/d/1v7tpe9jJp1cENpwtwJp4Hrn6c1RVniQI4vyyllQwU-A/gviz/tq?tqx=out:csv&gid=";
+const VERIFIABLE_URL = `${COMMUNITY_BASE}1283472797`;
+const UNVERIFIABLE_URL = `${COMMUNITY_BASE}1078851065`;
 const HEADERS = ["id", "segmentId", "rulesetId", "status", "reason", "runner", "date", "time", "videoUrl", "proofUrl", "published"];
 
 function columnLetter(count) {
@@ -23,16 +25,24 @@ async function run() {
     console.log("Site data sheet is not configured; skipped syncing community leaderboard.");
     return;
   }
-  const response = await fetch(COMMUNITY_URL, { signal: AbortSignal.timeout(30_000) });
-  if (!response.ok) throw new Error(`社区原榜请求失败（${response.status}）`);
-  const csv = await response.text();
+  const [verifiableResponse, fullResponse] = await Promise.all([
+    fetch(VERIFIABLE_URL, { signal: AbortSignal.timeout(30_000) }),
+    fetch(UNVERIFIABLE_URL, { signal: AbortSignal.timeout(30_000) })
+  ]);
+  if (!verifiableResponse.ok) throw new Error(`社区 Verifiable 榜请求失败（${verifiableResponse.status}）`);
+  if (!fullResponse.ok) throw new Error(`社区 +Unverifiable 榜请求失败（${fullResponse.status}）`);
+  const [verifiableCsv, fullCsv] = await Promise.all([verifiableResponse.text(), fullResponse.text()]);
   const client = createSheetsClient(parseServiceAccount(env.GOOGLE_SERVICE_ACCOUNT_JSON));
   const segmentRows = rowsToObjects(await client.values(spreadsheetId, "'分段'!A:D"));
   const segments = segmentRows
     .filter((row) => row.id && row.label)
     .map((row, index) => ({ id: row.id, order: Number(row.order) || index + 1 }))
     .sort((left, right) => left.order - right.order);
-  const communityRuns = parseCommunityLeaderboard(csv, segments);
+  const verifiableRuns = parseVerifiableLeaderboard(verifiableCsv, segments);
+  const fullRuns = parseCommunityLeaderboard(fullCsv, segments);
+  const segmentOrder = new Map(segments.map((segment, index) => [segment.id, index]));
+  const communityRuns = combineCommunityLeaderboard(verifiableRuns, fullRuns)
+    .sort((left, right) => (segmentOrder.get(left.segmentId) - segmentOrder.get(right.segmentId)) || (left.timeMs - right.timeMs));
   const values = await client.values(spreadsheetId, "'排行榜'!A:K");
   const headers = (values[0] || []).map((value) => String(value || "").trim());
   if (HEADERS.some((header) => !headers.includes(header))) {
