@@ -43,6 +43,8 @@
 
 `status` 对应原榜 Check：`verified` 为已过审，`yes` 为符合 SRC 规则但尚未过审，`no` 为不合规；`reason` 在 `no` 时保存不过审原因，例如 `Used SQ`。网站按“分段 + 规则版本”统一排名，状态不拆开名次。`videoUrl` 和 `proofUrl` 可留空；空值不显示链接。原社区表格继续保留为公开来源。
 
+同步任务每小时会先读取社区原榜的“全部成绩”，把它导入这张 `排行榜`：保留已匹配行的 `id`、`videoUrl`、`proofUrl` 和 `published`，新增行使用稳定的 `community-...` 编号；原榜中已删除的自动导入行会从统一表格移除，人工新增的非自动行保留。随后网站再从 `排行榜` 读取最新结果。
+
 ## `翻译`
 
 `type,id,locale,title,description`

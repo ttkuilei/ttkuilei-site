@@ -28,6 +28,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Sync community leaderboard to Google Sheet
+        continue-on-error: true
+        run: node scripts/sync-community-leaderboard.mjs
       - name: Sync public content
         run: node scripts/sync.mjs
       - name: Sync Bilibili collection additions

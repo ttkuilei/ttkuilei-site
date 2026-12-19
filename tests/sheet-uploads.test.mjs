@@ -34,6 +34,6 @@ test("Sheets client requests write scope and appends rows to the existing sheet"
   const result = await client.append("sheet-id", "'视频'!A:G", [["", "BVnew", "", "新投稿", "2026-12-18", 95, "FALSE"]]);
   assert.equal(result.updatedRows, 1);
   assert.equal(calls.length, 2);
-  assert.match(calls[1].url, /values\/.*A%3AG:append\?valueInputOption=USER_ENTERED&insertDataOption=INSERT_ROWS$/);
+  assert.match(calls[1].url, /values\/.*A%3AG:append\?valueInputOption=RAW&insertDataOption=INSERT_ROWS$/);
   assert.equal(calls[1].options.method, "POST");
 });

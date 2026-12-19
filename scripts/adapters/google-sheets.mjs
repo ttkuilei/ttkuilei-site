@@ -70,7 +70,7 @@ export function createSheetsClient(credentials, fetchImpl = fetch) {
     async append(spreadsheetId, range, rows) {
       if (!Array.isArray(rows) || rows.length === 0) return { updatedRows: 0 };
       const token = await getToken();
-      const endpoint = `https://sheets.googleapis.com/v4/spreadsheets/${encodeURIComponent(spreadsheetId)}/values/${encodeURIComponent(range)}:append?valueInputOption=USER_ENTERED&insertDataOption=INSERT_ROWS`;
+      const endpoint = `https://sheets.googleapis.com/v4/spreadsheets/${encodeURIComponent(spreadsheetId)}/values/${encodeURIComponent(range)}:append?valueInputOption=RAW&insertDataOption=INSERT_ROWS`;
       const response = await fetchImpl(endpoint, {
         method: "POST",
         headers: { authorization: `Bearer ${token}`, accept: "application/json", "content-type": "application/json" },
@@ -82,6 +82,34 @@ export function createSheetsClient(credentials, fetchImpl = fetch) {
       }
       const data = await response.json();
       return data.updates || { updatedRows: rows.length };
+    },
+    async update(spreadsheetId, range, rows) {
+      const token = await getToken();
+      const endpoint = `https://sheets.googleapis.com/v4/spreadsheets/${encodeURIComponent(spreadsheetId)}/values/${encodeURIComponent(range)}?valueInputOption=RAW`;
+      const response = await fetchImpl(endpoint, {
+        method: "PUT",
+        headers: { authorization: `Bearer ${token}`, accept: "application/json", "content-type": "application/json" },
+        body: JSON.stringify({ majorDimension: "ROWS", values: rows })
+      });
+      if (!response.ok) {
+        const detail = await response.text().catch(() => "");
+        throw new Error(`更新 Google 表格 ${range} 失败（${response.status}）${detail ? `: ${detail.slice(0, 160)}` : ""}`);
+      }
+      const data = await response.json();
+      return data.updatedCells ?? 0;
+    },
+    async clear(spreadsheetId, range) {
+      const token = await getToken();
+      const endpoint = `https://sheets.googleapis.com/v4/spreadsheets/${encodeURIComponent(spreadsheetId)}/values/${encodeURIComponent(range)}:clear`;
+      const response = await fetchImpl(endpoint, {
+        method: "POST",
+        headers: { authorization: `Bearer ${token}`, accept: "application/json", "content-type": "application/json" },
+        body: "{}"
+      });
+      if (!response.ok) {
+        const detail = await response.text().catch(() => "");
+        throw new Error(`清空 Google 表格 ${range} 失败（${response.status}）${detail ? `: ${detail.slice(0, 160)}` : ""}`);
+      }
     }
   };
 }
