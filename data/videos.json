@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-20T04:48:13.860Z",
+  "syncedAt": "2026-12-20T05:48:24.464Z",
   "sourceMode": "bilibili-hydrated",
   "memberships": {
     "clips-mystery": [
@@ -1272,7 +1272,7 @@
       "durationSeconds": 44,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/3d6482e9bfeb518685e5dc0eb3511369caa42224.jpg",
       "stats": {
-        "views": 444,
+        "views": 445,
         "likes": 55,
         "danmaku": 1,
         "favorites": 3,
@@ -1342,8 +1342,8 @@
       "durationSeconds": 215,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/940f12f9a1bb5ab40da52a4f30551ee726cf1848.jpg",
       "stats": {
-        "views": 3357,
-        "likes": 132,
+        "views": 3367,
+        "likes": 133,
         "danmaku": 0,
         "favorites": 10,
         "coins": 8
@@ -1370,7 +1370,7 @@
       "durationSeconds": 223,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e58e15e6a35f34dbf125162a4bca83fbbca70bc.jpg",
       "stats": {
-        "views": 1465,
+        "views": 1468,
         "likes": 56,
         "danmaku": 3,
         "favorites": 4,
@@ -1398,8 +1398,8 @@
       "durationSeconds": 279,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9202c4e3a7404068a5f74589a7287b3bb6b6c346.jpg",
       "stats": {
-        "views": 3315,
-        "likes": 128,
+        "views": 3331,
+        "likes": 129,
         "danmaku": 7,
         "favorites": 10,
         "coins": 4
@@ -2434,7 +2434,7 @@
       "durationSeconds": 147,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/7b3e89cbedf75b14839323285ef5c1b80b24b985.jpg",
       "stats": {
-        "views": 718,
+        "views": 719,
         "likes": 27,
         "danmaku": 1,
         "favorites": 1,
@@ -2700,8 +2700,8 @@
       "durationSeconds": 271,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e96fa28a6e429ab0ecd4e3c5bcc98ce62ae7e30.jpg",
       "stats": {
-        "views": 66026,
-        "likes": 2109,
+        "views": 66029,
+        "likes": 2110,
         "danmaku": 206,
         "favorites": 704,
         "coins": 70
@@ -3848,7 +3848,7 @@
       "durationSeconds": 32135,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/0149d854dbd35d320de64150750b9d48f93717fd.jpg",
       "stats": {
-        "views": 824,
+        "views": 828,
         "likes": 54,
         "danmaku": 10,
         "favorites": 24,
@@ -3876,7 +3876,7 @@
       "durationSeconds": 131,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/b0d88342c9216f97484e50fab1f5da072f9bfe90.jpg",
       "stats": {
-        "views": 1184,
+        "views": 1186,
         "likes": 42,
         "danmaku": 0,
         "favorites": 5,
