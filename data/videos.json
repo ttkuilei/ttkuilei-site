@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-21T13:48:19.150Z",
+  "syncedAt": "2026-12-21T14:48:26.305Z",
   "sourceMode": "bilibili-hydrated",
   "memberships": {
     "clips-mystery": [
@@ -1272,7 +1272,7 @@
       "durationSeconds": 44,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/3d6482e9bfeb518685e5dc0eb3511369caa42224.jpg",
       "stats": {
-        "views": 453,
+        "views": 454,
         "likes": 55,
         "danmaku": 1,
         "favorites": 3,
@@ -1342,7 +1342,7 @@
       "durationSeconds": 215,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/940f12f9a1bb5ab40da52a4f30551ee726cf1848.jpg",
       "stats": {
-        "views": 3550,
+        "views": 3555,
         "likes": 135,
         "danmaku": 0,
         "favorites": 10,
@@ -1356,7 +1356,7 @@
       "durationSeconds": 106,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/03b67e6e84eccc228b40e653b4665ad9a224e783.jpg",
       "stats": {
-        "views": 468,
+        "views": 470,
         "likes": 25,
         "danmaku": 0,
         "favorites": 3,
@@ -1370,8 +1370,8 @@
       "durationSeconds": 223,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e58e15e6a35f34dbf125162a4bca83fbbca70bc.jpg",
       "stats": {
-        "views": 1555,
-        "likes": 57,
+        "views": 1559,
+        "likes": 58,
         "danmaku": 3,
         "favorites": 4,
         "coins": 0
@@ -1384,7 +1384,7 @@
       "durationSeconds": 808,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/365086f7ad89578b26aebc98ff44918d3cd2a822.jpg",
       "stats": {
-        "views": 292,
+        "views": 293,
         "likes": 19,
         "danmaku": 1,
         "favorites": 1,
@@ -1398,7 +1398,7 @@
       "durationSeconds": 279,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9202c4e3a7404068a5f74589a7287b3bb6b6c346.jpg",
       "stats": {
-        "views": 3502,
+        "views": 3503,
         "likes": 132,
         "danmaku": 7,
         "favorites": 12,
@@ -2616,7 +2616,7 @@
       "durationSeconds": 5212,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/755bc2676cdfc2aaab063b160199c336278fa582.jpg",
       "stats": {
-        "views": 357,
+        "views": 358,
         "likes": 16,
         "danmaku": 0,
         "favorites": 0,
@@ -2700,7 +2700,7 @@
       "durationSeconds": 271,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e96fa28a6e429ab0ecd4e3c5bcc98ce62ae7e30.jpg",
       "stats": {
-        "views": 66133,
+        "views": 66136,
         "likes": 2110,
         "danmaku": 206,
         "favorites": 704,
@@ -2714,7 +2714,7 @@
       "durationSeconds": 281,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9bdb2144e012ebbbe85b2b52b2d9f36523ef3475.jpg",
       "stats": {
-        "views": 7128,
+        "views": 7129,
         "likes": 272,
         "danmaku": 68,
         "favorites": 60,
@@ -3848,7 +3848,7 @@
       "durationSeconds": 32135,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/0149d854dbd35d320de64150750b9d48f93717fd.jpg",
       "stats": {
-        "views": 903,
+        "views": 904,
         "likes": 57,
         "danmaku": 11,
         "favorites": 25,
@@ -3862,7 +3862,7 @@
       "durationSeconds": 60,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/6df0fa46a8223fc7ac69c2b7ae90274ffd53c32a.jpg",
       "stats": {
-        "views": 271,
+        "views": 272,
         "likes": 28,
         "danmaku": 0,
         "favorites": 1,
@@ -3876,7 +3876,7 @@
       "durationSeconds": 131,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/b0d88342c9216f97484e50fab1f5da072f9bfe90.jpg",
       "stats": {
-        "views": 1220,
+        "views": 1221,
         "likes": 42,
         "danmaku": 0,
         "favorites": 5,
@@ -3890,7 +3890,7 @@
       "durationSeconds": 179603,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/51b3c3071e919b1780d81bbb2b4a878912d7e2c9.jpg",
       "stats": {
-        "views": 1196,
+        "views": 1198,
         "likes": 23,
         "danmaku": 0,
         "favorites": 10,
