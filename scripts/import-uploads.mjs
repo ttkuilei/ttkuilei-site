@@ -3,6 +3,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fetchVideoDetails } from "./adapters/bilibili.mjs";
+import { parseDurationSeconds } from "./lib/duration.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const uid = "3546652853930972";
@@ -53,7 +54,7 @@ for (let page = 1; page <= 100; page += 1) {
   const data = await get(`https://api.bilibili.com/x/space/wbi/arc/search?${query}`);
   const rows = data.list?.vlist || [];
   if (!rows.length) break;
-  videos.push(...rows.map((video) => ({ id: video.bvid, titleZh: video.title, publishedAt: new Date(video.created * 1000).toISOString().slice(0, 10), durationSeconds: Number(video.length) || 0, coverUrl: video.pic ? `https:${video.pic.replace(/^https?:/, "")}` : null })));
+  videos.push(...rows.map((video) => ({ id: video.bvid, titleZh: video.title, publishedAt: new Date(video.created * 1000).toISOString().slice(0, 10), durationSeconds: parseDurationSeconds(video.length), coverUrl: video.pic ? `https:${video.pic.replace(/^https?:/, "")}` : null })));
   if (videos.length >= Number(data.page?.count || videos.length)) break;
   await new Promise((resolve) => setTimeout(resolve, 180));
 }

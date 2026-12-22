@@ -1,12 +1,31 @@
 {
-  "syncedAt": "2026-12-19T11:48:58.274Z",
+  "syncedAt": "2026-12-22T16:03:24.173Z",
   "sourceMode": "bilibili-public",
   "videos": [
+    {
+      "id": "BV1uHUyz2E2j",
+      "titleZh": "[26.3AA] 一天遇到两个被切的末地船",
+      "publishedAt": "2026-12-22",
+      "durationSeconds": 47,
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/73efb73cf385db18c8f007e5d6403ac22f457bc9.jpg",
+      "provider": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1uHUyz2E2j",
+      "title": {
+        "zh": "[26.3AA] 一天遇到两个被切的末地船"
+      },
+      "stats": {
+        "views": 24,
+        "likes": 7,
+        "danmaku": 0,
+        "favorites": 1,
+        "coins": 1
+      }
+    },
     {
       "id": "BV1SzUaz1EeE",
       "titleZh": "我用AI把我的速通做成了一个网站，又用AI做了这个视频",
       "publishedAt": "2026-12-18",
-      "durationSeconds": 0,
+      "durationSeconds": 60,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/6df0fa46a8223fc7ac69c2b7ae90274ffd53c32a.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1SzUaz1EeE",
@@ -14,18 +33,18 @@
         "zh": "我用AI把我的速通做成了一个网站，又用AI做了这个视频"
       },
       "stats": {
-        "views": 249,
-        "likes": 25,
+        "views": 275,
+        "likes": 28,
         "danmaku": 0,
-        "favorites": 0,
-        "coins": 4
+        "favorites": 1,
+        "coins": 6
       }
     },
     {
       "id": "BV1wFmSzVEA6",
       "titleZh": "[WR]26.4全进度速通首通7:13:53（纯原版无mod）",
       "publishedAt": "2026-12-16",
-      "durationSeconds": 0,
+      "durationSeconds": 32135,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/0149d854dbd35d320de64150750b9d48f93717fd.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1wFmSzVEA6",
@@ -33,10 +52,10 @@
         "zh": "[WR]26.4全进度速通首通7:13:53（纯原版无mod）"
       },
       "stats": {
-        "views": 775,
-        "likes": 51,
-        "danmaku": 10,
-        "favorites": 24,
+        "views": 932,
+        "likes": 57,
+        "danmaku": 11,
+        "favorites": 26,
         "coins": 16
       }
     },
@@ -44,7 +63,7 @@
       "id": "BV1dKCaz6E7V",
       "titleZh": "[26.3AA] 一个沙漠神殿4个附魔金",
       "publishedAt": "2026-12-08",
-      "durationSeconds": 0,
+      "durationSeconds": 44,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/3d6482e9bfeb518685e5dc0eb3511369caa42224.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1dKCaz6E7V",
@@ -52,8 +71,8 @@
         "zh": "[26.3AA] 一个沙漠神殿4个附魔金"
       },
       "stats": {
-        "views": 438,
-        "likes": 54,
+        "views": 463,
+        "likes": 55,
         "danmaku": 1,
         "favorites": 3,
         "coins": 3
@@ -63,7 +82,7 @@
       "id": "BV1HvCFzhECV",
       "titleZh": "随机种子12s繁殖出棕色熊猫",
       "publishedAt": "2026-12-08",
-      "durationSeconds": 0,
+      "durationSeconds": 106,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/03b67e6e84eccc228b40e653b4665ad9a224e783.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1HvCFzhECV",
@@ -71,8 +90,8 @@
         "zh": "随机种子12s繁殖出棕色熊猫"
       },
       "stats": {
-        "views": 457,
-        "likes": 25,
+        "views": 482,
+        "likes": 26,
         "danmaku": 0,
         "favorites": 3,
         "coins": 3
@@ -82,7 +101,7 @@
       "id": "BV17yCFzsEHQ",
       "titleZh": "随机种子43.899s填满物品栏，中国第一世界第三",
       "publishedAt": "2026-12-08",
-      "durationSeconds": 0,
+      "durationSeconds": 215,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/940f12f9a1bb5ab40da52a4f30551ee726cf1848.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV17yCFzsEHQ",
@@ -90,18 +109,18 @@
         "zh": "随机种子43.899s填满物品栏，中国第一世界第三"
       },
       "stats": {
-        "views": 3273,
-        "likes": 131,
+        "views": 3703,
+        "likes": 138,
         "danmaku": 0,
-        "favorites": 9,
-        "coins": 6
+        "favorites": 10,
+        "coins": 8
       }
     },
     {
       "id": "BV16zCFzZEGd",
       "titleZh": "随机种子1m24s驯服最稀有的条纹狼",
       "publishedAt": "2026-12-08",
-      "durationSeconds": 0,
+      "durationSeconds": 223,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e58e15e6a35f34dbf125162a4bca83fbbca70bc.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV16zCFzZEGd",
@@ -109,10 +128,10 @@
         "zh": "随机种子1m24s驯服最稀有的条纹狼"
       },
       "stats": {
-        "views": 1415,
-        "likes": 52,
+        "views": 1635,
+        "likes": 59,
         "danmaku": 3,
-        "favorites": 3,
+        "favorites": 5,
         "coins": 0
       }
     },
@@ -120,7 +139,7 @@
       "id": "BV1bvkezvEAt",
       "titleZh": "这些我的世界速通切片能让你不再坠机",
       "publishedAt": "2026-12-05",
-      "durationSeconds": 0,
+      "durationSeconds": 269,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/87b864d66994676693fb66be5770c6582d4af81d.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1bvkezvEAt",
@@ -128,8 +147,8 @@
         "zh": "这些我的世界速通切片能让你不再坠机"
       },
       "stats": {
-        "views": 1176,
-        "likes": 90,
+        "views": 1237,
+        "likes": 96,
         "danmaku": 14,
         "favorites": 18,
         "coins": 15
@@ -139,7 +158,7 @@
       "id": "BV1qbkbzNEXW",
       "titleZh": "随机种子2m22s获得最新进度“坏了”",
       "publishedAt": "2026-12-04",
-      "durationSeconds": 0,
+      "durationSeconds": 279,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9202c4e3a7404068a5f74589a7287b3bb6b6c346.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1qbkbzNEXW",
@@ -147,10 +166,10 @@
         "zh": "随机种子2m22s获得最新进度“坏了”"
       },
       "stats": {
-        "views": 3247,
-        "likes": 125,
+        "views": 3555,
+        "likes": 134,
         "danmaku": 7,
-        "favorites": 10,
+        "favorites": 12,
         "coins": 4
       }
     },
@@ -158,7 +177,7 @@
       "id": "BV1rgk1zHEBE",
       "titleZh": "随机种子51.749s填满物品栏，前中国纪录",
       "publishedAt": "2026-12-03",
-      "durationSeconds": 0,
+      "durationSeconds": 131,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/b0d88342c9216f97484e50fab1f5da072f9bfe90.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1rgk1zHEBE",
@@ -166,8 +185,8 @@
         "zh": "随机种子51.749s填满物品栏，前中国纪录"
       },
       "stats": {
-        "views": 1174,
-        "likes": 42,
+        "views": 1232,
+        "likes": 43,
         "danmaku": 0,
         "favorites": 5,
         "coins": 2
@@ -177,7 +196,7 @@
       "id": "BV1EW1izaEd9",
       "titleZh": "[PB]26.3全进度速通6:03:45（无青蛙5:54丢sub6，使用seedqueue不过审）",
       "publishedAt": "2026-12-01",
-      "durationSeconds": 0,
+      "durationSeconds": 29017,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/c9d63c8cb3a28954ade9339cc895326fe9d6e973.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1EW1izaEd9",
@@ -185,8 +204,8 @@
         "zh": "[PB]26.3全进度速通6:03:45（无青蛙5:54丢sub6，使用seedqueue不过审）"
       },
       "stats": {
-        "views": 438,
-        "likes": 31,
+        "views": 445,
+        "likes": 32,
         "danmaku": 0,
         "favorites": 0,
         "coins": 5
@@ -196,7 +215,7 @@
       "id": "BV1C714zyEFZ",
       "titleZh": "[\"AA\"] 我的世界26.3随机种子50.2s获得全部3种苹果",
       "publishedAt": "2026-11-27",
-      "durationSeconds": 0,
+      "durationSeconds": 147,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/7b3e89cbedf75b14839323285ef5c1b80b24b985.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1C714zyEFZ",
@@ -204,8 +223,8 @@
         "zh": "[\"AA\"] 我的世界26.3随机种子50.2s获得全部3种苹果"
       },
       "stats": {
-        "views": 706,
-        "likes": 27,
+        "views": 743,
+        "likes": 28,
         "danmaku": 1,
         "favorites": 1,
         "coins": 4
@@ -215,7 +234,7 @@
       "id": "BV1wByQz5EhA",
       "titleZh": "[PB]26.3 RSG Any% 20:28.061 蛐蛐顶部+底部交易凑10黑单传 测蛐蛐",
       "publishedAt": "2026-11-23",
-      "durationSeconds": 0,
+      "durationSeconds": 1650,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/7b07e77f5e95b8dc99adff43dcc808835a95cf34.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1wByQz5EhA",
@@ -223,7 +242,7 @@
         "zh": "[PB]26.3 RSG Any% 20:28.061 蛐蛐顶部+底部交易凑10黑单传 测蛐蛐"
       },
       "stats": {
-        "views": 371,
+        "views": 375,
         "likes": 27,
         "danmaku": 0,
         "favorites": 4,
@@ -234,7 +253,7 @@
       "id": "BV1wd4q6yEuc",
       "titleZh": "我的世界26.3随机种子14.9s获得0耐久三叉戟",
       "publishedAt": "2026-11-06",
-      "durationSeconds": 0,
+      "durationSeconds": 27,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/d4ca05d13183ab504b3e95496b8763d23a289fef.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1wd4q6yEuc",
@@ -242,7 +261,7 @@
         "zh": "我的世界26.3随机种子14.9s获得0耐久三叉戟"
       },
       "stats": {
-        "views": 661,
+        "views": 669,
         "likes": 33,
         "danmaku": 0,
         "favorites": 4,
@@ -253,7 +272,7 @@
       "id": "BV1Wxxt6JExu",
       "titleZh": "速通的时候刷到这个种子这辈子直了",
       "publishedAt": "2026-11-01",
-      "durationSeconds": 0,
+      "durationSeconds": 201,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/6ab5e763253ceae8aa0180616dabb4583dbb0dfb.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1Wxxt6JExu",
@@ -261,7 +280,7 @@
         "zh": "速通的时候刷到这个种子这辈子直了"
       },
       "stats": {
-        "views": 4083,
+        "views": 4087,
         "likes": 218,
         "danmaku": 10,
         "favorites": 55,
@@ -272,7 +291,7 @@
       "id": "BV1EDxi6NEUq",
       "titleZh": "这些我的世界切片看了不烧心",
       "publishedAt": "2026-10-30",
-      "durationSeconds": 0,
+      "durationSeconds": 278,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/0b6eb65416833954d854a59b2dff3c5e71c311ed.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1EDxi6NEUq",
@@ -280,8 +299,8 @@
         "zh": "这些我的世界切片看了不烧心"
       },
       "stats": {
-        "views": 8304,
-        "likes": 434,
+        "views": 8388,
+        "likes": 438,
         "danmaku": 52,
         "favorites": 116,
         "coins": 39
@@ -291,7 +310,7 @@
       "id": "BV1T7n661EDj",
       "titleZh": "我的世界26.3随机种子6.7s获得钻石，2m44s音乐之声",
       "publishedAt": "2026-10-21",
-      "durationSeconds": 0,
+      "durationSeconds": 342,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/d08800f4ffbd0451072d6ab451a6713f04798f8f.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1T7n661EDj",
@@ -299,7 +318,7 @@
         "zh": "我的世界26.3随机种子6.7s获得钻石，2m44s音乐之声"
       },
       "stats": {
-        "views": 767,
+        "views": 774,
         "likes": 25,
         "danmaku": 0,
         "favorites": 2,
@@ -310,7 +329,7 @@
       "id": "BV124YF68E9v",
       "titleZh": "[持续更新/记录/下饭] 无攻略游玩大型CTM地图最终悖论 Final Paradox（含DLC）全流程记录",
       "publishedAt": "2026-09-30",
-      "durationSeconds": 0,
+      "durationSeconds": 179603,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/51b3c3071e919b1780d81bbb2b4a878912d7e2c9.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV124YF68E9v",
@@ -318,7 +337,7 @@
         "zh": "[持续更新/记录/下饭] 无攻略游玩大型CTM地图最终悖论 Final Paradox（含DLC）全流程记录"
       },
       "stats": {
-        "views": 1187,
+        "views": 1209,
         "likes": 23,
         "danmaku": 0,
         "favorites": 10,
@@ -329,7 +348,7 @@
       "id": "BV1CBhd6kETC",
       "titleZh": "[自存]26.3 hcnr无计算器传进4环要塞",
       "publishedAt": "2026-09-26",
-      "durationSeconds": 0,
+      "durationSeconds": 148,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/f54788c703f330ec4760da582c6c47e45cbc0dcc.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1CBhd6kETC",
@@ -337,7 +356,7 @@
         "zh": "[自存]26.3 hcnr无计算器传进4环要塞"
       },
       "stats": {
-        "views": 380,
+        "views": 383,
         "likes": 15,
         "danmaku": 0,
         "favorites": 1,
@@ -348,7 +367,7 @@
       "id": "BV14ue86EEfn",
       "titleZh": "BoardRaid PB 12:49",
       "publishedAt": "2026-09-19",
-      "durationSeconds": 0,
+      "durationSeconds": 804,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/6c4a6e79bde5a67491f0e5b32b13797876a8922b.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV14ue86EEfn",
@@ -367,7 +386,7 @@
       "id": "BV1Mne46VEoD",
       "titleZh": "26.3原版极限模式不重开首通 26:32",
       "publishedAt": "2026-09-19",
-      "durationSeconds": 0,
+      "durationSeconds": 1885,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/383b509df34e4187b393518b812f536631e6b279.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1Mne46VEoD",
@@ -375,7 +394,7 @@
         "zh": "26.3原版极限模式不重开首通 26:32"
       },
       "stats": {
-        "views": 1164,
+        "views": 1167,
         "likes": 36,
         "danmaku": 0,
         "favorites": 13,
@@ -386,7 +405,7 @@
       "id": "BV1R4eU6mEAZ",
       "titleZh": "高版本改编桥右好塔soog路线演示（含细节说明）",
       "publishedAt": "2026-09-18",
-      "durationSeconds": 0,
+      "durationSeconds": 268,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/96651066dd04be3a4d305fa84b14dee584f8aa9b.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1R4eU6mEAZ",
@@ -394,7 +413,7 @@
         "zh": "高版本改编桥右好塔soog路线演示（含细节说明）"
       },
       "stats": {
-        "views": 727,
+        "views": 730,
         "likes": 28,
         "danmaku": 0,
         "favorites": 20,
@@ -405,7 +424,7 @@
       "id": "BV1QMe16PEvD",
       "titleZh": "BoardRaid试玩（1.16.1 bingo）",
       "publishedAt": "2026-09-18",
-      "durationSeconds": 0,
+      "durationSeconds": 2148,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/22f4822f10e8d67e61576daf84f2fd676e7a63fb.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1QMe16PEvD",
@@ -413,7 +432,7 @@
         "zh": "BoardRaid试玩（1.16.1 bingo）"
       },
       "stats": {
-        "views": 748,
+        "views": 749,
         "likes": 21,
         "danmaku": 1,
         "favorites": 8,
@@ -424,7 +443,7 @@
       "id": "BV1YfeM6eEFC",
       "titleZh": "26.3随机种子 全部12种原木 32m54s",
       "publishedAt": "2026-09-17",
-      "durationSeconds": 0,
+      "durationSeconds": 3245,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/faef3911827f5c916f9a579a84e1cb64044e5142.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1YfeM6eEFC",
@@ -432,7 +451,7 @@
         "zh": "26.3随机种子 全部12种原木 32m54s"
       },
       "stats": {
-        "views": 417,
+        "views": 418,
         "likes": 14,
         "danmaku": 0,
         "favorites": 4,
@@ -443,7 +462,7 @@
       "id": "BV1XweF66EEA",
       "titleZh": "26.3纯原版RSG 23:57 （交易8珍珠打小黑 单传sub17要塞）",
       "publishedAt": "2026-09-16",
-      "durationSeconds": 0,
+      "durationSeconds": 2070,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/885007615279444600d64546c27bb25259977441.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1XweF66EEA",
@@ -462,7 +481,7 @@
       "id": "BV1zKeJ6zEns",
       "titleZh": "26.1 RSG sub20 PB choke（单传17min PR 交易12珍珠少一眼）",
       "publishedAt": "2026-09-15",
-      "durationSeconds": 0,
+      "durationSeconds": 1318,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/45f188b52abd7022acf57dc82ed84422d401b54f.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1zKeJ6zEns",
@@ -481,7 +500,7 @@
       "id": "BV1pyYL6PEGJ",
       "titleZh": "[FWR]SSG无结构 铁套+15级 3m23s 前世界纪录",
       "publishedAt": "2026-09-11",
-      "durationSeconds": 0,
+      "durationSeconds": 293,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/8b4a14156853a364500fb6e5e134b04371b86379.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1pyYL6PEGJ",
@@ -489,7 +508,7 @@
         "zh": "[FWR]SSG无结构 铁套+15级 3m23s 前世界纪录"
       },
       "stats": {
-        "views": 627,
+        "views": 631,
         "likes": 34,
         "danmaku": 0,
         "favorites": 6,
@@ -500,7 +519,7 @@
       "id": "BV1QbYK6pEYG",
       "titleZh": "[1.21+世界前五] 26.2极限模式BAC全1243进度114:36:03 单人首次尝试（无骷髅马107h）Day18-19",
       "publishedAt": "2026-09-10",
-      "durationSeconds": 0,
+      "durationSeconds": 12967,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/bb1ed6dd47ace7d266c5a7961f962e9f6aea8248.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1QbYK6pEYG",
@@ -508,7 +527,7 @@
         "zh": "[1.21+世界前五] 26.2极限模式BAC全1243进度114:36:03 单人首次尝试（无骷髅马107h）Day18-19"
       },
       "stats": {
-        "views": 529,
+        "views": 530,
         "likes": 21,
         "danmaku": 0,
         "favorites": 8,
@@ -519,7 +538,7 @@
       "id": "BV1Kz8J6VEmW",
       "titleZh": "这些速通切片能让你拍案叫绝",
       "publishedAt": "2026-08-19",
-      "durationSeconds": 0,
+      "durationSeconds": 281,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9bdb2144e012ebbbe85b2b52b2d9f36523ef3475.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1Kz8J6VEmW",
@@ -527,9 +546,9 @@
         "zh": "这些速通切片能让你拍案叫绝"
       },
       "stats": {
-        "views": 7095,
-        "likes": 271,
-        "danmaku": 67,
+        "views": 7148,
+        "likes": 272,
+        "danmaku": 68,
         "favorites": 60,
         "coins": 26
       }
@@ -538,7 +557,7 @@
       "id": "BV1s8bD6dEni",
       "titleZh": "[PB]26.1全进度速通6:37:32（无雷6:31:00）",
       "publishedAt": "2026-08-16",
-      "durationSeconds": 0,
+      "durationSeconds": 36957,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/302127e48aec7d74cc2bd8d88b3503a8429d516c.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1s8bD6dEni",
@@ -557,7 +576,7 @@
       "id": "BV1gxgj6dENy",
       "titleZh": "[sub100完结] 26.2 BAC coop 99h30m（Yearless/retimed）Day22（1243/1243）",
       "publishedAt": "2026-08-12",
-      "durationSeconds": 0,
+      "durationSeconds": 18857,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/edeb9b15a952c958afd21964bab529ef1d1bea78.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1gxgj6dENy",
@@ -565,7 +584,7 @@
         "zh": "[sub100完结] 26.2 BAC coop 99h30m（Yearless/retimed）Day22（1243/1243）"
       },
       "stats": {
-        "views": 502,
+        "views": 503,
         "likes": 20,
         "danmaku": 0,
         "favorites": 2,
@@ -576,7 +595,7 @@
       "id": "BV1Lmu46tEgm",
       "titleZh": "26.2全维度超平坦速通 24:08",
       "publishedAt": "2026-08-07",
-      "durationSeconds": 0,
+      "durationSeconds": 1695,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/3553b876a0416c00a521bc34f0df33be9269d2a2.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1Lmu46tEgm",
@@ -584,7 +603,7 @@
         "zh": "26.2全维度超平坦速通 24:08"
       },
       "stats": {
-        "views": 537,
+        "views": 539,
         "likes": 25,
         "danmaku": 1,
         "favorites": 4,
@@ -595,7 +614,7 @@
       "id": "BV1SFut6JEzi",
       "titleZh": "26.2全维度超平坦速通 首次尝试27:59",
       "publishedAt": "2026-08-07",
-      "durationSeconds": 0,
+      "durationSeconds": 1980,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9fd9b41754337862de47b4e535925ed274a919be.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1SFut6JEzi",
@@ -614,7 +633,7 @@
       "id": "BV1U6Nv68EZ2",
       "titleZh": "这些速通切片能让你脑干出走",
       "publishedAt": "2026-07-15",
-      "durationSeconds": 0,
+      "durationSeconds": 271,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e96fa28a6e429ab0ecd4e3c5bcc98ce62ae7e30.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1U6Nv68EZ2",
@@ -622,8 +641,8 @@
         "zh": "这些速通切片能让你脑干出走"
       },
       "stats": {
-        "views": 65982,
-        "likes": 2109,
+        "views": 66196,
+        "likes": 2111,
         "danmaku": 206,
         "favorites": 704,
         "coins": 70
@@ -633,7 +652,7 @@
       "id": "BV1GLNm6KESB",
       "titleZh": "4人blackout 16:07",
       "publishedAt": "2026-07-13",
-      "durationSeconds": 0,
+      "durationSeconds": 1165,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/b70b87270db01ffe080c2e2b324ec17606484e1a.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1GLNm6KESB",
@@ -652,7 +671,7 @@
       "id": "BV1xyNH6nEhT",
       "titleZh": "4人blackout sub20",
       "publishedAt": "2026-07-10",
-      "durationSeconds": 0,
+      "durationSeconds": 1308,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/6d6a619100899cfb7c18ccd57f1bc9c1fd572e0c.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1xyNH6nEhT",
@@ -671,7 +690,7 @@
       "id": "BV18JK96DEmP",
       "titleZh": "全效果，但是在失败的边缘反复横跳",
       "publishedAt": "2026-06-29",
-      "durationSeconds": 0,
+      "durationSeconds": 415,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/34cee9f080aab89a60d651426a1a3ff53b3839fb.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV18JK96DEmP",
@@ -690,7 +709,7 @@
       "id": "BV19bjN61EsB",
       "titleZh": "【MCx音游】律动矿脉Rhythm Mining最难曲8333分",
       "publishedAt": "2026-06-15",
-      "durationSeconds": 0,
+      "durationSeconds": 139,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/d56151ece50255d9e17edc69dca3f8661f1b4154.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV19bjN61EsB",
@@ -698,7 +717,7 @@
         "zh": "【MCx音游】律动矿脉Rhythm Mining最难曲8333分"
       },
       "stats": {
-        "views": 3522,
+        "views": 3525,
         "likes": 96,
         "danmaku": 7,
         "favorites": 20,
@@ -709,7 +728,7 @@
       "id": "BV1dTJP6XEBU",
       "titleZh": "你们AA玩家最抓狂的时候是什么",
       "publishedAt": "2026-06-14",
-      "durationSeconds": 0,
+      "durationSeconds": 489,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/3e7ab08f3796893e592da6ca12f24ddbf2730b14.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1dTJP6XEBU",
@@ -728,7 +747,7 @@
       "id": "BV1W4Ej6eEHR",
       "titleZh": "在draftout中获取1400分 上钻石",
       "publishedAt": "2026-06-09",
-      "durationSeconds": 0,
+      "durationSeconds": 2109,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/4a39034f9b8707ab230ed5359d70ba15e919ec01.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1W4Ej6eEHR",
@@ -747,7 +766,7 @@
       "id": "BV1dfVq6eEhB",
       "titleZh": "Draftout 12-12 最极限的一集（含对面视角）",
       "publishedAt": "2026-06-02",
-      "durationSeconds": 0,
+      "durationSeconds": 85,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/7bddf91b1187b28b476292221c19d8c87181e804.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1dfVq6eEhB",
@@ -766,7 +785,7 @@
       "id": "BV14dVP6tEDF",
       "titleZh": "在draftout中获取1300分 临时世界排名78",
       "publishedAt": "2026-05-26",
-      "durationSeconds": 0,
+      "durationSeconds": 2427,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/411b7748332ce8bb75a537a75be129891093e443.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV14dVP6tEDF",
@@ -785,7 +804,7 @@
       "id": "BV1N4Go6NEHB",
       "titleZh": "在draftout中获取1200分",
       "publishedAt": "2026-05-25",
-      "durationSeconds": 0,
+      "durationSeconds": 29,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/1795dc6d32221b620492cf3ee39d4d5169c273cd.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1N4Go6NEHB",
@@ -804,7 +823,7 @@
       "id": "BV1ka5x67Eou",
       "titleZh": "这些速通切片能治好低血压",
       "publishedAt": "2026-05-11",
-      "durationSeconds": 0,
+      "durationSeconds": 269,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/ba059cc15213dc25c0fc25a0de36a5474b67e6c9.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1ka5x67Eou",
@@ -812,7 +831,7 @@
         "zh": "这些速通切片能治好低血压"
       },
       "stats": {
-        "views": 16054,
+        "views": 16064,
         "likes": 531,
         "danmaku": 125,
         "favorites": 123,
@@ -823,7 +842,7 @@
       "id": "BV1TF5s6HERm",
       "titleZh": "26:59",
       "publishedAt": "2026-05-11",
-      "durationSeconds": 0,
+      "durationSeconds": 1845,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/aa002885129e549a0afb67ffadc611cd6019930a.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1TF5s6HERm",
@@ -842,7 +861,7 @@
       "id": "BV1YU9rBuEQj",
       "titleZh": "我的世界随机种子2:50获得向导盔甲纹饰",
       "publishedAt": "2026-04-28",
-      "durationSeconds": 0,
+      "durationSeconds": 808,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/365086f7ad89578b26aebc98ff44918d3cd2a822.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1YU9rBuEQj",
@@ -850,7 +869,7 @@
         "zh": "我的世界随机种子2:50获得向导盔甲纹饰"
       },
       "stats": {
-        "views": 289,
+        "views": 293,
         "likes": 19,
         "danmaku": 1,
         "favorites": 1,
@@ -861,7 +880,7 @@
       "id": "BV1VNdhB2EeX",
       "titleZh": "这些速通切片能让你怀疑人生",
       "publishedAt": "2026-04-16",
-      "durationSeconds": 0,
+      "durationSeconds": 334,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/bdec6434e9e85dc551a7901267756b272558edb7.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1VNdhB2EeX",
@@ -869,7 +888,7 @@
         "zh": "这些速通切片能让你怀疑人生"
       },
       "stats": {
-        "views": 71189,
+        "views": 71215,
         "likes": 2637,
         "danmaku": 189,
         "favorites": 811,
@@ -880,7 +899,7 @@
       "id": "BV1XBX6BPErJ",
       "titleZh": "这些速通切片能让你哭笑不得",
       "publishedAt": "2026-03-31",
-      "durationSeconds": 0,
+      "durationSeconds": 348,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/390f339bbabb69a349a6e19fbd4b5a2b8ee0884f.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1XBX6BPErJ",
@@ -888,7 +907,7 @@
         "zh": "这些速通切片能让你哭笑不得"
       },
       "stats": {
-        "views": 7150,
+        "views": 7157,
         "likes": 274,
         "danmaku": 92,
         "favorites": 56,
@@ -899,7 +918,7 @@
       "id": "BV1dKAAzdEQy",
       "titleZh": "1.21.10 bingo 25S 1h18m (sub1-able card)",
       "publishedAt": "2026-03-21",
-      "durationSeconds": 0,
+      "durationSeconds": 5513,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/e43a4599c59ab642a1c795c15328c0f89aa75cff.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1dKAAzdEQy",
@@ -918,7 +937,7 @@
       "id": "BV1vCAHz5Edr",
       "titleZh": "1.21.10 bingo 25S 1h47m",
       "publishedAt": "2026-03-20",
-      "durationSeconds": 0,
+      "durationSeconds": 7524,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/2db6decaf981378a3d1fb0aa0f71787cfb760f5e.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1vCAHz5Edr",
@@ -937,7 +956,7 @@
       "id": "BV1SBAVzyEs7",
       "titleZh": "更适合高版本宝宝体质的lava housing topdown路线（实验版）",
       "publishedAt": "2026-03-19",
-      "durationSeconds": 0,
+      "durationSeconds": 236,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/44763743cea494761ec92b8fb0a553b7e0c6088c.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1SBAVzyEs7",
@@ -945,7 +964,7 @@
         "zh": "更适合高版本宝宝体质的lava housing topdown路线（实验版）"
       },
       "stats": {
-        "views": 1016,
+        "views": 1017,
         "likes": 27,
         "danmaku": 0,
         "favorites": 15,
@@ -956,7 +975,7 @@
       "id": "BV1B8wezmEh7",
       "titleZh": "这些速通切片能让你吃饭更香",
       "publishedAt": "2026-03-18",
-      "durationSeconds": 0,
+      "durationSeconds": 304,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/584edef7c34642272fac1ea906d690ffa21e988b.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1B8wezmEh7",
@@ -964,7 +983,7 @@
         "zh": "这些速通切片能让你吃饭更香"
       },
       "stats": {
-        "views": 8338,
+        "views": 8348,
         "likes": 368,
         "danmaku": 89,
         "favorites": 95,
@@ -975,7 +994,7 @@
       "id": "BV1x5wezZEkZ",
       "titleZh": "[PB]1.21.10全进度速通 第五次完成8:11:36",
       "publishedAt": "2026-03-18",
-      "durationSeconds": 0,
+      "durationSeconds": 38962,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/fce94cc8bb49a1aec962a1fa2892eaf97ebf7811.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1x5wezZEkZ",
@@ -994,7 +1013,7 @@
       "id": "BV1sSwEzUEkk",
       "titleZh": "1.21.10 RSG 全部11种树苗 14m46s",
       "publishedAt": "2026-03-13",
-      "durationSeconds": 0,
+      "durationSeconds": 1128,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/548f10bcb83dd5e62b3f32bb3a3ffa7a814dd119.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1sSwEzUEkk",
@@ -1013,7 +1032,7 @@
       "id": "BV1TncCzQEZQ",
       "titleZh": "1.21.10 RSG 全部11种树苗 18m48s 首次完成",
       "publishedAt": "2026-03-12",
-      "durationSeconds": 0,
+      "durationSeconds": 1277,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/b2dd493997803e859f9afcf63b8fa4a9220ec3c1.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1TncCzQEZQ",
@@ -1032,7 +1051,7 @@
       "id": "BV1vaPYz5EbK",
       "titleZh": "1.21.10 bingo 25D全棋盘 7m40s",
       "publishedAt": "2026-03-07",
-      "durationSeconds": 0,
+      "durationSeconds": 593,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/032c6027ffbd1b2599f6fed3a5c6c5f0f644a417.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1vaPYz5EbK",
@@ -1051,7 +1070,7 @@
       "id": "BV1apPszEE7c",
       "titleZh": "这些全进度速通切片能让你笑到力竭",
       "publishedAt": "2026-03-06",
-      "durationSeconds": 0,
+      "durationSeconds": 304,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/d184b4e196882dbcf8952f6e5bccb5a0d8c8a789.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1apPszEE7c",
@@ -1059,7 +1078,7 @@
         "zh": "这些全进度速通切片能让你笑到力竭"
       },
       "stats": {
-        "views": 5594,
+        "views": 5596,
         "likes": 234,
         "danmaku": 53,
         "favorites": 53,
@@ -1070,7 +1089,7 @@
       "id": "BV1ZGPmzWEhp",
       "titleZh": "1.21.10 bingo 9S8A8B 1h12m",
       "publishedAt": "2026-03-05",
-      "durationSeconds": 0,
+      "durationSeconds": 5382,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/70eac5dcd9b3556efaaeb1ae58a430a6a73b449f.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1ZGPmzWEhp",
@@ -1089,7 +1108,7 @@
       "id": "BV1YyPNzaEQk",
       "titleZh": "1.21.10 bingo 25D全棋盘 无初始物品 10m32s（852Sleepless）",
       "publishedAt": "2026-03-04",
-      "durationSeconds": 0,
+      "durationSeconds": 817,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/0dea3878fb75d45ff81a7d73e509aac300d3468f.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1YyPNzaEQk",
@@ -1108,7 +1127,7 @@
       "id": "BV1N3AmzwEcx",
       "titleZh": "【整活】随机种子生存模式2m53s到达y坐标-10000格",
       "publishedAt": "2026-02-27",
-      "durationSeconds": 0,
+      "durationSeconds": 360,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/c149b16d584cf8c2ccd5485123a5d059d9a161a4.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1N3AmzwEcx",
@@ -1127,7 +1146,7 @@
       "id": "BV1h8fzBGEuA",
       "titleZh": "1.21.10 RSG 全部4种沙子 5m36s 世界纪录",
       "publishedAt": "2026-02-23",
-      "durationSeconds": 0,
+      "durationSeconds": 502,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/cf4a93bb782da69f706b2444539551d83ccdacc0.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1h8fzBGEuA",
@@ -1135,7 +1154,7 @@
         "zh": "1.21.10 RSG 全部4种沙子 5m36s 世界纪录"
       },
       "stats": {
-        "views": 489,
+        "views": 490,
         "likes": 18,
         "danmaku": 0,
         "favorites": 1,
@@ -1146,7 +1165,7 @@
       "id": "BV1gMfPB6E3K",
       "titleZh": "这些全进度速通切片能让你灵魂出窍",
       "publishedAt": "2026-02-22",
-      "durationSeconds": 0,
+      "durationSeconds": 352,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/aa9382ea41f19dad78e49f0268d0555abb97ba23.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1gMfPB6E3K",
@@ -1154,10 +1173,10 @@
         "zh": "这些全进度速通切片能让你灵魂出窍"
       },
       "stats": {
-        "views": 20797,
+        "views": 20806,
         "likes": 1077,
         "danmaku": 168,
-        "favorites": 356,
+        "favorites": 355,
         "coins": 120
       }
     },
@@ -1165,7 +1184,7 @@
       "id": "BV1FNf5BpEhP",
       "titleZh": "1.21.10 RSG 全部4种沙子 首次完成 7m07s",
       "publishedAt": "2026-02-20",
-      "durationSeconds": 0,
+      "durationSeconds": 719,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/34ab3a54c9a5b7c3bedbac305bdd00dc8cd573d1.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1FNf5BpEhP",
@@ -1184,7 +1203,7 @@
       "id": "BV1vnF1ziE9y",
       "titleZh": "类人迷惑行为",
       "publishedAt": "2026-02-09",
-      "durationSeconds": 0,
+      "durationSeconds": 114,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/eb0029b85782cfc255f45917440ca9d602534e77.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1vnF1ziE9y",
@@ -1203,7 +1222,7 @@
       "id": "BV1ZKFrz8Efg",
       "titleZh": "这些全进度速通切片能让你咕咕嘎嘎（雾",
       "publishedAt": "2026-02-06",
-      "durationSeconds": 0,
+      "durationSeconds": 274,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/8989c935f4e0401b72fc1ecf7af72fd90608174b.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1ZKFrz8Efg",
@@ -1211,7 +1230,7 @@
         "zh": "这些全进度速通切片能让你咕咕嘎嘎（雾"
       },
       "stats": {
-        "views": 3640,
+        "views": 3644,
         "likes": 169,
         "danmaku": 42,
         "favorites": 21,
@@ -1222,7 +1241,7 @@
       "id": "BV1CXkbBZEW7",
       "titleZh": "这些来自AA启动困难症的速通切片能让你________",
       "publishedAt": "2026-01-18",
-      "durationSeconds": 0,
+      "durationSeconds": 325,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/abf0b41291de66a80eaf799d1620e52ac13b025b.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1CXkbBZEW7",
@@ -1230,7 +1249,7 @@
         "zh": "这些来自AA启动困难症的速通切片能让你________"
       },
       "stats": {
-        "views": 3775,
+        "views": 3781,
         "likes": 152,
         "danmaku": 36,
         "favorites": 21,
@@ -1241,7 +1260,7 @@
       "id": "BV1NHrQBsENa",
       "titleZh": "我的世界随机种子1m07s超越生死 1.21.10",
       "publishedAt": "2026-01-17",
-      "durationSeconds": 0,
+      "durationSeconds": 173,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/41b6805b8ce23dbd581037d30cf69beaa70a421e.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1NHrQBsENa",
@@ -1260,7 +1279,7 @@
       "id": "BV1MZr6BcEwY",
       "titleZh": "我的世界随机种子无结构6m30s音乐之声",
       "publishedAt": "2026-01-16",
-      "durationSeconds": 0,
+      "durationSeconds": 552,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/9e17a8e794f4ebcd34df85e6ff786f0cbf4b78e9.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1MZr6BcEwY",
@@ -1279,7 +1298,7 @@
       "id": "BV1BUr5B3Ea3",
       "titleZh": "【速通切片】 这歌有力气",
       "publishedAt": "2026-01-13",
-      "durationSeconds": 0,
+      "durationSeconds": 51,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/bdc1259d3aa5c2bf796fb29c031267763b779f83.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1BUr5B3Ea3",
@@ -1287,7 +1306,7 @@
         "zh": "【速通切片】 这歌有力气"
       },
       "stats": {
-        "views": 5411,
+        "views": 5416,
         "likes": 225,
         "danmaku": 9,
         "favorites": 26,
@@ -1298,7 +1317,7 @@
       "id": "BV19U6mBxEq1",
       "titleZh": "现在连存档都有风水学了吗",
       "publishedAt": "2026-01-10",
-      "durationSeconds": 0,
+      "durationSeconds": 90,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/b9d5a8b61b302ca0d4185e30c33a504e3e49b028.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV19U6mBxEq1",
@@ -1306,7 +1325,7 @@
         "zh": "现在连存档都有风水学了吗"
       },
       "stats": {
-        "views": 136861,
+        "views": 136894,
         "likes": 2297,
         "danmaku": 17,
         "favorites": 417,
@@ -1317,7 +1336,7 @@
       "id": "BV14nrMBKEjF",
       "titleZh": "但凡任何人出一点差错都不至于在hdwgh还没开始就choke",
       "publishedAt": "2026-01-09",
-      "durationSeconds": 0,
+      "durationSeconds": 13,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/7eef9ac5d0cef4389a7f088f4b9331320f15113a.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV14nrMBKEjF",
@@ -1336,7 +1355,7 @@
       "id": "BV1pCi7BCERg",
       "titleZh": "1.21.10 RSG 全创造模式标签栏(ACI) 首次完成 32m11s（梦游）",
       "publishedAt": "2026-01-04",
-      "durationSeconds": 0,
+      "durationSeconds": 2548,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/140800783343a392dca4651861d4768d32d404cd.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1pCi7BCERg",
@@ -1344,7 +1363,7 @@
         "zh": "1.21.10 RSG 全创造模式标签栏(ACI) 首次完成 32m11s（梦游）"
       },
       "stats": {
-        "views": 438,
+        "views": 439,
         "likes": 11,
         "danmaku": 0,
         "favorites": 0,
@@ -1355,7 +1374,7 @@
       "id": "BV1HVv4BwERy",
       "titleZh": "在墙里蛄蛹8min终于到猪堡之后遇到的猪灵：",
       "publishedAt": "2025-12-29",
-      "durationSeconds": 0,
+      "durationSeconds": 16,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/157d5195f5de7140f0c904e6e3c4da8034f17ed3.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1HVv4BwERy",
@@ -1374,7 +1393,7 @@
       "id": "BV1qBvWB7ELk",
       "titleZh": "我的世界随机种子2m44s探古寻源",
       "publishedAt": "2025-12-29",
-      "durationSeconds": 0,
+      "durationSeconds": 183,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/6983e7fad5503642203c94c26d81c760063292f2.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1qBvWB7ELk",
@@ -1382,7 +1401,7 @@
         "zh": "我的世界随机种子2m44s探古寻源"
       },
       "stats": {
-        "views": 154,
+        "views": 155,
         "likes": 7,
         "danmaku": 0,
         "favorites": 1,
@@ -1393,7 +1412,7 @@
       "id": "BV1QwB6BoEso",
       "titleZh": "我的世界随机种子13.7s移心接木",
       "publishedAt": "2025-12-27",
-      "durationSeconds": 0,
+      "durationSeconds": 99,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/e73ab8d81d0c3fd15a19535b7208a4afdb519078.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1QwB6BoEso",
@@ -1401,7 +1420,7 @@
         "zh": "我的世界随机种子13.7s移心接木"
       },
       "stats": {
-        "views": 631,
+        "views": 632,
         "likes": 15,
         "danmaku": 0,
         "favorites": 0,
@@ -1412,7 +1431,7 @@
       "id": "BV1ReBPBFENU",
       "titleZh": "我的世界随机种子59m07s速通变身生蛋牢入 1.21.4",
       "publishedAt": "2025-12-23",
-      "durationSeconds": 0,
+      "durationSeconds": 5212,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/755bc2676cdfc2aaab063b160199c336278fa582.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1ReBPBFENU",
@@ -1420,7 +1439,7 @@
         "zh": "我的世界随机种子59m07s速通变身生蛋牢入 1.21.4"
       },
       "stats": {
-        "views": 357,
+        "views": 358,
         "likes": 16,
         "danmaku": 0,
         "favorites": 0,
@@ -1431,7 +1450,7 @@
       "id": "BV19tqDBdEBk",
       "titleZh": "全部11种桶 首次完成 32m21s",
       "publishedAt": "2025-12-18",
-      "durationSeconds": 0,
+      "durationSeconds": 2744,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/f81c30adf366888cf4d86a786f0f5056a2683dad.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV19tqDBdEBk",
@@ -1450,7 +1469,7 @@
       "id": "BV1nemiBXE7D",
       "titleZh": "第一次破门成功，但是如破",
       "publishedAt": "2025-12-14",
-      "durationSeconds": 0,
+      "durationSeconds": 483,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/69d37f587e05d99ccfb830b6a9aba9e0c2cc767d.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1nemiBXE7D",
@@ -1458,7 +1477,7 @@
         "zh": "第一次破门成功，但是如破"
       },
       "stats": {
-        "views": 689,
+        "views": 693,
         "likes": 6,
         "danmaku": 0,
         "favorites": 0,
@@ -1469,7 +1488,7 @@
       "id": "BV1RHmGBkE3P",
       "titleZh": "剪完视频还不知道它是从哪里冒出来的",
       "publishedAt": "2025-12-11",
-      "durationSeconds": 0,
+      "durationSeconds": 78,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/5ec26bb38c8885b266b5e0756b2306638882c385.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1RHmGBkE3P",
@@ -1477,7 +1496,7 @@
         "zh": "剪完视频还不知道它是从哪里冒出来的"
       },
       "stats": {
-        "views": 719,
+        "views": 720,
         "likes": 19,
         "danmaku": 2,
         "favorites": 1,
@@ -1488,7 +1507,7 @@
       "id": "BV1wKmGB9EPp",
       "titleZh": "体会到了比oneshot还刺激的起飞",
       "publishedAt": "2025-12-11",
-      "durationSeconds": 0,
+      "durationSeconds": 59,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/24a8871aa39d853587a8590714420b0a3de6538a.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1wKmGB9EPp",
@@ -1507,7 +1526,7 @@
       "id": "BV1HMmGBpEVY",
       "titleZh": "我的猪灵做错了什么D：",
       "publishedAt": "2025-12-11",
-      "durationSeconds": 0,
+      "durationSeconds": 44,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/3f440483b55e8e63e690cd34749f35aaef3c3ad1.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1HMmGBpEVY",
@@ -1526,7 +1545,7 @@
       "id": "BV1Dq2yBZEoB",
       "titleZh": "我死了 我活了 我又死了 不对我活了 我还是死了",
       "publishedAt": "2025-12-08",
-      "durationSeconds": 0,
+      "durationSeconds": 152,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/3097eb8c801dd5f9f4c3ea8a7ba43e583b798569.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1Dq2yBZEoB",
@@ -1545,7 +1564,7 @@
       "id": "BV1K12kB1ESC",
       "titleZh": "1.21.10 第二个鞘翅 42min +最愚蠢的死法",
       "publishedAt": "2025-12-08",
-      "durationSeconds": 0,
+      "durationSeconds": 3426,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/bd0c60caa684f5b2ea00e03ad2621ef2b9970456.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1K12kB1ESC",
@@ -1564,7 +1583,7 @@
       "id": "BV1YtmABmEVr",
       "titleZh": "1.21.10 第一个鞘翅 45min",
       "publishedAt": "2025-12-07",
-      "durationSeconds": 0,
+      "durationSeconds": 3043,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/2df69214b2713b8082f2e0898a4237512d3d3048.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1YtmABmEVr",
@@ -1583,7 +1602,7 @@
       "id": "BV1GAmFBMEmL",
       "titleZh": "666苦力怕开会被我抓到了",
       "publishedAt": "2025-12-07",
-      "durationSeconds": 0,
+      "durationSeconds": 45,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/57e46fb479c9e382f1547a760e9ec49713a07101.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1GAmFBMEmL",
@@ -1602,7 +1621,7 @@
       "id": "BV1F7SbBMEs3",
       "titleZh": "这个故事告诉我们在猪堡不要乱用草方块✍🏻✍🏻✍🏻",
       "publishedAt": "2025-12-02",
-      "durationSeconds": 0,
+      "durationSeconds": 87,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/e0e86f8dd7631e1ffba1c3c8c4f4d90ef307d6c9.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1F7SbBMEs3",
@@ -1610,7 +1629,7 @@
         "zh": "这个故事告诉我们在猪堡不要乱用草方块✍🏻✍🏻✍🏻"
       },
       "stats": {
-        "views": 41181,
+        "views": 41186,
         "likes": 1018,
         "danmaku": 27,
         "favorites": 150,
@@ -1621,7 +1640,7 @@
       "id": "BV19RSrB8Euj",
       "titleZh": "1.21.10 RSG 32.5s移心接木",
       "publishedAt": "2025-12-01",
-      "durationSeconds": 0,
+      "durationSeconds": 54,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/5b17c9f0aaec575dbaf696e92f25b77ad89274c8.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV19RSrB8Euj",
@@ -1629,7 +1648,7 @@
         "zh": "1.21.10 RSG 32.5s移心接木"
       },
       "stats": {
-        "views": 219,
+        "views": 220,
         "likes": 7,
         "danmaku": 0,
         "favorites": 0,
@@ -1640,7 +1659,7 @@
       "id": "BV1wMSiBtEwd",
       "titleZh": "1.21.10 RSG 36.8s移心接木",
       "publishedAt": "2025-11-30",
-      "durationSeconds": 0,
+      "durationSeconds": 57,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/9a300e1fbcf258d4ba254fc9044091f0e5d7da1d.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1wMSiBtEwd",
@@ -1648,7 +1667,7 @@
         "zh": "1.21.10 RSG 36.8s移心接木"
       },
       "stats": {
-        "views": 684,
+        "views": 686,
         "likes": 13,
         "danmaku": 0,
         "favorites": 0,
@@ -1659,7 +1678,7 @@
       "id": "BV1v5SnBMEL2",
       "titleZh": "猪 堡 潜 行 1 0 0 级 （失败",
       "publishedAt": "2025-11-28",
-      "durationSeconds": 0,
+      "durationSeconds": 481,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/1b0c98b25f0d656fb87305938c1d5eee4e42d0ca.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1v5SnBMEL2",
@@ -1678,7 +1697,7 @@
       "id": "BV17XUzBcEdb",
       "titleZh": "为什么我每次都会遇到神秘猪堡",
       "publishedAt": "2025-11-27",
-      "durationSeconds": 0,
+      "durationSeconds": 54,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/58e1fcfb3c41ab1cfd277a8d1352e48739d99cd0.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV17XUzBcEdb",
@@ -1697,7 +1716,7 @@
       "id": "BV1wsU6BuEDU",
       "titleZh": "这才是真正的Buried Treasure（已红温",
       "publishedAt": "2025-11-27",
-      "durationSeconds": 0,
+      "durationSeconds": 334,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/c3ac35741e6f7e0381b4504573ba12b7dd8be655.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1wsU6BuEDU",
@@ -1716,7 +1735,7 @@
       "id": "BV1mzUXBjEJh",
       "titleZh": "不共戴天这一块",
       "publishedAt": "2025-11-25",
-      "durationSeconds": 0,
+      "durationSeconds": 307,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/20a8cbd3f0676802c36aa31c8782b8cbbed218b3.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1mzUXBjEJh",
@@ -1735,7 +1754,7 @@
       "id": "BV1UiUXBEE8e",
       "titleZh": "猪灵们发现我第一次玩高版本，决定给我来个下马威",
       "publishedAt": "2025-11-25",
-      "durationSeconds": 0,
+      "durationSeconds": 155,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/bc09e4d57d1b3578a7fb350ec92d4de4ac892fb9.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1UiUXBEE8e",
@@ -1754,7 +1773,7 @@
       "id": "BV1nEU1BmEjx",
       "titleZh": "1.16.1 Ranked 私房 第二次通关 22:04",
       "publishedAt": "2025-11-24",
-      "durationSeconds": 0,
+      "durationSeconds": 1333,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/82ec260dae8c0900ea53ea11d4c2120d2a167ecc.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1nEU1BmEjx",
@@ -1773,7 +1792,7 @@
       "id": "BV1wSUuBDEzS",
       "titleZh": "1.16.1 Ranked 私房 首次通关 26:23",
       "publishedAt": "2025-11-23",
-      "durationSeconds": 0,
+      "durationSeconds": 1591,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/084702a27f7ed17d2fe4598b78394eac25418189.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV1wSUuBDEzS",
@@ -1792,7 +1811,7 @@
       "id": "BV14JCRBgEei",
       "titleZh": "【娱乐】1.21.10Bingo简单难度无初始物品NoReset PB 1:37",
       "publishedAt": "2025-11-16",
-      "durationSeconds": 0,
+      "durationSeconds": 162,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/e6eda5f818d1f2e6619a6b4d6ba3a4976c95eaf6.jpg",
       "provider": "bilibili",
       "url": "https://www.bilibili.com/video/BV14JCRBgEei",

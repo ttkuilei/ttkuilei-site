@@ -1,6 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseDurationSeconds } from "./lib/duration.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const uid = "3546652853930972";
@@ -28,7 +29,7 @@ for (const collection of collections.filter((item) => item.seasonId)) {
     video.bvid,
     video.title || video.bvid,
     new Date((video.pubdate || video.ctime) * 1000).toISOString().slice(0, 10),
-    Number(video.duration) || 0
+    parseDurationSeconds(video.duration)
   ]);
   collection.expectedCount = visible.length;
   console.log(`${collection.title}: ${visible.length}`);

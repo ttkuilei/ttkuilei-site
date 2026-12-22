@@ -13,3 +13,17 @@ export function buildUncollectedVideoRows(videos, existingRows) {
   }
   return rows;
 }
+
+export function buildUncollectedDurationRepairs(videos, existingRows) {
+  const byId = new Map((videos || []).map((video) => [String(video.id || "").trim(), video]));
+  const repairs = [];
+  for (const row of existingRows) {
+    if (String(row.collectionId || "").trim()) continue;
+    const video = byId.get(String(row.videoId || "").trim());
+    const duration = Number(video?.durationSeconds);
+    if (video && Number.isFinite(duration) && duration > 0 && Number(row.durationSeconds) === 0) {
+      repairs.push({ row: Number(row.__row), durationSeconds: Math.floor(duration) });
+    }
+  }
+  return repairs;
+}

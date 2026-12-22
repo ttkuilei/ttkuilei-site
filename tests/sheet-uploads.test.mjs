@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { generateKeyPairSync } from "node:crypto";
-import { buildUncollectedVideoRows } from "../scripts/lib/sheet-uploads.mjs";
+import { buildUncollectedDurationRepairs, buildUncollectedVideoRows } from "../scripts/lib/sheet-uploads.mjs";
 import { createSheetsClient } from "../scripts/adapters/google-sheets.mjs";
 
 test("uncollected uploads become blank-collection rows and existing IDs are skipped", () => {
@@ -11,6 +11,18 @@ test("uncollected uploads become blank-collection rows and existing IDs are skip
   ];
   const rows = buildUncollectedVideoRows(videos, [{ videoId: "BVexisting" }]);
   assert.deepEqual(rows, [["", "BVnew", "", "新投稿", "2026-12-18", 95, "FALSE"]]);
+});
+
+test("zero-duration uncollected rows are repaired without touching collection rows", () => {
+  const videos = [
+    { id: "BVblank", durationSeconds: 215 },
+    { id: "BVcollection", durationSeconds: 99 }
+  ];
+  const repairs = buildUncollectedDurationRepairs(videos, [
+    { __row: 4, collectionId: "", videoId: "BVblank", durationSeconds: "0" },
+    { __row: 5, collectionId: "clips", videoId: "BVcollection", durationSeconds: "0" }
+  ]);
+  assert.deepEqual(repairs, [{ row: 4, durationSeconds: 215 }]);
 });
 
 test("Sheets client requests write scope and appends rows to the existing sheet", async () => {

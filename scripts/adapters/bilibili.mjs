@@ -1,3 +1,5 @@
+import { parseDurationSeconds } from "../lib/duration.mjs";
+
 const API = "https://api.bilibili.com";
 function headers(env) {
   return { accept: "application/json", "user-agent": "ttkuilei-console/2.0 (content sync)", ...(env.BILIBILI_COOKIE ? { cookie: env.BILIBILI_COOKIE } : {}) };
@@ -18,7 +20,7 @@ export function normalizeVideoDetail(data) {
     id: data.bvid,
     titleZh: data.title || data.bvid,
     publishedAt: timestamp ? new Date(timestamp * 1000).toISOString().slice(0, 10) : null,
-    durationSeconds: Number.isFinite(Number(data.duration)) ? Number(data.duration) : null,
+    durationSeconds: data.duration === null || data.duration === undefined ? null : parseDurationSeconds(data.duration),
     coverUrl: data.pic ? data.pic.replace(/^http:/, "https:") : null,
     stats: { views: count(stat.view), likes: count(stat.like), danmaku: count(stat.danmaku), favorites: count(stat.favorite), coins: count(stat.coin) }
   };
@@ -86,7 +88,7 @@ export async function fetchAllCollections({ uid, env = process.env, fetchImpl = 
         video.bvid,
         video.title || video.bvid,
         new Date((video.ctime || video.pubdate) * 1000).toISOString().slice(0, 10),
-        Number(video.duration) || 0
+        parseDurationSeconds(video.duration)
       ]);
       for (const video of archives) {
         const timestamp = video.ctime || video.pubdate;
@@ -94,7 +96,7 @@ export async function fetchAllCollections({ uid, env = process.env, fetchImpl = 
           id: video.bvid,
           titleZh: video.title || video.bvid,
           publishedAt: timestamp ? new Date(timestamp * 1000).toISOString().slice(0, 10) : "",
-          durationSeconds: Number(video.duration) || 0,
+          durationSeconds: parseDurationSeconds(video.duration),
           coverUrl: video.pic ? video.pic.replace(/^http:/, "https:") : null,
           stats: { views: count(video.stat?.view), likes: count(video.stat?.like), danmaku: count(video.stat?.danmaku), favorites: count(video.stat?.favorite), coins: count(video.stat?.coin) }
         };
