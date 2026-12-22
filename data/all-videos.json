@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-22T16:03:24.173Z",
+  "syncedAt": "2026-12-22T16:07:13.478Z",
   "sourceMode": "bilibili-public",
   "videos": [
     {
@@ -14,8 +14,8 @@
         "zh": "[26.3AA] 一天遇到两个被切的末地船"
       },
       "stats": {
-        "views": 24,
-        "likes": 7,
+        "views": 26,
+        "likes": 9,
         "danmaku": 0,
         "favorites": 1,
         "coins": 1
@@ -33,7 +33,7 @@
         "zh": "我用AI把我的速通做成了一个网站，又用AI做了这个视频"
       },
       "stats": {
-        "views": 275,
+        "views": 276,
         "likes": 28,
         "danmaku": 0,
         "favorites": 1,
@@ -166,7 +166,7 @@
         "zh": "随机种子2m22s获得最新进度“坏了”"
       },
       "stats": {
-        "views": 3555,
+        "views": 3556,
         "likes": 134,
         "danmaku": 7,
         "favorites": 12,
