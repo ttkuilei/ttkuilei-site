@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T17:34:48.840Z",
+  "syncedAt": "2026-12-23T17:37:20.842Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
@@ -117,7 +117,7 @@
       "url": "https://www.youtube.com/watch?v=gaBju2tMaEc",
       "coverUrl": "https://i.ytimg.com/vi/gaBju2tMaEc/hqdefault.jpg",
       "publishedAt": "",
-      "durationSeconds": 0,
+      "durationSeconds": 80,
       "stats": {
         "views": null,
         "likes": null,
