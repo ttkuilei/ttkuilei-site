@@ -6,6 +6,8 @@
 
 首页“最近上传”和“所有视频”页面共用 `data/all-videos.json` 的同一份排序与统计快照。`node scripts/import-uploads.mjs` 会通过 B 站投稿分页重新生成该文件；B 站风控可能要求在本机设置 `BILIBILI_COOKIE`。GitHub Actions 每小时尝试更新一次，失败时保留上一份快照。
 
+“其他项目”中的 BlockSpeedrun 标签由 `data/blockspeedrun.json` 驱动；`node scripts/sync-youtube-playlist.mjs` 每小时从公开 YouTube 播放列表读取视频，不依赖 YouTube API Key，失败时保留上一份快照。
+
 速通切片页分为 Bilibili 与 Twitch 两栏。Twitch 栏由 `node scripts/sync-twitch.mjs` 通过官方 Helix API 更新；在仓库 Secrets 设置 `TWITCH_CLIENT_ID` 与 `TWITCH_CLIENT_SECRET` 后生效。未配置或接口失败时保留上一份切片，并始终提供 Twitch 切片主页入口。
 
 ## 本地运行
@@ -55,3 +57,5 @@ node scripts/check.mjs
 配置 `GOOGLE_SERVICE_ACCOUNT_JSON` 与 `SITE_DATA_SHEET_ID` 后，`node scripts/sync-community-leaderboard.mjs` 会把社区公开原榜导入统一表格的 `排行榜`，`node scripts/sync.mjs` 再读取统一表格并写回最后一份有效快照；`node scripts/sync-sheet-uploads.mjs` 会把未入合集投稿追加到 `视频` 页，因此服务账号需要该表格的编辑者权限。`OPENAI_API_KEY` 或 `TRANSLATION_API_KEY` 可选，用于翻译新增标题；`翻译` 工作表的人工英文标题始终优先，失败时保留中文。
 
 `.github/workflows/update-content.yml` 每小时运行同步、测试和构建。网站没有访客统计、登录、评论、站内投稿或真实 YouTube 入口。
+
+`cloudflare/content-cron/` 提供 Cloudflare Worker 备用定时器：每小时第 47 分钟检查 GitHub 同步任务，只有最近 50 分钟内没有任务时才补发 `workflow_dispatch`，用于应对 GitHub 原生 cron 偶发漏跑。

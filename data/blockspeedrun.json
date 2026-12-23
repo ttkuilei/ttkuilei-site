@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T17:20:58.997Z",
+  "syncedAt": "2026-12-23T17:34:48.840Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
@@ -91,6 +91,23 @@
       }
     },
     {
+      "id": "D0y9u3UCkFc",
+      "provider": "youtube",
+      "title": {
+        "zh": "Sniffer Egg 14.592s (Set Seed)",
+        "en": "Sniffer Egg 14.592s (Set Seed)"
+      },
+      "url": "https://www.youtube.com/watch?v=D0y9u3UCkFc",
+      "coverUrl": "https://i.ytimg.com/vi/D0y9u3UCkFc/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 53,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
       "id": "gaBju2tMaEc",
       "provider": "youtube",
       "title": {
@@ -100,7 +117,7 @@
       "url": "https://www.youtube.com/watch?v=gaBju2tMaEc",
       "coverUrl": "https://i.ytimg.com/vi/gaBju2tMaEc/hqdefault.jpg",
       "publishedAt": "",
-      "durationSeconds": 80,
+      "durationSeconds": 0,
       "stats": {
         "views": null,
         "likes": null,

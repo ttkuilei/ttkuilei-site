@@ -12,6 +12,8 @@ export function parseYoutubeInitialData(html) {
 export function youtubePlaylistTitle(data) {
   return data?.metadata?.playlistMetadataRenderer?.title
     || data?.header?.pageHeaderRenderer?.pageTitle
+    || data?.header?.playlistHeaderRenderer?.title?.simpleText
+    || data?.header?.playlistHeaderRenderer?.title?.runs?.map((run) => run.text).join("")
     || "";
 }
 
@@ -36,24 +38,62 @@ function findDurationText(value) {
 }
 
 export function extractYoutubePlaylistVideos(data) {
-  const sections = data?.contents?.twoColumnBrowseResultsRenderer?.tabs?.[0]?.tabRenderer?.content?.sectionListRenderer?.contents || [];
   const output = [];
-  for (const section of sections) {
-    const entries = section.itemSectionRenderer?.contents || [];
-    for (const entry of entries) {
-      const item = entry.lockupViewModel;
-      if (!item?.contentId) continue;
-      const id = String(item.contentId);
-      if (!/^[A-Za-z0-9_-]{11}$/.test(id)) continue;
-      const title = item.metadata?.lockupMetadataViewModel?.title?.content || "";
-      const durationSeconds = parseDurationSeconds(findDurationText(item.contentImage));
-      output.push({
-        id,
-        title,
-        durationSeconds,
-        coverUrl: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
-      });
+  const seen = new Set();
+  const add = (id, title, duration) => {
+    id = String(id || "");
+    if (!/^[A-Za-z0-9_-]{11}$/.test(id) || seen.has(id)) return;
+    seen.add(id);
+    output.push({
+      id,
+      title: String(title || ""),
+      durationSeconds: parseDurationSeconds(duration),
+      coverUrl: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
+    });
+  };
+  const walk = (value) => {
+    if (!value || typeof value !== "object") return;
+    if (Array.isArray(value)) {
+      for (const item of value) walk(item);
+      return;
     }
-  }
+    if (value.lockupViewModel?.contentId) {
+      const item = value.lockupViewModel;
+      add(
+        item.contentId,
+        item.metadata?.lockupMetadataViewModel?.title?.content || "",
+        findDurationText(item.contentImage)
+      );
+    }
+    if (value.playlistVideoRenderer?.videoId) {
+      const item = value.playlistVideoRenderer;
+      const title = item.title?.simpleText || item.title?.runs?.map((run) => run.text).join("") || "";
+      const duration = item.lengthSeconds
+        || item.lengthText?.simpleText
+        || item.lengthText?.runs?.map((run) => run.text).join("")
+        || "";
+      add(item.videoId, title, duration);
+    }
+    for (const child of Object.values(value)) walk(child);
+  };
+  walk(data?.contents || data);
   return output;
+}
+
+export function findYoutubeContinuationToken(data) {
+  let token = "";
+  const walk = (value) => {
+    if (token || !value || typeof value !== "object") return;
+    if (Array.isArray(value)) {
+      for (const item of value) walk(item);
+      return;
+    }
+    if (value.continuationCommand?.token) {
+      token = value.continuationCommand.token;
+      return;
+    }
+    for (const child of Object.values(value)) walk(child);
+  };
+  walk(data?.contents || data);
+  return token;
 }

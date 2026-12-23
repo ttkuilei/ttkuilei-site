@@ -100,6 +100,7 @@ test("hidden videos stay out of collections and all videos, and series names are
     const projects = renderPage(content, "zh", "projects");
     assert.match(projects, /data-project-tab="blockspeedrun"/);
     assert.match(projects, /官网地址：<a href="https:\/\/blockspeedrun\.com\/"/);
+    assert.match(projects, /合集链接：<a href="https:\/\/www\.youtube\.com\/playlist\?list=PLRhEK5493k2M"/);
     assert.match(projects, /https:\/\/www\.youtube\.com\/watch\?v=yt123456789/);
     assert.match(projects, /1:08/);
   } finally {
