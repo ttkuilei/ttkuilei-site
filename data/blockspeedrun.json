@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T15:54:37.789Z",
+  "syncedAt": "2026-12-23T16:48:18.296Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
@@ -16,6 +16,23 @@
       "coverUrl": "https://i.ytimg.com/vi/8fhSvHUONIk/hqdefault.jpg",
       "publishedAt": "",
       "durationSeconds": 68,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "4_ssS69zwAY",
+      "provider": "youtube",
+      "title": {
+        "zh": "Chiseled sandstone 17.399s",
+        "en": "Chiseled sandstone 17.399s"
+      },
+      "url": "https://www.youtube.com/watch?v=4_ssS69zwAY",
+      "coverUrl": "https://i.ytimg.com/vi/4_ssS69zwAY/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 290,
       "stats": {
         "views": null,
         "likes": null,
@@ -57,16 +74,50 @@
       }
     },
     {
-      "id": "D0y9u3UCkFc",
+      "id": "MeWJNIF-GIc",
       "provider": "youtube",
       "title": {
-        "zh": "Sniffer Egg 14.592s (Set Seed)",
-        "en": "Sniffer Egg 14.592s (Set Seed)"
+        "zh": "Moss Block 6.094s",
+        "en": "Moss Block 6.094s"
       },
-      "url": "https://www.youtube.com/watch?v=D0y9u3UCkFc",
-      "coverUrl": "https://i.ytimg.com/vi/D0y9u3UCkFc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=MeWJNIF-GIc",
+      "coverUrl": "https://i.ytimg.com/vi/MeWJNIF-GIc/hqdefault.jpg",
       "publishedAt": "",
-      "durationSeconds": 53,
+      "durationSeconds": 42,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "gaBju2tMaEc",
+      "provider": "youtube",
+      "title": {
+        "zh": "Conduit 35.773s (Set Seed)",
+        "en": "Conduit 35.773s (Set Seed)"
+      },
+      "url": "https://www.youtube.com/watch?v=gaBju2tMaEc",
+      "coverUrl": "https://i.ytimg.com/vi/gaBju2tMaEc/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 80,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "_uFJcP0Th_E",
+      "provider": "youtube",
+      "title": {
+        "zh": "Abandoned Camp Map 11.292s Bone 11.542s Glass Bottle 11.843s Copper Leggings 13.982s and so on",
+        "en": "Abandoned Camp Map 11.292s Bone 11.542s Glass Bottle 11.843s Copper Leggings 13.982s and so on"
+      },
+      "url": "https://www.youtube.com/watch?v=_uFJcP0Th_E",
+      "coverUrl": "https://i.ytimg.com/vi/_uFJcP0Th_E/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 89,
       "stats": {
         "views": null,
         "likes": null,
