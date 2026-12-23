@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T15:50:41.594Z",
+  "syncedAt": "2026-12-23T15:54:37.789Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
@@ -16,23 +16,6 @@
       "coverUrl": "https://i.ytimg.com/vi/8fhSvHUONIk/hqdefault.jpg",
       "publishedAt": "",
       "durationSeconds": 68,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "4_ssS69zwAY",
-      "provider": "youtube",
-      "title": {
-        "zh": "Chiseled sandstone 17.399s",
-        "en": "Chiseled sandstone 17.399s"
-      },
-      "url": "https://www.youtube.com/watch?v=4_ssS69zwAY",
-      "coverUrl": "https://i.ytimg.com/vi/4_ssS69zwAY/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 290,
       "stats": {
         "views": null,
         "likes": null,
@@ -67,23 +50,6 @@
       "coverUrl": "https://i.ytimg.com/vi/TbSuU3FspKg/hqdefault.jpg",
       "publishedAt": "",
       "durationSeconds": 26,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "MeWJNIF-GIc",
-      "provider": "youtube",
-      "title": {
-        "zh": "Moss Block 6.094s",
-        "en": "Moss Block 6.094s"
-      },
-      "url": "https://www.youtube.com/watch?v=MeWJNIF-GIc",
-      "coverUrl": "https://i.ytimg.com/vi/MeWJNIF-GIc/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 0,
       "stats": {
         "views": null,
         "likes": null,
