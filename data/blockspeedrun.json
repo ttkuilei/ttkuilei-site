@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T16:48:18.296Z",
+  "syncedAt": "2026-12-23T17:20:58.997Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
@@ -118,6 +118,40 @@
       "coverUrl": "https://i.ytimg.com/vi/_uFJcP0Th_E/hqdefault.jpg",
       "publishedAt": "",
       "durationSeconds": 89,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "8s_cgb0h_mY",
+      "provider": "youtube",
+      "title": {
+        "zh": "Bucket of Tropical Fish 49.735s",
+        "en": "Bucket of Tropical Fish 49.735s"
+      },
+      "url": "https://www.youtube.com/watch?v=8s_cgb0h_mY",
+      "coverUrl": "https://i.ytimg.com/vi/8s_cgb0h_mY/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 87,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "cxzNYOdCnIQ",
+      "provider": "youtube",
+      "title": {
+        "zh": "Lodestone 4.694s",
+        "en": "Lodestone 4.694s"
+      },
+      "url": "https://www.youtube.com/watch?v=cxzNYOdCnIQ",
+      "coverUrl": "https://i.ytimg.com/vi/cxzNYOdCnIQ/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 48,
       "stats": {
         "views": null,
         "likes": null,
