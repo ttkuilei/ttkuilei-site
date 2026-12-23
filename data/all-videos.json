@@ -1,7 +1,45 @@
 {
-  "syncedAt": "2026-12-23T17:37:19.934Z",
+  "syncedAt": "2026-12-23T20:49:03.539Z",
   "sourceMode": "bilibili-public",
   "videos": [
+    {
+      "id": "BV1hmSHzWEGv",
+      "titleZh": "[WR]我的世界26.3固定种子35.7s获得潮涌核心",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": 80,
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5f128b934017aa9b28779675e087a05d41abf9bf.jpg",
+      "provider": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1hmSHzWEGv",
+      "title": {
+        "zh": "[WR]我的世界26.3固定种子35.7s获得潮涌核心"
+      },
+      "stats": {
+        "views": 59,
+        "likes": 8,
+        "danmaku": 0,
+        "favorites": 1,
+        "coins": 0
+      }
+    },
+    {
+      "id": "BV1hmSHzWEp3",
+      "titleZh": "[WR]我的世界26.3固定种子14.5s获得嗅探兽蛋",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": 53,
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1a2a82407cd1e78387584347a1eff410579d4acb.jpg",
+      "provider": "bilibili",
+      "url": "https://www.bilibili.com/video/BV1hmSHzWEp3",
+      "title": {
+        "zh": "[WR]我的世界26.3固定种子14.5s获得嗅探兽蛋"
+      },
+      "stats": {
+        "views": 55,
+        "likes": 6,
+        "danmaku": 0,
+        "favorites": 0,
+        "coins": 1
+      }
+    },
     {
       "id": "BV1uHUyz2E2j",
       "titleZh": "[26.3AA] 一天遇到两个被切的末地船",
@@ -14,7 +52,7 @@
         "zh": "[26.3AA] 一天遇到两个被切的末地船"
       },
       "stats": {
-        "views": 424,
+        "views": 426,
         "likes": 25,
         "danmaku": 0,
         "favorites": 2,
@@ -52,7 +90,7 @@
         "zh": "[WR]26.4全进度速通首通7:13:53（纯原版无mod）"
       },
       "stats": {
-        "views": 953,
+        "views": 954,
         "likes": 57,
         "danmaku": 11,
         "favorites": 27,
@@ -90,7 +128,7 @@
         "zh": "随机种子12s繁殖出棕色熊猫"
       },
       "stats": {
-        "views": 495,
+        "views": 497,
         "likes": 26,
         "danmaku": 0,
         "favorites": 3,
@@ -109,7 +147,7 @@
         "zh": "随机种子43.899s填满物品栏，中国第一世界第三"
       },
       "stats": {
-        "views": 3851,
+        "views": 3858,
         "likes": 140,
         "danmaku": 0,
         "favorites": 10,
@@ -128,7 +166,7 @@
         "zh": "随机种子1m24s驯服最稀有的条纹狼"
       },
       "stats": {
-        "views": 1689,
+        "views": 1697,
         "likes": 59,
         "danmaku": 3,
         "favorites": 6,
@@ -147,8 +185,8 @@
         "zh": "这些我的世界速通切片能让你不再坠机"
       },
       "stats": {
-        "views": 1246,
-        "likes": 97,
+        "views": 1249,
+        "likes": 98,
         "danmaku": 15,
         "favorites": 18,
         "coins": 15
@@ -166,7 +204,7 @@
         "zh": "随机种子2m22s获得最新进度“坏了”"
       },
       "stats": {
-        "views": 3625,
+        "views": 3629,
         "likes": 137,
         "danmaku": 7,
         "favorites": 12,
@@ -223,7 +261,7 @@
         "zh": "[\"AA\"] 我的世界26.3随机种子50.2s获得全部3种苹果"
       },
       "stats": {
-        "views": 752,
+        "views": 753,
         "likes": 28,
         "danmaku": 1,
         "favorites": 1,
@@ -261,7 +299,7 @@
         "zh": "我的世界26.3随机种子14.9s获得0耐久三叉戟"
       },
       "stats": {
-        "views": 676,
+        "views": 677,
         "likes": 33,
         "danmaku": 0,
         "favorites": 4,
@@ -299,8 +337,8 @@
         "zh": "这些我的世界切片看了不烧心"
       },
       "stats": {
-        "views": 8427,
-        "likes": 439,
+        "views": 8431,
+        "likes": 440,
         "danmaku": 52,
         "favorites": 116,
         "coins": 39
@@ -318,7 +356,7 @@
         "zh": "我的世界26.3随机种子6.7s获得钻石，2m44s音乐之声"
       },
       "stats": {
-        "views": 780,
+        "views": 781,
         "likes": 25,
         "danmaku": 0,
         "favorites": 2,
@@ -546,8 +584,8 @@
         "zh": "这些速通切片能让你拍案叫绝"
       },
       "stats": {
-        "views": 7160,
-        "likes": 273,
+        "views": 7164,
+        "likes": 274,
         "danmaku": 68,
         "favorites": 61,
         "coins": 26
@@ -641,7 +679,7 @@
         "zh": "这些速通切片能让你脑干出走"
       },
       "stats": {
-        "views": 66270,
+        "views": 66274,
         "likes": 2111,
         "danmaku": 206,
         "favorites": 704,
@@ -869,7 +907,7 @@
         "zh": "我的世界随机种子2:50获得向导盔甲纹饰"
       },
       "stats": {
-        "views": 301,
+        "views": 303,
         "likes": 19,
         "danmaku": 1,
         "favorites": 1,
@@ -1306,7 +1344,7 @@
         "zh": "【速通切片】 这歌有力气"
       },
       "stats": {
-        "views": 5418,
+        "views": 5419,
         "likes": 225,
         "danmaku": 9,
         "favorites": 26,
@@ -1401,7 +1439,7 @@
         "zh": "我的世界随机种子2m44s探古寻源"
       },
       "stats": {
-        "views": 157,
+        "views": 158,
         "likes": 7,
         "danmaku": 0,
         "favorites": 1,

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T19:48:13.291Z",
+  "syncedAt": "2026-12-23T20:48:19.873Z",
   "sourceMode": "bilibili-hydrated",
   "memberships": {
     "clips-mystery": [
@@ -1342,7 +1342,7 @@
       "durationSeconds": 215,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/940f12f9a1bb5ab40da52a4f30551ee726cf1848.jpg",
       "stats": {
-        "views": 3856,
+        "views": 3858,
         "likes": 140,
         "danmaku": 0,
         "favorites": 10,
@@ -2714,8 +2714,8 @@
       "durationSeconds": 281,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9bdb2144e012ebbbe85b2b52b2d9f36523ef3475.jpg",
       "stats": {
-        "views": 7162,
-        "likes": 273,
+        "views": 7164,
+        "likes": 274,
         "danmaku": 68,
         "favorites": 61,
         "coins": 26
