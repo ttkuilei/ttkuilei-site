@@ -1,0 +1,111 @@
+{
+  "syncedAt": "2026-12-23T15:50:41.594Z",
+  "playlistId": "PLRhEK5493k2M",
+  "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
+  "siteUrl": "https://blockspeedrun.com/",
+  "title": "Blockspeedrun",
+  "videos": [
+    {
+      "id": "8fhSvHUONIk",
+      "provider": "youtube",
+      "title": {
+        "zh": "Yellow Concrete Slab 40.784s Weekly Challenge",
+        "en": "Yellow Concrete Slab 40.784s Weekly Challenge"
+      },
+      "url": "https://www.youtube.com/watch?v=8fhSvHUONIk",
+      "coverUrl": "https://i.ytimg.com/vi/8fhSvHUONIk/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 68,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "4_ssS69zwAY",
+      "provider": "youtube",
+      "title": {
+        "zh": "Chiseled sandstone 17.399s",
+        "en": "Chiseled sandstone 17.399s"
+      },
+      "url": "https://www.youtube.com/watch?v=4_ssS69zwAY",
+      "coverUrl": "https://i.ytimg.com/vi/4_ssS69zwAY/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 290,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "UR6kVt-6AVE",
+      "provider": "youtube",
+      "title": {
+        "zh": "Straw bed 4.508s Bundle 5.592s White Candle 5.997s Uncraftable Potion 9.299s and so on",
+        "en": "Straw bed 4.508s Bundle 5.592s White Candle 5.997s Uncraftable Potion 9.299s and so on"
+      },
+      "url": "https://www.youtube.com/watch?v=UR6kVt-6AVE",
+      "coverUrl": "https://i.ytimg.com/vi/UR6kVt-6AVE/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 73,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "TbSuU3FspKg",
+      "provider": "youtube",
+      "title": {
+        "zh": "Mangrove Propagule 3.589s",
+        "en": "Mangrove Propagule 3.589s"
+      },
+      "url": "https://www.youtube.com/watch?v=TbSuU3FspKg",
+      "coverUrl": "https://i.ytimg.com/vi/TbSuU3FspKg/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 26,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "MeWJNIF-GIc",
+      "provider": "youtube",
+      "title": {
+        "zh": "Moss Block 6.094s",
+        "en": "Moss Block 6.094s"
+      },
+      "url": "https://www.youtube.com/watch?v=MeWJNIF-GIc",
+      "coverUrl": "https://i.ytimg.com/vi/MeWJNIF-GIc/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 0,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "D0y9u3UCkFc",
+      "provider": "youtube",
+      "title": {
+        "zh": "Sniffer Egg 14.592s (Set Seed)",
+        "en": "Sniffer Egg 14.592s (Set Seed)"
+      },
+      "url": "https://www.youtube.com/watch?v=D0y9u3UCkFc",
+      "coverUrl": "https://i.ytimg.com/vi/D0y9u3UCkFc/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 53,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    }
+  ]
+}

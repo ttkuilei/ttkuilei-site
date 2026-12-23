@@ -54,6 +54,22 @@ test("hidden videos stay out of collections and all videos, and series names are
         ]
       },
       "leaderboard.json": { runs: [], verifiableRuns: [] },
+      "blockspeedrun.json": {
+        syncedAt: "2026-12-17T00:00:00.000Z",
+        siteUrl: "https://blockspeedrun.com/",
+        playlistUrl: "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
+        title: "Blockspeedrun",
+        videos: [{
+          id: "yt123456789",
+          provider: "youtube",
+          title: { zh: "测试视频", en: "Test Video" },
+          url: "https://www.youtube.com/watch?v=yt123456789",
+          coverUrl: "https://i.ytimg.com/vi/yt123456789/hqdefault.jpg",
+          publishedAt: "",
+          durationSeconds: 68,
+          stats: { views: null, likes: null, danmaku: null }
+        }]
+      },
       "sync-state.json": { updatedAt: "2026-12-17T00:00:00.000Z" }
     };
     await Promise.all(Object.entries(files).map(([name, value]) => writeFile(path.join(root, "data", name), JSON.stringify(value))));
@@ -81,6 +97,11 @@ test("hidden videos stay out of collections and all videos, and series names are
       return match ? [match[1], match[2]] : null;
     };
     assert.deepEqual(visible(home), visible(html));
+    const projects = renderPage(content, "zh", "projects");
+    assert.match(projects, /data-project-tab="blockspeedrun"/);
+    assert.match(projects, /官网地址：<a href="https:\/\/blockspeedrun\.com\/"/);
+    assert.match(projects, /https:\/\/www\.youtube\.com\/watch\?v=yt123456789/);
+    assert.match(projects, /1:08/);
   } finally {
     await rm(root, { recursive: true, force: true });
   }

@@ -35,7 +35,7 @@ const TEXT = {
     profile: "Bilibili", light: "Light", dark: "Dark", language: "中文",
     home: "Home", runs: "PB Graphs", collections: "Collections", videos: "All Videos", projects: "Other Categories", leaderboard: "AA Leaderboard",
     runsNote: "PB progression for AA and Any%.",
-    collectionsNote: "Every Bilibili collection and series, in its original order.", projectsNote: "Some miscellaneous categories, mostly made while resetting runs.",
+    collectionsNote: "Every Bilibili collection and series, in its original order.", projectsNote: "Some miscellaneous categories, mostly gotten through resetting runs.",
     clips: "Speedrun clips", clipsNote: "Speedrun clips from Bilibili, newest first.",
     videosNote: "Every Bilibili upload, sortable by time, views or likes. Engagement data refreshes automatically.",
     boardNote: "A community-maintained 1.21+ AA RSG board. Results are not official.",
@@ -128,7 +128,16 @@ function videoDate(video, locale) { return date(video.publishedAt, locale, true)
 function cover(video) {
   return video.coverUrl
     ? `<span class="thumb"><img src="${a(video.coverUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer"></span>`
-    : `<span class="thumb thumb--empty" aria-hidden="true"><small>BILIBILI</small><b>${a(video.id)}</b></span>`;
+    : `<span class="thumb thumb--empty" aria-hidden="true"><small>${a(video.provider === "youtube" ? "YOUTUBE" : "BILIBILI")}</small><b>${a(video.id)}</b></span>`;
+}
+
+function playlistVideoRow(video, locale) {
+  const duration = Number(video.durationSeconds) > 0 ? `<span>${a(formatDuration(Number(video.durationSeconds)))}</span>` : "";
+  return `<article class="video-row" data-youtube-video-id="${a(video.id)}">
+    <a href="${a(video.url)}" target="_blank" rel="noopener noreferrer" tabindex="-1">${cover(video)}</a>
+    <div class="video-main"><a class="video-title" href="${a(video.url)}" target="_blank" rel="noopener noreferrer">${a(video.title[locale] || video.title.zh)}</a><div class="video-sub">${duration}<span>YouTube</span></div></div>
+    <div class="video-stats"><span class="muted">${a(locale === "zh" ? "打开视频" : "Open video")} ${icon("external")}</span></div>
+  </article>`;
 }
 function videoRow(video, locale, collection = null, originalOrder = null) {
   const t = TEXT[locale];
@@ -229,7 +238,13 @@ function projectsPage(content, locale) {
   }).join("");
   const smallLabel = locale === "zh" ? "小项目" : "Miscellaneous";
   const bacNote = locale === "zh" ? "BlazeandCave's数据包单人/合作速通纪录。" : "BlazeandCave's datapack solo and co-op speedrun records.";
-  return `<div class="shell content project-content"><div class="project-tabs" role="tablist"><button type="button" role="tab" id="project-tab-small" aria-controls="project-panel-small" aria-selected="true" data-project-tab="small">${a(smallLabel)}</button><button type="button" role="tab" id="project-tab-bac" aria-controls="project-panel-bac" aria-selected="false" data-project-tab="bac">BAC</button></div><section id="project-panel-small" role="tabpanel" aria-labelledby="project-tab-small" data-project-panel="small"><p class="project-tab-note">${a(t.projectsNote)}</p><div class="collection-videos">${projectRows.map((row) => videoRow(row.video, locale)).join("")}</div></section><section id="project-panel-bac" role="tabpanel" aria-labelledby="project-tab-bac" data-project-panel="bac" hidden><p class="project-tab-note">${a(bacNote)}</p><div class="bac-grid">${bacCards}</div></section></div>`;
+  const blockSpeedrun = content.blockSpeedrun || { siteUrl: "https://blockspeedrun.com/", videos: [] };
+  const blockSpeedrunSite = blockSpeedrun.siteUrl || "https://blockspeedrun.com/";
+  const blockSpeedrunNote = locale === "zh"
+    ? `官网地址：<a href="${a(blockSpeedrunSite)}" target="_blank" rel="noopener noreferrer">${a(blockSpeedrunSite)}</a>`
+    : `Official website: <a href="${a(blockSpeedrunSite)}" target="_blank" rel="noopener noreferrer">${a(blockSpeedrunSite)}</a>`;
+  const blockSpeedrunRows = (blockSpeedrun.videos || []).map((video) => playlistVideoRow(video, locale)).join("");
+  return `<div class="shell content project-content"><div class="project-tabs" role="tablist"><button type="button" role="tab" id="project-tab-small" aria-controls="project-panel-small" aria-selected="true" data-project-tab="small">${a(smallLabel)}</button><button type="button" role="tab" id="project-tab-bac" aria-controls="project-panel-bac" aria-selected="false" data-project-tab="bac">BAC</button><button type="button" role="tab" id="project-tab-blockspeedrun" aria-controls="project-panel-blockspeedrun" aria-selected="false" data-project-tab="blockspeedrun">BlockSpeedrun</button></div><section id="project-panel-small" role="tabpanel" aria-labelledby="project-tab-small" data-project-panel="small"><p class="project-tab-note">${a(t.projectsNote)}</p><div class="collection-videos">${projectRows.map((row) => videoRow(row.video, locale)).join("")}</div></section><section id="project-panel-bac" role="tabpanel" aria-labelledby="project-tab-bac" data-project-panel="bac" hidden><p class="project-tab-note">${a(bacNote)}</p><div class="bac-grid">${bacCards}</div></section><section id="project-panel-blockspeedrun" role="tabpanel" aria-labelledby="project-tab-blockspeedrun" data-project-panel="blockspeedrun" hidden><p class="project-tab-note">${blockSpeedrunNote}</p><div class="collection-videos">${blockSpeedrunRows}</div></section></div>`;
 }
 
 function leaderboard(content, locale) {

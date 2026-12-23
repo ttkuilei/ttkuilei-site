@@ -345,7 +345,8 @@ if (projectTabs.length) {
     for (const panel of document.querySelectorAll("[data-project-panel]")) panel.hidden = panel.dataset.projectPanel !== name;
   };
   for (const tab of projectTabs) tab.addEventListener("click", () => activateProjectTab(tab.dataset.projectTab));
-  activateProjectTab(new URLSearchParams(location.search).get("tab") === "bac" ? "bac" : "small");
+  const requestedTab = new URLSearchParams(location.search).get("tab");
+  activateProjectTab(projectTabs.some((tab) => tab.dataset.projectTab === requestedTab) ? requestedTab : "small");
 }
 
 const boardRoot = document.querySelector("[data-board-groups]");

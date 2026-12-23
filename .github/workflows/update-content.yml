@@ -47,6 +47,9 @@ jobs:
       - name: Sync Twitch clips
         continue-on-error: true
         run: node scripts/sync-twitch.mjs
+      - name: Sync BlockSpeedrun YouTube playlist
+        continue-on-error: true
+        run: node scripts/sync-youtube-playlist.mjs
       - name: Verify updated snapshot
         run: |
           node --test tests/*.test.mjs

@@ -17,9 +17,17 @@ export async function loadContent(root) {
     json(root, "data/leaderboard.json"),
     json(root, "data/sync-state.json")
   ]);
-  const [allVideoData, twitchData] = await Promise.all([
+  const [allVideoData, twitchData, blockSpeedrun] = await Promise.all([
     readFile(path.join(root, "data/all-videos.json"), "utf8").then(JSON.parse).catch(() => null),
-    json(root, "data/twitch-clips.json").catch(() => ({ syncedAt: null, clips: [] }))
+    json(root, "data/twitch-clips.json").catch(() => ({ syncedAt: null, clips: [] })),
+    json(root, "data/blockspeedrun.json").catch(() => ({
+      syncedAt: null,
+      playlistId: "PLRhEK5493k2M",
+      playlistUrl: "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
+      siteUrl: "https://blockspeedrun.com/",
+      title: "Blockspeedrun",
+      videos: []
+    }))
   ]);
   const issues = [];
   const seen = new Set();
@@ -93,6 +101,7 @@ export async function loadContent(root) {
     hiddenVideoIds,
     allVideosSyncedAt: allVideoData?.syncedAt || videoData.syncedAt,
     twitchClips: twitchData,
+    blockSpeedrun,
     byVideoId: Object.fromEntries(byId),
     memberships,
     videosSyncedAt: videoData.syncedAt,

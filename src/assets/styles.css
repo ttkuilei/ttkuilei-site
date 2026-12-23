@@ -268,7 +268,7 @@ td a { color: var(--accent); font-family: var(--mono); }
 .video-sorts { display: flex; flex-wrap: wrap; gap: 9px; }
 .video-sorts label { display: grid; gap: 4px; color: var(--muted); font-size: .62rem; font-weight: 700; text-transform: uppercase; }
 .video-sorts select { min-width: 118px; height: 36px; padding: 0 28px 0 9px; color: var(--text); background: var(--surface); border: 1px solid var(--line-strong); border-radius: 7px; font-size: .76rem; text-transform: none; }
-.project-tabs { display: inline-flex; gap: 3px; margin-bottom: 18px; padding: 3px; background: var(--surface-2); border-radius: 9px; }
+.project-tabs { display: inline-flex; flex-wrap: wrap; gap: 3px; margin-bottom: 18px; padding: 3px; background: var(--surface-2); border-radius: 9px; }
 .project-tabs button { min-height: 35px; padding: 7px 18px; color: var(--muted); background: transparent; border: 0; border-radius: 7px; font-size: .8rem; font-weight: 700; }
 .project-tabs button[aria-selected="true"] { color: var(--text); background: var(--surface); box-shadow: 0 2px 7px #0002; }
 .project-tab-note { margin: -5px 2px 16px; color: var(--muted); font-size: .86rem; }
