@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T20:48:19.873Z",
+  "syncedAt": "2026-12-23T21:48:25.287Z",
   "sourceMode": "bilibili-hydrated",
   "memberships": {
     "clips-mystery": [
@@ -1342,7 +1342,7 @@
       "durationSeconds": 215,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/940f12f9a1bb5ab40da52a4f30551ee726cf1848.jpg",
       "stats": {
-        "views": 3858,
+        "views": 3860,
         "likes": 140,
         "danmaku": 0,
         "favorites": 10,
@@ -1370,7 +1370,7 @@
       "durationSeconds": 223,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e58e15e6a35f34dbf125162a4bca83fbbca70bc.jpg",
       "stats": {
-        "views": 1697,
+        "views": 1698,
         "likes": 59,
         "danmaku": 3,
         "favorites": 6,
@@ -2700,7 +2700,7 @@
       "durationSeconds": 271,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e96fa28a6e429ab0ecd4e3c5bcc98ce62ae7e30.jpg",
       "stats": {
-        "views": 66274,
+        "views": 66275,
         "likes": 2111,
         "danmaku": 206,
         "favorites": 704,
@@ -4118,6 +4118,34 @@
         "likes": 25,
         "danmaku": 0,
         "favorites": 2,
+        "coins": 1
+      }
+    },
+    "BV1hmSHzWEGv": {
+      "id": "BV1hmSHzWEGv",
+      "titleZh": "[WR]我的世界26.3固定种子35.7s获得潮涌核心",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": 80,
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5f128b934017aa9b28779675e087a05d41abf9bf.jpg",
+      "stats": {
+        "views": 70,
+        "likes": 9,
+        "danmaku": 0,
+        "favorites": 2,
+        "coins": 0
+      }
+    },
+    "BV1hmSHzWEp3": {
+      "id": "BV1hmSHzWEp3",
+      "titleZh": "[WR]我的世界26.3固定种子14.5s获得嗅探兽蛋",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": 53,
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1a2a82407cd1e78387584347a1eff410579d4acb.jpg",
+      "stats": {
+        "views": 64,
+        "likes": 6,
+        "danmaku": 0,
+        "favorites": 0,
         "coins": 1
       }
     }
