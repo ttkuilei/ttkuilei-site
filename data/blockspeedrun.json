@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-24T15:48:57.738Z",
+  "syncedAt": "2026-12-24T16:48:17.619Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
@@ -252,6 +252,74 @@
       },
       "url": "https://www.youtube.com/watch?v=fEeM9fS7kfQ",
       "coverUrl": "https://i.ytimg.com/vi/fEeM9fS7kfQ/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 50,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "VdESPZaDJDQ",
+      "provider": "youtube",
+      "title": {
+        "zh": "Shelf Mushroom 1.141s",
+        "en": "Shelf Mushroom 1.141s"
+      },
+      "url": "https://www.youtube.com/watch?v=VdESPZaDJDQ",
+      "coverUrl": "https://i.ytimg.com/vi/VdESPZaDJDQ/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 30,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "7p6yibVfLcA",
+      "provider": "youtube",
+      "title": {
+        "zh": "Carved Pumpkin 3.084s Goat Horn 15.320s Vines 19.260s Fern 26.503s",
+        "en": "Carved Pumpkin 3.084s Goat Horn 15.320s Vines 19.260s Fern 26.503s"
+      },
+      "url": "https://www.youtube.com/watch?v=7p6yibVfLcA",
+      "coverUrl": "https://i.ytimg.com/vi/7p6yibVfLcA/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 86,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "CQ1Ey9RP0mI",
+      "provider": "youtube",
+      "title": {
+        "zh": "Pale Moss Carpet 0.948s Pale Moss Block 1.398s Pale Oak Sapling 4.144s",
+        "en": "Pale Moss Carpet 0.948s Pale Moss Block 1.398s Pale Oak Sapling 4.144s"
+      },
+      "url": "https://www.youtube.com/watch?v=CQ1Ey9RP0mI",
+      "coverUrl": "https://i.ytimg.com/vi/CQ1Ey9RP0mI/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 42,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "2HJiSQ5twBI",
+      "provider": "youtube",
+      "title": {
+        "zh": "Arrow 8.897s Lead 9.047s Copper leggings 9.447s Copper Boots 10.498s Bow 11.647s Cobweb 12.847s",
+        "en": "Arrow 8.897s Lead 9.047s Copper leggings 9.447s Copper Boots 10.498s Bow 11.647s Cobweb 12.847s"
+      },
+      "url": "https://www.youtube.com/watch?v=2HJiSQ5twBI",
+      "coverUrl": "https://i.ytimg.com/vi/2HJiSQ5twBI/hqdefault.jpg",
       "publishedAt": "",
       "durationSeconds": 50,
       "stats": {
