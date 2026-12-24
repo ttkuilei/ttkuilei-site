@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-24T14:48:28.128Z",
+  "syncedAt": "2026-12-24T15:48:57.738Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
@@ -220,6 +220,40 @@
       "coverUrl": "https://i.ytimg.com/vi/k5ghPQoYlVo/hqdefault.jpg",
       "publishedAt": "",
       "durationSeconds": 59,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "KampsK1p4oU",
+      "provider": "youtube",
+      "title": {
+        "zh": "Raw Rabbit 6.426s",
+        "en": "Raw Rabbit 6.426s"
+      },
+      "url": "https://www.youtube.com/watch?v=KampsK1p4oU",
+      "coverUrl": "https://i.ytimg.com/vi/KampsK1p4oU/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 26,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "fEeM9fS7kfQ",
+      "provider": "youtube",
+      "title": {
+        "zh": "Raw Mutton 2.371s Black Wool 4.227s",
+        "en": "Raw Mutton 2.371s Black Wool 4.227s"
+      },
+      "url": "https://www.youtube.com/watch?v=fEeM9fS7kfQ",
+      "coverUrl": "https://i.ytimg.com/vi/fEeM9fS7kfQ/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 50,
       "stats": {
         "views": null,
         "likes": null,
