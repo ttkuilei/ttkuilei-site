@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-24T13:48:17.188Z",
+  "syncedAt": "2026-12-24T14:48:28.128Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
@@ -169,6 +169,57 @@
       "coverUrl": "https://i.ytimg.com/vi/cxzNYOdCnIQ/hqdefault.jpg",
       "publishedAt": "",
       "durationSeconds": 48,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "CzXGllCc9bM",
+      "provider": "youtube",
+      "title": {
+        "zh": "Iron Spear 7.318s",
+        "en": "Iron Spear 7.318s"
+      },
+      "url": "https://www.youtube.com/watch?v=CzXGllCc9bM",
+      "coverUrl": "https://i.ytimg.com/vi/CzXGllCc9bM/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 65,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "vHwsb0opO6w",
+      "provider": "youtube",
+      "title": {
+        "zh": "Exposed Copper 1:59.254",
+        "en": "Exposed Copper 1:59.254"
+      },
+      "url": "https://www.youtube.com/watch?v=vHwsb0opO6w",
+      "coverUrl": "https://i.ytimg.com/vi/vHwsb0opO6w/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 232,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "k5ghPQoYlVo",
+      "provider": "youtube",
+      "title": {
+        "zh": "Yellow Concrete Slab 27.178s (Set Seed) Weekly Challenge",
+        "en": "Yellow Concrete Slab 27.178s (Set Seed) Weekly Challenge"
+      },
+      "url": "https://www.youtube.com/watch?v=k5ghPQoYlVo",
+      "coverUrl": "https://i.ytimg.com/vi/k5ghPQoYlVo/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 59,
       "stats": {
         "views": null,
         "likes": null,
