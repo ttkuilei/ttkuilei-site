@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-25T14:48:23.339Z",
+  "syncedAt": "2026-12-25T15:49:02.168Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
@@ -322,6 +322,23 @@
       "coverUrl": "https://i.ytimg.com/vi/2HJiSQ5twBI/hqdefault.jpg",
       "publishedAt": "",
       "durationSeconds": 50,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "o1yk74-WHmw",
+      "provider": "youtube",
+      "title": {
+        "zh": "Woodland Mansion Map 18.201s",
+        "en": "Woodland Mansion Map 18.201s"
+      },
+      "url": "https://www.youtube.com/watch?v=o1yk74-WHmw",
+      "coverUrl": "https://i.ytimg.com/vi/o1yk74-WHmw/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 157,
       "stats": {
         "views": null,
         "likes": null,
