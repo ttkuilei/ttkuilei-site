@@ -1,7 +1,7 @@
 import { writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { extractYoutubePlaylistVideos, findYoutubeContinuationToken, parseYoutubeInitialData, youtubePlaylistTitle } from "./lib/youtube-playlist.mjs";
+import { extractYoutubePlaylistVideos, findYoutubeContinuationToken, parseYoutubeInitialData, youtubePlaylistCount, youtubePlaylistTitle } from "./lib/youtube-playlist.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const playlistId = "PLRhEK5493k2M";
@@ -23,43 +23,64 @@ async function oembedVideo(id) {
   return response.json().catch(() => ({}));
 }
 
-async function run() {
-  let title = "";
+async function fetchWebPlaylist(url) {
+  const response = await fetch(url, { headers, signal: AbortSignal.timeout(30_000) });
+  if (!response.ok) throw new Error(`YouTube 播放列表 HTTP ${response.status}`);
+  const data = parseYoutubeInitialData(await response.text());
+  return {
+    title: youtubePlaylistTitle(data),
+    total: youtubePlaylistCount(data),
+    items: extractYoutubePlaylistVideos(data)
+  };
+}
+
+async function fetchAndroidPlaylist() {
+  const browse = async (payload) => {
+    const response = await fetch("https://www.youtube.com/youtubei/v1/browse?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8&prettyPrint=false", {
+      method: "POST",
+      headers: androidHeaders,
+      body: JSON.stringify({ context: { client: ANDROID_CLIENT }, ...payload }),
+      signal: AbortSignal.timeout(30_000)
+    });
+    if (!response.ok) throw new Error(`YouTube InnerTube HTTP ${response.status}`);
+    return response.json();
+  };
+  let data = await browse({ browseId: `VL${playlistId}` });
+  const title = youtubePlaylistTitle(data);
+  const total = youtubePlaylistCount(data);
   const items = [];
-  try {
-    const browse = async (payload) => {
-      const response = await fetch("https://www.youtube.com/youtubei/v1/browse?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8&prettyPrint=false", {
-        method: "POST",
-        headers: androidHeaders,
-        body: JSON.stringify({ context: { client: ANDROID_CLIENT }, ...payload }),
-        signal: AbortSignal.timeout(30_000)
-      });
-      if (!response.ok) throw new Error(`YouTube InnerTube HTTP ${response.status}`);
-      return response.json();
-    };
-    let data = await browse({ browseId: `VL${playlistId}` });
-    title = youtubePlaylistTitle(data);
-    for (let page = 0; page < 20; page += 1) {
-      const pageItems = extractYoutubePlaylistVideos(data);
-      const known = new Set(items.map((item) => item.id));
-      items.push(...pageItems.filter((item) => !known.has(item.id)));
-      const continuation = findYoutubeContinuationToken(data);
-      if (!continuation) break;
-      data = await browse({ continuation });
+  for (let page = 0; page < 20; page += 1) {
+    const known = new Set(items.map((item) => item.id));
+    items.push(...extractYoutubePlaylistVideos(data).filter((item) => !known.has(item.id)));
+    const continuation = findYoutubeContinuationToken(data);
+    if (!continuation) break;
+    data = await browse({ continuation });
+  }
+  return { title, total, items };
+}
+
+async function run() {
+  const candidates = [
+    () => fetchWebPlaylist(`${playlistUrl}&hl=en&gl=US`),
+    () => fetchWebPlaylist(`${playlistUrl}&hl=en&gl=US&disable_polymer=1`),
+    fetchAndroidPlaylist
+  ];
+  let best = { title: "", total: 0, items: [] };
+  for (const load of candidates) {
+    try {
+      const candidate = await load();
+      if (candidate.items.length > best.items.length) best = candidate;
+      if (best.total && best.items.length >= best.total) break;
+    } catch (error) {
+      console.warn(`[warning] YouTube 播放列表来源失败：${error.message}`);
     }
-  } catch (error) {
-    console.warn(`[warning] InnerTube 播放列表请求失败，回退网页解析：${error.message}`);
   }
-  if (!items.length) {
-    const response = await fetch(`${playlistUrl}&hl=en&gl=US`, { headers, signal: AbortSignal.timeout(30_000) });
-    if (!response.ok) throw new Error(`YouTube 播放列表 HTTP ${response.status}`);
-    const data = parseYoutubeInitialData(await response.text());
-    title = youtubePlaylistTitle(data);
-    items.push(...extractYoutubePlaylistVideos(data));
+  if (!best.items.length) throw new Error("没有解析到 YouTube 播放列表视频");
+  if (best.total && best.items.length < best.total) {
+    console.warn(`[warning] 播放列表标注 ${best.total} 条，目前解析到 ${best.items.length} 条`);
   }
-  if (!items.length) throw new Error("没有解析到 YouTube 播放列表视频");
   const videos = [];
-  for (const item of items) {
+  for (const item of best.items) {
     let title = item.title;
     let coverUrl = item.coverUrl;
     if (!title || /^\[(?:Deleted video|Private video|Unavailable video)\]$/i.test(title)) {
@@ -78,12 +99,13 @@ async function run() {
       stats: { views: null, likes: null, danmaku: null }
     });
   }
+  videos.reverse();
   const output = {
     syncedAt: new Date().toISOString(),
     playlistId,
     playlistUrl,
     siteUrl,
-    title: title || "Blockspeedrun",
+    title: best.title || "Blockspeedrun",
     videos
   };
   await writeFile(path.join(root, "data/blockspeedrun.json"), `${JSON.stringify(output, null, 2)}\n`);

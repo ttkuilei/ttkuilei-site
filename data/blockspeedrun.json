@@ -1,21 +1,21 @@
 {
-  "syncedAt": "2026-12-23T17:37:20.842Z",
+  "syncedAt": "2026-12-26T11:47:06.699Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
   "title": "Blockspeedrun",
   "videos": [
     {
-      "id": "8fhSvHUONIk",
+      "id": "_Do1LQpvcIY",
       "provider": "youtube",
       "title": {
-        "zh": "Yellow Concrete Slab 40.784s Weekly Challenge",
-        "en": "Yellow Concrete Slab 40.784s Weekly Challenge"
+        "zh": "Sniffer Egg 4:18.884 Pitcher Plant 55:58:153 Torchflower 58:10:835 Little Sniffs 1:04:59.721",
+        "en": "Sniffer Egg 4:18.884 Pitcher Plant 55:58:153 Torchflower 58:10:835 Little Sniffs 1:04:59.721"
       },
-      "url": "https://www.youtube.com/watch?v=8fhSvHUONIk",
-      "coverUrl": "https://i.ytimg.com/vi/8fhSvHUONIk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_Do1LQpvcIY",
+      "coverUrl": "https://i.ytimg.com/vi/_Do1LQpvcIY/hqdefault.jpg",
       "publishedAt": "",
-      "durationSeconds": 68,
+      "durationSeconds": 4081,
       "stats": {
         "views": null,
         "likes": null,
@@ -23,16 +23,16 @@
       }
     },
     {
-      "id": "4_ssS69zwAY",
+      "id": "htOXhJUsa1w",
       "provider": "youtube",
       "title": {
-        "zh": "Chiseled sandstone 17.399s",
-        "en": "Chiseled sandstone 17.399s"
+        "zh": "Bounce Disc 2:11.882",
+        "en": "Bounce Disc 2:11.882"
       },
-      "url": "https://www.youtube.com/watch?v=4_ssS69zwAY",
-      "coverUrl": "https://i.ytimg.com/vi/4_ssS69zwAY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=htOXhJUsa1w",
+      "coverUrl": "https://i.ytimg.com/vi/htOXhJUsa1w/hqdefault.jpg",
       "publishedAt": "",
-      "durationSeconds": 290,
+      "durationSeconds": 202,
       "stats": {
         "views": null,
         "likes": null,
@@ -40,16 +40,16 @@
       }
     },
     {
-      "id": "UR6kVt-6AVE",
+      "id": "RCJ1jFyxzQc",
       "provider": "youtube",
       "title": {
-        "zh": "Straw bed 4.508s Bundle 5.592s White Candle 5.997s Uncraftable Potion 9.299s and so on",
-        "en": "Straw bed 4.508s Bundle 5.592s White Candle 5.997s Uncraftable Potion 9.299s and so on"
+        "zh": "Azalea 1.244s Flowering Azalea 1.791s",
+        "en": "Azalea 1.244s Flowering Azalea 1.791s"
       },
-      "url": "https://www.youtube.com/watch?v=UR6kVt-6AVE",
-      "coverUrl": "https://i.ytimg.com/vi/UR6kVt-6AVE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=RCJ1jFyxzQc",
+      "coverUrl": "https://i.ytimg.com/vi/RCJ1jFyxzQc/hqdefault.jpg",
       "publishedAt": "",
-      "durationSeconds": 73,
+      "durationSeconds": 88,
       "stats": {
         "views": null,
         "likes": null,
@@ -57,16 +57,16 @@
       }
     },
     {
-      "id": "TbSuU3FspKg",
+      "id": "o1yk74-WHmw",
       "provider": "youtube",
       "title": {
-        "zh": "Mangrove Propagule 3.589s",
-        "en": "Mangrove Propagule 3.589s"
+        "zh": "Woodland Mansion Map 18.201s",
+        "en": "Woodland Mansion Map 18.201s"
       },
-      "url": "https://www.youtube.com/watch?v=TbSuU3FspKg",
-      "coverUrl": "https://i.ytimg.com/vi/TbSuU3FspKg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=o1yk74-WHmw",
+      "coverUrl": "https://i.ytimg.com/vi/o1yk74-WHmw/hqdefault.jpg",
       "publishedAt": "",
-      "durationSeconds": 26,
+      "durationSeconds": 157,
       "stats": {
         "views": null,
         "likes": null,
@@ -74,14 +74,31 @@
       }
     },
     {
-      "id": "MeWJNIF-GIc",
+      "id": "2HJiSQ5twBI",
       "provider": "youtube",
       "title": {
-        "zh": "Moss Block 6.094s",
-        "en": "Moss Block 6.094s"
+        "zh": "Arrow 8.897s Lead 9.047s Copper leggings 9.447s Copper Boots 10.498s Bow 11.647s Cobweb 12.847s",
+        "en": "Arrow 8.897s Lead 9.047s Copper leggings 9.447s Copper Boots 10.498s Bow 11.647s Cobweb 12.847s"
       },
-      "url": "https://www.youtube.com/watch?v=MeWJNIF-GIc",
-      "coverUrl": "https://i.ytimg.com/vi/MeWJNIF-GIc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=2HJiSQ5twBI",
+      "coverUrl": "https://i.ytimg.com/vi/2HJiSQ5twBI/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 50,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "CQ1Ey9RP0mI",
+      "provider": "youtube",
+      "title": {
+        "zh": "Pale Moss Carpet 0.948s Pale Moss Block 1.398s Pale Oak Sapling 4.144s",
+        "en": "Pale Moss Carpet 0.948s Pale Moss Block 1.398s Pale Oak Sapling 4.144s"
+      },
+      "url": "https://www.youtube.com/watch?v=CQ1Ey9RP0mI",
+      "coverUrl": "https://i.ytimg.com/vi/CQ1Ey9RP0mI/hqdefault.jpg",
       "publishedAt": "",
       "durationSeconds": 42,
       "stats": {
@@ -91,16 +108,16 @@
       }
     },
     {
-      "id": "D0y9u3UCkFc",
+      "id": "7p6yibVfLcA",
       "provider": "youtube",
       "title": {
-        "zh": "Sniffer Egg 14.592s (Set Seed)",
-        "en": "Sniffer Egg 14.592s (Set Seed)"
+        "zh": "Carved Pumpkin 3.084s Goat Horn 15.320s Vines 19.260s Fern 26.503s",
+        "en": "Carved Pumpkin 3.084s Goat Horn 15.320s Vines 19.260s Fern 26.503s"
       },
-      "url": "https://www.youtube.com/watch?v=D0y9u3UCkFc",
-      "coverUrl": "https://i.ytimg.com/vi/D0y9u3UCkFc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7p6yibVfLcA",
+      "coverUrl": "https://i.ytimg.com/vi/7p6yibVfLcA/hqdefault.jpg",
       "publishedAt": "",
-      "durationSeconds": 53,
+      "durationSeconds": 86,
       "stats": {
         "views": null,
         "likes": null,
@@ -108,16 +125,16 @@
       }
     },
     {
-      "id": "gaBju2tMaEc",
+      "id": "VdESPZaDJDQ",
       "provider": "youtube",
       "title": {
-        "zh": "Conduit 35.773s (Set Seed)",
-        "en": "Conduit 35.773s (Set Seed)"
+        "zh": "Shelf Mushroom 1.141s",
+        "en": "Shelf Mushroom 1.141s"
       },
-      "url": "https://www.youtube.com/watch?v=gaBju2tMaEc",
-      "coverUrl": "https://i.ytimg.com/vi/gaBju2tMaEc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=VdESPZaDJDQ",
+      "coverUrl": "https://i.ytimg.com/vi/VdESPZaDJDQ/hqdefault.jpg",
       "publishedAt": "",
-      "durationSeconds": 80,
+      "durationSeconds": 30,
       "stats": {
         "views": null,
         "likes": null,
@@ -125,16 +142,101 @@
       }
     },
     {
-      "id": "_uFJcP0Th_E",
+      "id": "fEeM9fS7kfQ",
       "provider": "youtube",
       "title": {
-        "zh": "Abandoned Camp Map 11.292s Bone 11.542s Glass Bottle 11.843s Copper Leggings 13.982s and so on",
-        "en": "Abandoned Camp Map 11.292s Bone 11.542s Glass Bottle 11.843s Copper Leggings 13.982s and so on"
+        "zh": "Raw Mutton 2.371s Black Wool 4.227s",
+        "en": "Raw Mutton 2.371s Black Wool 4.227s"
       },
-      "url": "https://www.youtube.com/watch?v=_uFJcP0Th_E",
-      "coverUrl": "https://i.ytimg.com/vi/_uFJcP0Th_E/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=fEeM9fS7kfQ",
+      "coverUrl": "https://i.ytimg.com/vi/fEeM9fS7kfQ/hqdefault.jpg",
       "publishedAt": "",
-      "durationSeconds": 89,
+      "durationSeconds": 50,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "KampsK1p4oU",
+      "provider": "youtube",
+      "title": {
+        "zh": "Raw Rabbit 6.426s",
+        "en": "Raw Rabbit 6.426s"
+      },
+      "url": "https://www.youtube.com/watch?v=KampsK1p4oU",
+      "coverUrl": "https://i.ytimg.com/vi/KampsK1p4oU/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 26,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "k5ghPQoYlVo",
+      "provider": "youtube",
+      "title": {
+        "zh": "Yellow Concrete Slab 27.178s (Set Seed) Weekly Challenge",
+        "en": "Yellow Concrete Slab 27.178s (Set Seed) Weekly Challenge"
+      },
+      "url": "https://www.youtube.com/watch?v=k5ghPQoYlVo",
+      "coverUrl": "https://i.ytimg.com/vi/k5ghPQoYlVo/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 59,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "vHwsb0opO6w",
+      "provider": "youtube",
+      "title": {
+        "zh": "Exposed Copper 1:59.254",
+        "en": "Exposed Copper 1:59.254"
+      },
+      "url": "https://www.youtube.com/watch?v=vHwsb0opO6w",
+      "coverUrl": "https://i.ytimg.com/vi/vHwsb0opO6w/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 232,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "CzXGllCc9bM",
+      "provider": "youtube",
+      "title": {
+        "zh": "Iron Spear 7.318s",
+        "en": "Iron Spear 7.318s"
+      },
+      "url": "https://www.youtube.com/watch?v=CzXGllCc9bM",
+      "coverUrl": "https://i.ytimg.com/vi/CzXGllCc9bM/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 65,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "cxzNYOdCnIQ",
+      "provider": "youtube",
+      "title": {
+        "zh": "Lodestone 4.694s",
+        "en": "Lodestone 4.694s"
+      },
+      "url": "https://www.youtube.com/watch?v=cxzNYOdCnIQ",
+      "coverUrl": "https://i.ytimg.com/vi/cxzNYOdCnIQ/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 48,
       "stats": {
         "views": null,
         "likes": null,
@@ -159,16 +261,135 @@
       }
     },
     {
-      "id": "cxzNYOdCnIQ",
+      "id": "_uFJcP0Th_E",
       "provider": "youtube",
       "title": {
-        "zh": "Lodestone 4.694s",
-        "en": "Lodestone 4.694s"
+        "zh": "Abandoned Camp Map 11.292s Bone 11.542s Glass Bottle 11.843s Copper Leggings 13.982s and so on",
+        "en": "Abandoned Camp Map 11.292s Bone 11.542s Glass Bottle 11.843s Copper Leggings 13.982s and so on"
       },
-      "url": "https://www.youtube.com/watch?v=cxzNYOdCnIQ",
-      "coverUrl": "https://i.ytimg.com/vi/cxzNYOdCnIQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_uFJcP0Th_E",
+      "coverUrl": "https://i.ytimg.com/vi/_uFJcP0Th_E/hqdefault.jpg",
       "publishedAt": "",
-      "durationSeconds": 48,
+      "durationSeconds": 89,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "gaBju2tMaEc",
+      "provider": "youtube",
+      "title": {
+        "zh": "Conduit 35.773s (Set Seed)",
+        "en": "Conduit 35.773s (Set Seed)"
+      },
+      "url": "https://www.youtube.com/watch?v=gaBju2tMaEc",
+      "coverUrl": "https://i.ytimg.com/vi/gaBju2tMaEc/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 80,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "D0y9u3UCkFc",
+      "provider": "youtube",
+      "title": {
+        "zh": "Sniffer Egg 14.592s (Set Seed)",
+        "en": "Sniffer Egg 14.592s (Set Seed)"
+      },
+      "url": "https://www.youtube.com/watch?v=D0y9u3UCkFc",
+      "coverUrl": "https://i.ytimg.com/vi/D0y9u3UCkFc/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 53,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "MeWJNIF-GIc",
+      "provider": "youtube",
+      "title": {
+        "zh": "Moss Block 6.094s",
+        "en": "Moss Block 6.094s"
+      },
+      "url": "https://www.youtube.com/watch?v=MeWJNIF-GIc",
+      "coverUrl": "https://i.ytimg.com/vi/MeWJNIF-GIc/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 42,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "TbSuU3FspKg",
+      "provider": "youtube",
+      "title": {
+        "zh": "Mangrove Propagule 3.589s",
+        "en": "Mangrove Propagule 3.589s"
+      },
+      "url": "https://www.youtube.com/watch?v=TbSuU3FspKg",
+      "coverUrl": "https://i.ytimg.com/vi/TbSuU3FspKg/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 26,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "UR6kVt-6AVE",
+      "provider": "youtube",
+      "title": {
+        "zh": "Straw bed 4.508s Bundle 5.592s White Candle 5.997s Uncraftable Potion 9.299s and so on",
+        "en": "Straw bed 4.508s Bundle 5.592s White Candle 5.997s Uncraftable Potion 9.299s and so on"
+      },
+      "url": "https://www.youtube.com/watch?v=UR6kVt-6AVE",
+      "coverUrl": "https://i.ytimg.com/vi/UR6kVt-6AVE/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 73,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "4_ssS69zwAY",
+      "provider": "youtube",
+      "title": {
+        "zh": "Chiseled sandstone 17.399s",
+        "en": "Chiseled sandstone 17.399s"
+      },
+      "url": "https://www.youtube.com/watch?v=4_ssS69zwAY",
+      "coverUrl": "https://i.ytimg.com/vi/4_ssS69zwAY/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 290,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "8fhSvHUONIk",
+      "provider": "youtube",
+      "title": {
+        "zh": "Yellow Concrete Slab 40.784s Weekly Challenge",
+        "en": "Yellow Concrete Slab 40.784s Weekly Challenge"
+      },
+      "url": "https://www.youtube.com/watch?v=8fhSvHUONIk",
+      "coverUrl": "https://i.ytimg.com/vi/8fhSvHUONIk/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 68,
       "stats": {
         "views": null,
         "likes": null,

@@ -17,6 +17,22 @@ export function youtubePlaylistTitle(data) {
     || "";
 }
 
+export function youtubePlaylistCount(data) {
+  let count = 0;
+  const walk = (value) => {
+    if (count || value === null || value === undefined) return;
+    if (typeof value === "string") {
+      const match = value.trim().match(/^([\d,]+)\s+videos?$/i);
+      if (match) count = Number(match[1].replaceAll(",", ""));
+      return;
+    }
+    if (typeof value !== "object") return;
+    for (const child of Array.isArray(value) ? value : Object.values(value)) walk(child);
+  };
+  walk(data?.header || data);
+  return count;
+}
+
 function findDurationText(value) {
   if (!value || typeof value !== "object") return "";
   if (Array.isArray(value)) {

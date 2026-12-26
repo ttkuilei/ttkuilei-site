@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { extractYoutubePlaylistVideos, findYoutubeContinuationToken, parseYoutubeInitialData, youtubePlaylistTitle } from "../scripts/lib/youtube-playlist.mjs";
+import { extractYoutubePlaylistVideos, findYoutubeContinuationToken, parseYoutubeInitialData, youtubePlaylistCount, youtubePlaylistTitle } from "../scripts/lib/youtube-playlist.mjs";
 
 test("YouTube playlist data extracts ordered videos, duration and covers", () => {
   const initial = {
@@ -56,4 +56,9 @@ test("YouTube Android playlist renderer and continuation tokens are supported", 
     coverUrl: "https://i.ytimg.com/vi/D0y9u3UCkFc/hqdefault.jpg"
   }]);
   assert.equal(findYoutubeContinuationToken(data), "next-page");
+});
+
+test("playlist count reads the video total from the header", () => {
+  const data = { header: { pageHeaderRenderer: { metadata: { text: "23 videos" } } } };
+  assert.equal(youtubePlaylistCount(data), 23);
 });
