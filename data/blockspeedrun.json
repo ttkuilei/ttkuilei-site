@@ -1,10 +1,27 @@
 {
-  "syncedAt": "2026-12-26T15:48:15.581Z",
+  "syncedAt": "2026-12-26T16:28:08.189Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
   "title": "Blockspeedrun",
   "videos": [
+    {
+      "id": "j9HnsV6D234",
+      "provider": "youtube",
+      "title": {
+        "zh": "Redstone Torch 5.239s Light Gray Carpet 6.390s",
+        "en": "Redstone Torch 5.239s Light Gray Carpet 6.390s"
+      },
+      "url": "https://www.youtube.com/watch?v=j9HnsV6D234",
+      "coverUrl": "https://i.ytimg.com/vi/j9HnsV6D234/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 40,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
     {
       "id": "CkZT7tlr0uY",
       "provider": "youtube",
