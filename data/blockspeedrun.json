@@ -1,10 +1,44 @@
 {
-  "syncedAt": "2026-12-27T15:48:58.662Z",
+  "syncedAt": "2026-12-27T16:49:18.776Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
   "title": "Blockspeedrun",
   "videos": [
+    {
+      "id": "VQ0GwOue7xM",
+      "provider": "youtube",
+      "title": {
+        "zh": "Wooden Axe 7.901s Glass Bottle 10.150s Bowl 10.150s Oxidized Copper Lantern 17.948s and so on",
+        "en": "Wooden Axe 7.901s Glass Bottle 10.150s Bowl 10.150s Oxidized Copper Lantern 17.948s and so on"
+      },
+      "url": "https://www.youtube.com/watch?v=VQ0GwOue7xM",
+      "coverUrl": "https://i.ytimg.com/vi/VQ0GwOue7xM/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 55,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "xHe6M-ihEKE",
+      "provider": "youtube",
+      "title": {
+        "zh": "Dark Oak Sapling 1.113s",
+        "en": "Dark Oak Sapling 1.113s"
+      },
+      "url": "https://www.youtube.com/watch?v=xHe6M-ihEKE",
+      "coverUrl": "https://i.ytimg.com/vi/xHe6M-ihEKE/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 27,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
     {
       "id": "mDWj27bdnho",
       "provider": "youtube",
