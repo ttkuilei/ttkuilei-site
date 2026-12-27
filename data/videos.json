@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-27T16:48:37.446Z",
+  "syncedAt": "2026-12-27T17:48:20.507Z",
   "sourceMode": "bilibili-hydrated",
   "memberships": {
     "clips-mystery": [
@@ -1342,7 +1342,7 @@
       "durationSeconds": 215,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/940f12f9a1bb5ab40da52a4f30551ee726cf1848.jpg",
       "stats": {
-        "views": 4166,
+        "views": 4167,
         "likes": 152,
         "danmaku": 0,
         "favorites": 11,
@@ -1370,7 +1370,7 @@
       "durationSeconds": 223,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e58e15e6a35f34dbf125162a4bca83fbbca70bc.jpg",
       "stats": {
-        "views": 1923,
+        "views": 1926,
         "likes": 67,
         "danmaku": 3,
         "favorites": 8,
@@ -1398,7 +1398,7 @@
       "durationSeconds": 279,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9202c4e3a7404068a5f74589a7287b3bb6b6c346.jpg",
       "stats": {
-        "views": 3832,
+        "views": 3836,
         "likes": 138,
         "danmaku": 7,
         "favorites": 12,
@@ -2378,7 +2378,7 @@
       "durationSeconds": 87,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/e0e86f8dd7631e1ffba1c3c8c4f4d90ef307d6c9.jpg",
       "stats": {
-        "views": 41204,
+        "views": 41205,
         "likes": 1019,
         "danmaku": 27,
         "favorites": 151,
@@ -2728,7 +2728,7 @@
       "durationSeconds": 278,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/0b6eb65416833954d854a59b2dff3c5e71c311ed.jpg",
       "stats": {
-        "views": 8541,
+        "views": 8542,
         "likes": 444,
         "danmaku": 52,
         "favorites": 116,
@@ -2756,7 +2756,7 @@
       "durationSeconds": 29017,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/c9d63c8cb3a28954ade9339cc895326fe9d6e973.jpg",
       "stats": {
-        "views": 470,
+        "views": 471,
         "likes": 34,
         "danmaku": 0,
         "favorites": 2,
@@ -4156,7 +4156,7 @@
       "durationSeconds": 33,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/a1289df99733ae6aecc67b1f580ae0384efd4bf2.jpg",
       "stats": {
-        "views": 354,
+        "views": 355,
         "likes": 19,
         "danmaku": 2,
         "favorites": 0,
