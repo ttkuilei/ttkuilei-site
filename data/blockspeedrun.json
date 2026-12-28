@@ -1,10 +1,44 @@
 {
-  "syncedAt": "2026-12-28T00:49:18.233Z",
+  "syncedAt": "2026-12-28T01:48:22.618Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
   "title": "Blockspeedrun",
   "videos": [
+    {
+      "id": "og1o_Q4J2dk",
+      "provider": "youtube",
+      "title": {
+        "zh": "You've Got a Friend in Me 38.192s",
+        "en": "You've Got a Friend in Me 38.192s"
+      },
+      "url": "https://www.youtube.com/watch?v=og1o_Q4J2dk",
+      "coverUrl": "https://i.ytimg.com/vi/og1o_Q4J2dk/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 90,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "IirKEcl-eK8",
+      "provider": "youtube",
+      "title": {
+        "zh": "Coarse Dirt 1.349s Diamond Nautilus Armor 15.994s Suspicious Stew 17.291s",
+        "en": "Coarse Dirt 1.349s Diamond Nautilus Armor 15.994s Suspicious Stew 17.291s"
+      },
+      "url": "https://www.youtube.com/watch?v=IirKEcl-eK8",
+      "coverUrl": "https://i.ytimg.com/vi/IirKEcl-eK8/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 53,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
     {
       "id": "VQ0GwOue7xM",
       "provider": "youtube",
