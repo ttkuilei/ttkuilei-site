@@ -1,10 +1,44 @@
 {
-  "syncedAt": "2026-12-28T06:39:27.233Z",
+  "syncedAt": "2026-12-28T07:48:18.823Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
   "title": "Blockspeedrun",
   "videos": [
+    {
+      "id": "W4AmP3zle6Y",
+      "provider": "youtube",
+      "title": {
+        "zh": "Poplar Wood 17.511s",
+        "en": "Poplar Wood 17.511s"
+      },
+      "url": "https://www.youtube.com/watch?v=W4AmP3zle6Y",
+      "coverUrl": "https://i.ytimg.com/vi/W4AmP3zle6Y/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 55,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "WP-Gm3o_1lE",
+      "provider": "youtube",
+      "title": {
+        "zh": "Lantern 5.044s",
+        "en": "Lantern 5.044s"
+      },
+      "url": "https://www.youtube.com/watch?v=WP-Gm3o_1lE",
+      "coverUrl": "https://i.ytimg.com/vi/WP-Gm3o_1lE/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 67,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
     {
       "id": "Jn0hFM-77hE",
       "provider": "youtube",
