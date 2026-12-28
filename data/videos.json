@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-28T20:48:21.539Z",
+  "syncedAt": "2026-12-28T21:48:13.374Z",
   "sourceMode": "bilibili-hydrated",
   "memberships": {
     "clips-mystery": [
@@ -1342,7 +1342,7 @@
       "durationSeconds": 215,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/940f12f9a1bb5ab40da52a4f30551ee726cf1848.jpg",
       "stats": {
-        "views": 4206,
+        "views": 4207,
         "likes": 154,
         "danmaku": 0,
         "favorites": 11,
