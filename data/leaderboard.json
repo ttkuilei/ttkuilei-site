@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-28T10:47:31.357Z",
+  "syncedAt": "2026-12-28T11:47:28.307Z",
   "sourceMode": "sheet",
   "runs": [
     {
@@ -757,6 +757,19 @@
       "published": true
     },
     {
+      "id": "community-26.4-40ec0ed65a",
+      "segmentId": "26.4",
+      "rulesetId": "26.4",
+      "status": "yes",
+      "reason": "",
+      "runner": "CountlessEel36",
+      "date": "2026-12-28",
+      "timeMs": 41370000,
+      "videoUrl": "https://www.bilibili.com/video/BV1vg1ZzDEiN",
+      "proofUrl": "",
+      "published": true
+    },
+    {
       "id": "combined-26.4-3",
       "segmentId": "26.4",
       "rulesetId": "26.4",
@@ -1496,6 +1509,19 @@
       "date": "2026-12-16",
       "timeMs": 26033000,
       "videoUrl": "https://www.youtube.com/watch?v=Ym-79XpLSFk",
+      "proofUrl": "",
+      "published": true
+    },
+    {
+      "id": "community-26.4-40ec0ed65a",
+      "segmentId": "26.4",
+      "rulesetId": "26.4",
+      "status": "yes",
+      "reason": "",
+      "runner": "CountlessEel36",
+      "date": "2026-12-28",
+      "timeMs": 41370000,
+      "videoUrl": "https://www.bilibili.com/video/BV1vg1ZzDEiN",
       "proofUrl": "",
       "published": true
     },
