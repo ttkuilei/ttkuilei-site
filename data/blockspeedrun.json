@@ -1,10 +1,27 @@
 {
-  "syncedAt": "2026-12-28T01:48:22.618Z",
+  "syncedAt": "2026-12-28T02:48:16.771Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
   "title": "Blockspeedrun",
   "videos": [
+    {
+      "id": "Jn0hFM-77hE",
+      "provider": "youtube",
+      "title": {
+        "zh": "Dune Armor Trim 44.502s",
+        "en": "Dune Armor Trim 44.502s"
+      },
+      "url": "https://www.youtube.com/watch?v=Jn0hFM-77hE",
+      "coverUrl": "https://i.ytimg.com/vi/Jn0hFM-77hE/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 167,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
     {
       "id": "og1o_Q4J2dk",
       "provider": "youtube",
