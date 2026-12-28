@@ -1,10 +1,27 @@
 {
-  "syncedAt": "2026-12-28T07:48:18.823Z",
+  "syncedAt": "2026-12-28T08:48:20.960Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
   "title": "Blockspeedrun",
   "videos": [
+    {
+      "id": "qv77TVTx1SY",
+      "provider": "youtube",
+      "title": {
+        "zh": "Cactus Flower 0.706s",
+        "en": "Cactus Flower 0.706s"
+      },
+      "url": "https://www.youtube.com/watch?v=qv77TVTx1SY",
+      "coverUrl": "https://i.ytimg.com/vi/qv77TVTx1SY/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 21,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
     {
       "id": "W4AmP3zle6Y",
       "provider": "youtube",
