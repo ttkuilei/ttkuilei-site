@@ -1,8 +1,20 @@
 {
-  "syncedAt": "2026-12-29T03:48:12.836Z",
+  "syncedAt": "2026-12-29T04:31:04.819Z",
   "sourceMode": "bilibili-hydrated",
   "memberships": {
     "clips-mystery": [
+      [
+        "BV1NRSMzGE9k",
+        "[26.3AA] 连续两把在双传点共挖到5个残骸",
+        "2026-12-25",
+        33
+      ],
+      [
+        "BV1uHUyz2E2j",
+        "[26.3AA] 一天遇到两个被切的末地船",
+        "2026-12-22",
+        47
+      ],
       [
         "BV1dKCaz6E7V",
         "[26.3AA] 一个沙漠神殿4个附魔金",
@@ -161,6 +173,24 @@
       ]
     ],
     "projects": [
+      [
+        "BV1htS3z4EyD",
+        "随机种子2m11s获得26.2新唱片Bounce",
+        "2026-12-25",
+        202
+      ],
+      [
+        "BV1hmSHzWEGv",
+        "我的世界26.3固定种子35.7s获得潮涌核心",
+        "2026-12-23",
+        80
+      ],
+      [
+        "BV1hmSHzWEp3",
+        "我的世界26.3固定种子14.5s获得嗅探兽蛋",
+        "2026-12-23",
+        53
+      ],
       [
         "BV17yCFzsEHQ",
         "随机种子43.899s填满物品栏，中国第一世界第三",
@@ -529,7 +559,7 @@
       ],
       [
         "BV1tWXjBxEXx",
-        "26.1全进度 首通9:48 vanilla（纯原版无mod）",
+        "26.1全进度 首通9:48:53 vanilla（纯原版无mod）",
         "2026-03-28",
         52426
       ]
@@ -653,7 +683,8 @@
         "2026-09-10",
         12967
       ]
-    ]
+    ],
+    "points-race": []
   },
   "hiddenVideoIds": [
     "BV15L8B6rENq",
@@ -1342,7 +1373,7 @@
       "durationSeconds": 215,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/940f12f9a1bb5ab40da52a4f30551ee726cf1848.jpg",
       "stats": {
-        "views": 4210,
+        "views": 4213,
         "likes": 155,
         "danmaku": 0,
         "favorites": 11,
@@ -1370,7 +1401,7 @@
       "durationSeconds": 223,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e58e15e6a35f34dbf125162a4bca83fbbca70bc.jpg",
       "stats": {
-        "views": 1984,
+        "views": 1987,
         "likes": 67,
         "danmaku": 3,
         "favorites": 8,
@@ -1398,7 +1429,7 @@
       "durationSeconds": 279,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9202c4e3a7404068a5f74589a7287b3bb6b6c346.jpg",
       "stats": {
-        "views": 3857,
+        "views": 3858,
         "likes": 139,
         "danmaku": 7,
         "favorites": 12,
@@ -2322,7 +2353,7 @@
       "durationSeconds": 90,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/b9d5a8b61b302ca0d4185e30c33a504e3e49b028.jpg",
       "stats": {
-        "views": 136918,
+        "views": 136920,
         "likes": 2297,
         "danmaku": 17,
         "favorites": 417,
@@ -2378,7 +2409,7 @@
       "durationSeconds": 87,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/e0e86f8dd7631e1ffba1c3c8c4f4d90ef307d6c9.jpg",
       "stats": {
-        "views": 41209,
+        "views": 41210,
         "likes": 1019,
         "danmaku": 27,
         "favorites": 151,
@@ -2672,7 +2703,7 @@
       "durationSeconds": 334,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/bdec6434e9e85dc551a7901267756b272558edb7.jpg",
       "stats": {
-        "views": 71263,
+        "views": 71264,
         "likes": 2637,
         "danmaku": 189,
         "favorites": 812,
@@ -2700,7 +2731,7 @@
       "durationSeconds": 271,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/1e96fa28a6e429ab0ecd4e3c5bcc98ce62ae7e30.jpg",
       "stats": {
-        "views": 66537,
+        "views": 66538,
         "likes": 2118,
         "danmaku": 207,
         "favorites": 707,
@@ -2714,7 +2745,7 @@
       "durationSeconds": 281,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/9bdb2144e012ebbbe85b2b52b2d9f36523ef3475.jpg",
       "stats": {
-        "views": 7255,
+        "views": 7256,
         "likes": 276,
         "danmaku": 68,
         "favorites": 61,
@@ -2728,7 +2759,7 @@
       "durationSeconds": 278,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/0b6eb65416833954d854a59b2dff3c5e71c311ed.jpg",
       "stats": {
-        "views": 8580,
+        "views": 8581,
         "likes": 444,
         "danmaku": 52,
         "favorites": 116,
@@ -2742,7 +2773,7 @@
       "durationSeconds": 269,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/87b864d66994676693fb66be5770c6582d4af81d.jpg",
       "stats": {
-        "views": 1296,
+        "views": 1297,
         "likes": 103,
         "danmaku": 15,
         "favorites": 18,
@@ -3876,7 +3907,7 @@
       "durationSeconds": 131,
       "coverUrl": "https://i1.hdslb.com/bfs/archive/b0d88342c9216f97484e50fab1f5da072f9bfe90.jpg",
       "stats": {
-        "views": 1313,
+        "views": 1315,
         "likes": 45,
         "danmaku": 0,
         "favorites": 5,
@@ -4114,7 +4145,7 @@
       "durationSeconds": 47,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/73efb73cf385db18c8f007e5d6403ac22f457bc9.jpg",
       "stats": {
-        "views": 513,
+        "views": 514,
         "likes": 30,
         "danmaku": 0,
         "favorites": 2,
@@ -4123,7 +4154,7 @@
     },
     "BV1hmSHzWEGv": {
       "id": "BV1hmSHzWEGv",
-      "titleZh": "[WR]我的世界26.3固定种子35.7s获得潮涌核心",
+      "titleZh": "我的世界26.3固定种子35.7s获得潮涌核心",
       "publishedAt": "2026-12-23",
       "durationSeconds": 80,
       "coverUrl": "https://i2.hdslb.com/bfs/archive/5f128b934017aa9b28779675e087a05d41abf9bf.jpg",
@@ -4137,7 +4168,7 @@
     },
     "BV1hmSHzWEp3": {
       "id": "BV1hmSHzWEp3",
-      "titleZh": "[WR]我的世界26.3固定种子14.5s获得嗅探兽蛋",
+      "titleZh": "我的世界26.3固定种子14.5s获得嗅探兽蛋",
       "publishedAt": "2026-12-23",
       "durationSeconds": 53,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/1a2a82407cd1e78387584347a1eff410579d4acb.jpg",
@@ -4170,7 +4201,7 @@
       "durationSeconds": 202,
       "coverUrl": "https://i0.hdslb.com/bfs/archive/ebba4d7a5c945b279c398b2f05cea7334704b9ed.jpg",
       "stats": {
-        "views": 294,
+        "views": 295,
         "likes": 23,
         "danmaku": 1,
         "favorites": 0,
