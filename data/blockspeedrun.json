@@ -1,10 +1,61 @@
 {
-  "syncedAt": "2026-12-29T16:48:53.925Z",
+  "syncedAt": "2026-12-29T17:48:32.825Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
   "title": "Blockspeedrun",
   "videos": [
+    {
+      "id": "T9TUwOR21yk",
+      "provider": "youtube",
+      "title": {
+        "zh": "Brown Mushroom 0.559s",
+        "en": "Brown Mushroom 0.559s"
+      },
+      "url": "https://www.youtube.com/watch?v=T9TUwOR21yk",
+      "coverUrl": "https://i.ytimg.com/vi/T9TUwOR21yk/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 31,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "rz1_1zEbDZU",
+      "provider": "youtube",
+      "title": {
+        "zh": "Wildflowers 0.598s",
+        "en": "Wildflowers 0.598s"
+      },
+      "url": "https://www.youtube.com/watch?v=rz1_1zEbDZU",
+      "coverUrl": "https://i.ytimg.com/vi/rz1_1zEbDZU/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 24,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "h-LhZuKoheI",
+      "provider": "youtube",
+      "title": {
+        "zh": "Firefly Bush 1.134s",
+        "en": "Firefly Bush 1.134s"
+      },
+      "url": "https://www.youtube.com/watch?v=h-LhZuKoheI",
+      "coverUrl": "https://i.ytimg.com/vi/h-LhZuKoheI/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 29,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
     {
       "id": "y6K-nk2KHKI",
       "provider": "youtube",
