@@ -1,6 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { collectionSeasonId } from "./lib/bilibili-collections.mjs";
 import { parseDurationSeconds } from "./lib/duration.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -11,10 +12,12 @@ const memberships = { ...current.memberships };
 const hiddenVideoIds = new Set(current.hiddenVideoIds || []);
 const headers = { "user-agent": "Mozilla/5.0", referer: `https://space.bilibili.com/${uid}/lists`, accept: "application/json" };
 
-for (const collection of collections.filter((item) => item.seasonId)) {
+for (const collection of collections.filter((item) => collectionSeasonId(item))) {
+  const seasonId = collectionSeasonId(collection);
+  collection.seasonId = seasonId;
   const archives = [];
   for (let page = 1; page <= 20; page += 1) {
-    const query = new URLSearchParams({ mid: uid, season_id: collection.seasonId, sort_reverse: "false", page_num: String(page), page_size: "30" });
+    const query = new URLSearchParams({ mid: uid, season_id: seasonId, sort_reverse: "false", page_num: String(page), page_size: "30" });
     const response = await fetch(`https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?${query}`, { headers, signal: AbortSignal.timeout(30_000) });
     if (!response.ok) throw new Error(`${collection.title}: HTTP ${response.status}`);
     const payload = await response.json();

@@ -8,6 +8,7 @@ import { parseTime } from "../src/lib/time.mjs";
 import { fetchVideoDetails } from "./adapters/bilibili.mjs";
 import { createSheetsClient, parseServiceAccount } from "./adapters/google-sheets.mjs";
 import { sourceHash, translateFields } from "./adapters/translate.mjs";
+import { collectionSeasonId } from "./lib/bilibili-collections.mjs";
 import { booleanValue } from "./lib/table.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -56,15 +57,19 @@ function buildCollections(rows, videoRows = []) {
       hiddenByCollection.set(row.collectionId, (hiddenByCollection.get(row.collectionId) || 0) + 1);
     }
   }
-  return rows.filter((row) => row.id && row.titleZh && !booleanValue(row.hidden)).map((row, index) => ({
-    id: row.id,
-    title: row.titleZh,
-    titleEn: row.titleEn || row.titleZh,
-    type: row.type || "collection",
-    expectedCount: Math.max(0, (Number(row.expectedCount) || 0) - (hiddenByCollection.get(row.id) || 0)),
-    sort: Number(row.sort) || index + 1,
-    ...(row.segmentId ? { segmentId: row.segmentId } : {})
-  }));
+  return rows.filter((row) => row.id && row.titleZh && !booleanValue(row.hidden)).map((row, index) => {
+    const seasonId = collectionSeasonId({ id: row.id, seasonId: row.seasonId });
+    return {
+      id: row.id,
+      title: row.titleZh,
+      titleEn: row.titleEn || row.titleZh,
+      type: row.type || "collection",
+      expectedCount: Math.max(0, (Number(row.expectedCount) || 0) - (hiddenByCollection.get(row.id) || 0)),
+      sort: Number(row.sort) || index + 1,
+      ...(seasonId ? { seasonId } : {}),
+      ...(row.segmentId ? { segmentId: row.segmentId } : {})
+    };
+  });
 }
 
 function buildPBs(rows, segments) {

@@ -1,5 +1,6 @@
 import { currentBest, rankLeaderboard, usedSegments } from "../src/lib/core.mjs";
 import { formatCount, formatDelta, formatDuration, formatTime } from "../src/lib/time.mjs";
+import { collectionSeasonId } from "./lib/bilibili-collections.mjs";
 
 const LANGS = { zh: "zh-CN", en: "en" };
 const PAGES = ["home", "runs", "leaderboard", "clips", "projects", "videos"];
@@ -233,7 +234,8 @@ function projectsPage(content, locale) {
     const rows = content.memberships.filter((item) => item.collectionId === id);
     const latest = [...rows].sort((left, right) => right.video.publishedAt.localeCompare(left.video.publishedAt))[0];
     const coverUrl = latest?.video.coverUrl || "";
-    const href = `https://space.bilibili.com/3546652853930972/lists/${collection?.seasonId || ""}?type=season`;
+    const seasonId = collectionSeasonId(collection);
+    const href = seasonId ? `https://space.bilibili.com/3546652853930972/lists/${seasonId}?type=season` : "https://space.bilibili.com/3546652853930972/lists";
     return `<a class="bac-card" href="${a(href)}" target="_blank" rel="noopener noreferrer"><div class="bac-cover"><img src="${a(coverUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer"><span>${icon("play")}</span></div><div class="bac-copy"><h3>${a(collection?.title || id)}</h3><p>${rows.length} ${a(locale === "zh" ? "个视频" : "videos")}</p></div></a>`;
   }).join("");
   const smallLabel = locale === "zh" ? "小项目" : "Miscellaneous";
