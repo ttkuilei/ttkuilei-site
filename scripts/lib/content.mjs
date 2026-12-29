@@ -87,8 +87,32 @@ export async function loadContent(root) {
     return { ...record, version: title.match(/\b(1\.21\.\d+|26\.\d+)\b/i)?.[1] || "" };
   });
   const availableVideos = allVideoData?.videos?.length ? allVideoData.videos : videos;
-  const allVideos = availableVideos
-    .filter((video) => !hiddenVideoSet.has(video.id))
+  const allVideoMap = new Map();
+  for (const video of videos) {
+    if (!hiddenVideoSet.has(video.id)) allVideoMap.set(video.id, video);
+  }
+  for (const video of availableVideos) {
+    if (hiddenVideoSet.has(video.id)) continue;
+    const cached = allVideoMap.get(video.id);
+    if (!cached) {
+      allVideoMap.set(video.id, video);
+      continue;
+    }
+    const stats = { ...(cached.stats || {}) };
+    for (const [key, value] of Object.entries(video.stats || {})) {
+      if (value !== null && value !== undefined) stats[key] = value;
+    }
+    allVideoMap.set(video.id, {
+      ...cached,
+      ...video,
+      title: { ...(cached.title || {}), ...(video.title || {}) },
+      coverUrl: video.coverUrl || cached.coverUrl || null,
+      publishedAt: video.publishedAt || cached.publishedAt,
+      durationSeconds: video.durationSeconds || cached.durationSeconds,
+      stats
+    });
+  }
+  const allVideos = [...allVideoMap.values()]
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
   return {
     categories,

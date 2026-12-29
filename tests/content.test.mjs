@@ -34,12 +34,19 @@ test("hidden videos stay out of collections and all videos, and series names are
         memberships: {
           actual: [
             ["BVvisible", "可见视频", "2026-12-17", 60],
-            ["BVhidden", "隐藏视频", "2026-12-16", 60]
+            ["BVhidden", "隐藏视频", "2026-12-16", 60],
+            ["BVcollectionOnly", "仅合集缓存", "2026-12-16", 120]
           ],
           "ignored-series": [["BVvisible", "可见视频", "2026-12-17", 60]]
         },
         hiddenVideoIds: ["BVhidden"],
-        stats: {}
+        stats: {
+          BVcollectionOnly: {
+            titleEn: "Collection Only",
+            coverUrl: "https://example.com/collection-only.jpg",
+            stats: { views: 777, likes: 8, danmaku: 2 }
+          }
+        }
       },
       "all-videos.json": {
         syncedAt: "2026-12-17T00:00:00.000Z",
@@ -75,8 +82,12 @@ test("hidden videos stay out of collections and all videos, and series names are
     await Promise.all(Object.entries(files).map(([name, value]) => writeFile(path.join(root, "data", name), JSON.stringify(value))));
 
     const content = await loadContent(root);
-    assert.deepEqual(content.memberships.filter((item) => item.collectionId === "actual").map((item) => item.videoId), ["BVvisible"]);
-    assert.deepEqual(content.allVideos.map((item) => item.id), ["BVvisible", "BVorder2", "BVorder3", "BVorder4", "BVorder5", "BVorder6"]);
+    assert.deepEqual(content.memberships.filter((item) => item.collectionId === "actual").map((item) => item.videoId), ["BVvisible", "BVcollectionOnly"]);
+    assert.deepEqual(content.allVideos.map((item) => item.id), ["BVvisible", "BVorder2", "BVorder3", "BVorder4", "BVorder5", "BVorder6", "BVcollectionOnly"]);
+    const collectionOnly = content.allVideos.find((item) => item.id === "BVcollectionOnly");
+    assert.equal(collectionOnly.title.en, "Collection Only");
+    assert.equal(collectionOnly.stats.views, 777);
+    assert.match(renderPage(content, "zh", "videos"), /BVcollectionOnly/);
     const html = renderPage(content, "zh", "videos");
     assert.match(html, />真实合集</);
     assert.doesNotMatch(html, /不应显示的系列/);
