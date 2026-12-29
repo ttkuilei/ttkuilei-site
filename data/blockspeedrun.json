@@ -1,10 +1,61 @@
 {
-  "syncedAt": "2026-12-29T15:48:18.243Z",
+  "syncedAt": "2026-12-29T16:48:53.925Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
   "title": "Blockspeedrun",
   "videos": [
+    {
+      "id": "y6K-nk2KHKI",
+      "provider": "youtube",
+      "title": {
+        "zh": "Moss Carpet 1.449s",
+        "en": "Moss Carpet 1.449s"
+      },
+      "url": "https://www.youtube.com/watch?v=y6K-nk2KHKI",
+      "coverUrl": "https://i.ytimg.com/vi/y6K-nk2KHKI/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 44,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "QCTT7X1Bqs8",
+      "provider": "youtube",
+      "title": {
+        "zh": "Cooked Cod 14.895s Cooked Salmon 15.295s Heart of the Sea 16.128s",
+        "en": "Cooked Cod 14.895s Cooked Salmon 15.295s Heart of the Sea 16.128s"
+      },
+      "url": "https://www.youtube.com/watch?v=QCTT7X1Bqs8",
+      "coverUrl": "https://i.ytimg.com/vi/QCTT7X1Bqs8/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 71,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "HKEg_eCHSmw",
+      "provider": "youtube",
+      "title": {
+        "zh": "Coast Armor Trim 21.347s",
+        "en": "Coast Armor Trim 21.347s"
+      },
+      "url": "https://www.youtube.com/watch?v=HKEg_eCHSmw",
+      "coverUrl": "https://i.ytimg.com/vi/HKEg_eCHSmw/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 57,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
     {
       "id": "FCjav7PkbJw",
       "provider": "youtube",
