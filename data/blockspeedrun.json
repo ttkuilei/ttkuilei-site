@@ -1,299 +1,10 @@
 {
-  "syncedAt": "2026-12-29T02:48:35.861Z",
+  "syncedAt": "2026-12-29T03:48:15.862Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
   "title": "Blockspeedrun",
   "videos": [
-    {
-      "id": "qv77TVTx1SY",
-      "provider": "youtube",
-      "title": {
-        "zh": "Cactus Flower 0.706s",
-        "en": "Cactus Flower 0.706s"
-      },
-      "url": "https://www.youtube.com/watch?v=qv77TVTx1SY",
-      "coverUrl": "https://i.ytimg.com/vi/qv77TVTx1SY/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 21,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "W4AmP3zle6Y",
-      "provider": "youtube",
-      "title": {
-        "zh": "Poplar Wood 17.511s",
-        "en": "Poplar Wood 17.511s"
-      },
-      "url": "https://www.youtube.com/watch?v=W4AmP3zle6Y",
-      "coverUrl": "https://i.ytimg.com/vi/W4AmP3zle6Y/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 55,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "WP-Gm3o_1lE",
-      "provider": "youtube",
-      "title": {
-        "zh": "Lantern 5.044s",
-        "en": "Lantern 5.044s"
-      },
-      "url": "https://www.youtube.com/watch?v=WP-Gm3o_1lE",
-      "coverUrl": "https://i.ytimg.com/vi/WP-Gm3o_1lE/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 67,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "Jn0hFM-77hE",
-      "provider": "youtube",
-      "title": {
-        "zh": "Dune Armor Trim 44.502s",
-        "en": "Dune Armor Trim 44.502s"
-      },
-      "url": "https://www.youtube.com/watch?v=Jn0hFM-77hE",
-      "coverUrl": "https://i.ytimg.com/vi/Jn0hFM-77hE/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 167,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "og1o_Q4J2dk",
-      "provider": "youtube",
-      "title": {
-        "zh": "You've Got a Friend in Me 38.192s",
-        "en": "You've Got a Friend in Me 38.192s"
-      },
-      "url": "https://www.youtube.com/watch?v=og1o_Q4J2dk",
-      "coverUrl": "https://i.ytimg.com/vi/og1o_Q4J2dk/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 90,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "IirKEcl-eK8",
-      "provider": "youtube",
-      "title": {
-        "zh": "Coarse Dirt 1.349s Diamond Nautilus Armor 15.994s Suspicious Stew 17.291s",
-        "en": "Coarse Dirt 1.349s Diamond Nautilus Armor 15.994s Suspicious Stew 17.291s"
-      },
-      "url": "https://www.youtube.com/watch?v=IirKEcl-eK8",
-      "coverUrl": "https://i.ytimg.com/vi/IirKEcl-eK8/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 53,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "VQ0GwOue7xM",
-      "provider": "youtube",
-      "title": {
-        "zh": "Wooden Axe 7.901s Glass Bottle 10.150s Bowl 10.150s Oxidized Copper Lantern 17.948s and so on",
-        "en": "Wooden Axe 7.901s Glass Bottle 10.150s Bowl 10.150s Oxidized Copper Lantern 17.948s and so on"
-      },
-      "url": "https://www.youtube.com/watch?v=VQ0GwOue7xM",
-      "coverUrl": "https://i.ytimg.com/vi/VQ0GwOue7xM/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 55,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "xHe6M-ihEKE",
-      "provider": "youtube",
-      "title": {
-        "zh": "Dark Oak Sapling 1.113s",
-        "en": "Dark Oak Sapling 1.113s"
-      },
-      "url": "https://www.youtube.com/watch?v=xHe6M-ihEKE",
-      "coverUrl": "https://i.ytimg.com/vi/xHe6M-ihEKE/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 27,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "mDWj27bdnho",
-      "provider": "youtube",
-      "title": {
-        "zh": "Leaf Litter 0.599s",
-        "en": "Leaf Litter 0.599s"
-      },
-      "url": "https://www.youtube.com/watch?v=mDWj27bdnho",
-      "coverUrl": "https://i.ytimg.com/vi/mDWj27bdnho/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 16,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "0h1UA9KuHRE",
-      "provider": "youtube",
-      "title": {
-        "zh": "Calcite 21.498s",
-        "en": "Calcite 21.498s"
-      },
-      "url": "https://www.youtube.com/watch?v=0h1UA9KuHRE",
-      "coverUrl": "https://i.ytimg.com/vi/0h1UA9KuHRE/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 43,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "ErZqMurKsvs",
-      "provider": "youtube",
-      "title": {
-        "zh": "Copper Spear 19.149s",
-        "en": "Copper Spear 19.149s"
-      },
-      "url": "https://www.youtube.com/watch?v=ErZqMurKsvs",
-      "coverUrl": "https://i.ytimg.com/vi/ErZqMurKsvs/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 43,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "1wc5mqFxURI",
-      "provider": "youtube",
-      "title": {
-        "zh": "Pointed Dripstone 3.497s",
-        "en": "Pointed Dripstone 3.497s"
-      },
-      "url": "https://www.youtube.com/watch?v=1wc5mqFxURI",
-      "coverUrl": "https://i.ytimg.com/vi/1wc5mqFxURI/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 26,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "kXvVPi_u-rU",
-      "provider": "youtube",
-      "title": {
-        "zh": "Wooden Axe 13.796s Copper Chestplate 15.846s",
-        "en": "Wooden Axe 13.796s Copper Chestplate 15.846s"
-      },
-      "url": "https://www.youtube.com/watch?v=kXvVPi_u-rU",
-      "coverUrl": "https://i.ytimg.com/vi/kXvVPi_u-rU/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 56,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "2AhM0hmNaYs",
-      "provider": "youtube",
-      "title": {
-        "zh": "Angler Pottery Sherd 3:19.986",
-        "en": "Angler Pottery Sherd 3:19.986"
-      },
-      "url": "https://www.youtube.com/watch?v=2AhM0hmNaYs",
-      "coverUrl": "https://i.ytimg.com/vi/2AhM0hmNaYs/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 243,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "kc0sznWZFdk",
-      "provider": "youtube",
-      "title": {
-        "zh": "Splash Potion 23.132s",
-        "en": "Splash Potion 23.132s"
-      },
-      "url": "https://www.youtube.com/watch?v=kc0sznWZFdk",
-      "coverUrl": "https://i.ytimg.com/vi/kc0sznWZFdk/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 408,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "j9HnsV6D234",
-      "provider": "youtube",
-      "title": {
-        "zh": "Redstone Torch 5.239s Light Gray Carpet 6.390s",
-        "en": "Redstone Torch 5.239s Light Gray Carpet 6.390s"
-      },
-      "url": "https://www.youtube.com/watch?v=j9HnsV6D234",
-      "coverUrl": "https://i.ytimg.com/vi/j9HnsV6D234/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 40,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
-    {
-      "id": "CkZT7tlr0uY",
-      "provider": "youtube",
-      "title": {
-        "zh": "Buried Trial Chambers Map 32.550s",
-        "en": "Buried Trial Chambers Map 32.550s"
-      },
-      "url": "https://www.youtube.com/watch?v=CkZT7tlr0uY",
-      "coverUrl": "https://i.ytimg.com/vi/CkZT7tlr0uY/hqdefault.jpg",
-      "publishedAt": "",
-      "durationSeconds": 64,
-      "stats": {
-        "views": null,
-        "likes": null,
-        "danmaku": null
-      }
-    },
     {
       "id": "4_ssS69zwAY",
       "provider": "youtube",
@@ -679,6 +390,295 @@
       "coverUrl": "https://i.ytimg.com/vi/_Do1LQpvcIY/hqdefault.jpg",
       "publishedAt": "",
       "durationSeconds": 4081,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "CkZT7tlr0uY",
+      "provider": "youtube",
+      "title": {
+        "zh": "Buried Trial Chambers Map 32.550s",
+        "en": "Buried Trial Chambers Map 32.550s"
+      },
+      "url": "https://www.youtube.com/watch?v=CkZT7tlr0uY",
+      "coverUrl": "https://i.ytimg.com/vi/CkZT7tlr0uY/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 64,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "j9HnsV6D234",
+      "provider": "youtube",
+      "title": {
+        "zh": "Redstone Torch 5.239s Light Gray Carpet 6.390s",
+        "en": "Redstone Torch 5.239s Light Gray Carpet 6.390s"
+      },
+      "url": "https://www.youtube.com/watch?v=j9HnsV6D234",
+      "coverUrl": "https://i.ytimg.com/vi/j9HnsV6D234/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 40,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "kc0sznWZFdk",
+      "provider": "youtube",
+      "title": {
+        "zh": "Splash Potion 23.132s",
+        "en": "Splash Potion 23.132s"
+      },
+      "url": "https://www.youtube.com/watch?v=kc0sznWZFdk",
+      "coverUrl": "https://i.ytimg.com/vi/kc0sznWZFdk/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 408,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "2AhM0hmNaYs",
+      "provider": "youtube",
+      "title": {
+        "zh": "Angler Pottery Sherd 3:19.986",
+        "en": "Angler Pottery Sherd 3:19.986"
+      },
+      "url": "https://www.youtube.com/watch?v=2AhM0hmNaYs",
+      "coverUrl": "https://i.ytimg.com/vi/2AhM0hmNaYs/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 243,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "kXvVPi_u-rU",
+      "provider": "youtube",
+      "title": {
+        "zh": "Wooden Axe 13.796s Copper Chestplate 15.846s",
+        "en": "Wooden Axe 13.796s Copper Chestplate 15.846s"
+      },
+      "url": "https://www.youtube.com/watch?v=kXvVPi_u-rU",
+      "coverUrl": "https://i.ytimg.com/vi/kXvVPi_u-rU/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 56,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "1wc5mqFxURI",
+      "provider": "youtube",
+      "title": {
+        "zh": "Pointed Dripstone 3.497s",
+        "en": "Pointed Dripstone 3.497s"
+      },
+      "url": "https://www.youtube.com/watch?v=1wc5mqFxURI",
+      "coverUrl": "https://i.ytimg.com/vi/1wc5mqFxURI/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 26,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "ErZqMurKsvs",
+      "provider": "youtube",
+      "title": {
+        "zh": "Copper Spear 19.149s",
+        "en": "Copper Spear 19.149s"
+      },
+      "url": "https://www.youtube.com/watch?v=ErZqMurKsvs",
+      "coverUrl": "https://i.ytimg.com/vi/ErZqMurKsvs/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 43,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "0h1UA9KuHRE",
+      "provider": "youtube",
+      "title": {
+        "zh": "Calcite 21.498s",
+        "en": "Calcite 21.498s"
+      },
+      "url": "https://www.youtube.com/watch?v=0h1UA9KuHRE",
+      "coverUrl": "https://i.ytimg.com/vi/0h1UA9KuHRE/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 43,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "mDWj27bdnho",
+      "provider": "youtube",
+      "title": {
+        "zh": "Leaf Litter 0.599s",
+        "en": "Leaf Litter 0.599s"
+      },
+      "url": "https://www.youtube.com/watch?v=mDWj27bdnho",
+      "coverUrl": "https://i.ytimg.com/vi/mDWj27bdnho/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 16,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "xHe6M-ihEKE",
+      "provider": "youtube",
+      "title": {
+        "zh": "Dark Oak Sapling 1.113s",
+        "en": "Dark Oak Sapling 1.113s"
+      },
+      "url": "https://www.youtube.com/watch?v=xHe6M-ihEKE",
+      "coverUrl": "https://i.ytimg.com/vi/xHe6M-ihEKE/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 27,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "VQ0GwOue7xM",
+      "provider": "youtube",
+      "title": {
+        "zh": "Wooden Axe 7.901s Glass Bottle 10.150s Bowl 10.150s Oxidized Copper Lantern 17.948s and so on",
+        "en": "Wooden Axe 7.901s Glass Bottle 10.150s Bowl 10.150s Oxidized Copper Lantern 17.948s and so on"
+      },
+      "url": "https://www.youtube.com/watch?v=VQ0GwOue7xM",
+      "coverUrl": "https://i.ytimg.com/vi/VQ0GwOue7xM/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 55,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "IirKEcl-eK8",
+      "provider": "youtube",
+      "title": {
+        "zh": "Coarse Dirt 1.349s Diamond Nautilus Armor 15.994s Suspicious Stew 17.291s",
+        "en": "Coarse Dirt 1.349s Diamond Nautilus Armor 15.994s Suspicious Stew 17.291s"
+      },
+      "url": "https://www.youtube.com/watch?v=IirKEcl-eK8",
+      "coverUrl": "https://i.ytimg.com/vi/IirKEcl-eK8/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 53,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "og1o_Q4J2dk",
+      "provider": "youtube",
+      "title": {
+        "zh": "You've Got a Friend in Me 38.192s",
+        "en": "You've Got a Friend in Me 38.192s"
+      },
+      "url": "https://www.youtube.com/watch?v=og1o_Q4J2dk",
+      "coverUrl": "https://i.ytimg.com/vi/og1o_Q4J2dk/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 90,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "Jn0hFM-77hE",
+      "provider": "youtube",
+      "title": {
+        "zh": "Dune Armor Trim 44.502s",
+        "en": "Dune Armor Trim 44.502s"
+      },
+      "url": "https://www.youtube.com/watch?v=Jn0hFM-77hE",
+      "coverUrl": "https://i.ytimg.com/vi/Jn0hFM-77hE/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 167,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "WP-Gm3o_1lE",
+      "provider": "youtube",
+      "title": {
+        "zh": "Lantern 5.044s",
+        "en": "Lantern 5.044s"
+      },
+      "url": "https://www.youtube.com/watch?v=WP-Gm3o_1lE",
+      "coverUrl": "https://i.ytimg.com/vi/WP-Gm3o_1lE/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 67,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "W4AmP3zle6Y",
+      "provider": "youtube",
+      "title": {
+        "zh": "Poplar Wood 17.511s",
+        "en": "Poplar Wood 17.511s"
+      },
+      "url": "https://www.youtube.com/watch?v=W4AmP3zle6Y",
+      "coverUrl": "https://i.ytimg.com/vi/W4AmP3zle6Y/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 55,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "qv77TVTx1SY",
+      "provider": "youtube",
+      "title": {
+        "zh": "Cactus Flower 0.706s",
+        "en": "Cactus Flower 0.706s"
+      },
+      "url": "https://www.youtube.com/watch?v=qv77TVTx1SY",
+      "coverUrl": "https://i.ytimg.com/vi/qv77TVTx1SY/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 21,
       "stats": {
         "views": null,
         "likes": null,
