@@ -1,10 +1,27 @@
 {
-  "syncedAt": "2026-12-30T06:33:18.109Z",
+  "syncedAt": "2026-12-30T07:48:42.134Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
   "title": "Blockspeedrun",
   "videos": [
+    {
+      "id": "pdkAi03EoO8",
+      "provider": "youtube",
+      "title": {
+        "zh": "Pink Petals 0.848s",
+        "en": "Pink Petals 0.848s"
+      },
+      "url": "https://www.youtube.com/watch?v=pdkAi03EoO8",
+      "coverUrl": "https://i.ytimg.com/vi/pdkAi03EoO8/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 28,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
     {
       "id": "T9TUwOR21yk",
       "provider": "youtube",
