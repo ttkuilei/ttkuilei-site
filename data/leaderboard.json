@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-31T17:47:26.302Z",
+  "syncedAt": "2026-12-31T18:47:28.596Z",
   "sourceMode": "sheet",
   "runs": [
     {
@@ -588,15 +588,15 @@
       "published": true
     },
     {
-      "id": "combined-26.2-26.3-2",
+      "id": "community-26.2-26.3-025e89b189",
       "segmentId": "26.2-26.3",
       "rulesetId": "26.2-26.3",
       "status": "no",
       "reason": "Used SQ",
       "runner": "Fangfang96485",
       "date": "2026-11-28",
-      "timeMs": 19788000,
-      "videoUrl": "https://www.bilibili.com/video/BV1S8yczmEA4",
+      "timeMs": 18170000,
+      "videoUrl": "",
       "proofUrl": "",
       "published": true
     },
