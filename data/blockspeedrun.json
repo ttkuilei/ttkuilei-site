@@ -1,10 +1,27 @@
 {
-  "syncedAt": "2027-01-01T04:48:34.405Z",
+  "syncedAt": "2027-01-01T05:48:40.362Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
   "title": "Blockspeedrun",
   "videos": [
+    {
+      "id": "Z8XV17_lqa0",
+      "provider": "youtube",
+      "title": {
+        "zh": "Stone Pressure Plate 11.250s Dune Armor Trim 12.065s",
+        "en": "Stone Pressure Plate 11.250s Dune Armor Trim 12.065s"
+      },
+      "url": "https://www.youtube.com/watch?v=Z8XV17_lqa0",
+      "coverUrl": "https://i.ytimg.com/vi/Z8XV17_lqa0/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 57,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
     {
       "id": "pdkAi03EoO8",
       "provider": "youtube",

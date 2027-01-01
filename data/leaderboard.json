@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2027-01-01T04:47:42.689Z",
+  "syncedAt": "2027-01-01T05:47:48.112Z",
   "sourceMode": "sheet",
   "runs": [
     {
@@ -701,6 +701,19 @@
       "date": "2026-09-16",
       "timeMs": 44119000,
       "videoUrl": "https://www.speedrun.com/mc/runs/y242xe6z",
+      "proofUrl": "",
+      "published": true
+    },
+    {
+      "id": "community-26.2-26.3-a468a24a07",
+      "segmentId": "26.2-26.3",
+      "rulesetId": "26.2-26.3",
+      "status": "no",
+      "reason": "Used Texture Pack",
+      "runner": "violetrye",
+      "date": "2027-01-01",
+      "timeMs": 45684000,
+      "videoUrl": "",
       "proofUrl": "",
       "published": true
     },
