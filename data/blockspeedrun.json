@@ -1,10 +1,95 @@
 {
-  "syncedAt": "2027-01-01T05:48:40.362Z",
+  "syncedAt": "2027-01-01T06:48:33.276Z",
   "playlistId": "PLRhEK5493k2M",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLRhEK5493k2M",
   "siteUrl": "https://blockspeedrun.com/",
   "title": "Blockspeedrun",
   "videos": [
+    {
+      "id": "W_2gsrotCdw",
+      "provider": "youtube",
+      "title": {
+        "zh": "Voluntary Exile 27.127s Ominous Bottle 27.678s",
+        "en": "Voluntary Exile 27.127s Ominous Bottle 27.678s"
+      },
+      "url": "https://www.youtube.com/watch?v=W_2gsrotCdw",
+      "coverUrl": "https://i.ytimg.com/vi/W_2gsrotCdw/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 381,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "_9Gyd8LEFoo",
+      "provider": "youtube",
+      "title": {
+        "zh": "Splash Potion 14.743s",
+        "en": "Splash Potion 14.743s"
+      },
+      "url": "https://www.youtube.com/watch?v=_9Gyd8LEFoo",
+      "coverUrl": "https://i.ytimg.com/vi/_9Gyd8LEFoo/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 295,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "PgbryJ05lmE",
+      "provider": "youtube",
+      "title": {
+        "zh": "Spore Blossom 11.446s",
+        "en": "Spore Blossom 11.446s"
+      },
+      "url": "https://www.youtube.com/watch?v=PgbryJ05lmE",
+      "coverUrl": "https://i.ytimg.com/vi/PgbryJ05lmE/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 36,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "s0ylCEsMVio",
+      "provider": "youtube",
+      "title": {
+        "zh": "Poplar Log 3.646s Poplar Pressure Plate 5.695s Poplar Button 5.796s",
+        "en": "Poplar Log 3.646s Poplar Pressure Plate 5.695s Poplar Button 5.796s"
+      },
+      "url": "https://www.youtube.com/watch?v=s0ylCEsMVio",
+      "coverUrl": "https://i.ytimg.com/vi/s0ylCEsMVio/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 36,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
+    {
+      "id": "6U3z_L6uli4",
+      "provider": "youtube",
+      "title": {
+        "zh": "Friend Pottery Sherd 2:49.263 Host Armor Trim 4:06.269 Sheaf Pottery Sherd 4:25.618 and so on",
+        "en": "Friend Pottery Sherd 2:49.263 Host Armor Trim 4:06.269 Sheaf Pottery Sherd 4:25.618 and so on"
+      },
+      "url": "https://www.youtube.com/watch?v=6U3z_L6uli4",
+      "coverUrl": "https://i.ytimg.com/vi/6U3z_L6uli4/hqdefault.jpg",
+      "publishedAt": "",
+      "durationSeconds": 440,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "danmaku": null
+      }
+    },
     {
       "id": "Z8XV17_lqa0",
       "provider": "youtube",
